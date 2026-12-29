@@ -1,0 +1,623 @@
+{
+ "subject": "chemistry",
+ "unit": 15,
+ "title": "Chemistry in Everyday Life",
+ "bookBackCount": 15,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u15-b01",
+   "kind": "book",
+   "topic": "Medicines",
+   "bookBack": 1,
+   "exams": [],
+   "q": "A person has a headache and wants relief without sleep or numbness. Which kind of drug, with an example, is suitable?",
+   "options": [
+    {
+     "t": "An analgesic such as aspirin",
+     "why": "Analgesics reduce pain without loss of consciousness."
+    },
+    {
+     "t": "An antibiotic such as penicillin",
+     "why": "This kills or stops bacteria."
+    },
+    {
+     "t": "An antiseptic such as iodine",
+     "why": "This is applied to wounds."
+    },
+    {
+     "t": "An antibiotic such as streptomycin",
+     "why": "This is used against tuberculosis."
+    }
+   ],
+   "trick": "AN-ALGESIC: “algos” = pain. Names with “-mycin” are antibiotics."
+  },
+  {
+   "id": "che-u15-b02",
+   "kind": "book",
+   "topic": "Antiseptics",
+   "bookBack": 2,
+   "exams": [],
+   "q": "Which statement about germ killers would a pharmacist reject?",
+   "options": [
+    {
+     "t": "A dilute boric acid solution is a strong antiseptic",
+     "why": "It is false. Boric acid and hydrogen peroxide are weak antiseptics."
+    },
+    {
+     "t": "Disinfectants should not be used on living tissue",
+     "why": "This is true. They harm it."
+    },
+    {
+     "t": "0.2% phenol can be used on skin, but 1% is a disinfectant",
+     "why": "This is true. Strength decides the use."
+    },
+    {
+     "t": "Chlorine is used to disinfect water",
+     "why": "This is true."
+    }
+   ],
+   "trick": "Boric = soft enough for the eyes = weak."
+  },
+  {
+   "id": "che-u15-b03",
+   "kind": "book",
+   "topic": "Drug action",
+   "bookBack": 3,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "A drug sits in a receptor and blocks the natural messenger. Another drug sits there and copies the messenger. What are they called, in this order?",
+   "options": [
+    {
+     "t": "Antagonist and agonist",
+     "why": "Antagonists block. Agonists switch the receptor on."
+    },
+    {
+     "t": "Agonist and antagonist",
+     "why": "These are swapped."
+    },
+    {
+     "t": "Enzyme and inhibitor",
+     "why": "These words describe catalysts and blockers of catalysts."
+    },
+    {
+     "t": "Hormone and vitamin",
+     "why": "These are natural substances."
+    }
+   ],
+   "trick": "ANTagonist = ANTi = blocks. AGonist = AGrees."
+  },
+  {
+   "id": "che-u15-b04",
+   "kind": "book",
+   "topic": "Medicines",
+   "bookBack": 4,
+   "exams": [
+    "Jun 2023",
+    "Mar 2024"
+   ],
+   "q": "Salicylic acid is treated with acetic anhydride. The OH group is acetylated. What medicine is made?",
+   "options": [
+    {
+     "t": "Aspirin",
+     "why": "It is acetylsalicylic acid. It is also used to prevent blood clots."
+    },
+    {
+     "t": "Paracetamol",
+     "why": "This is 4-acetamidophenol, made from 4-aminophenol."
+    },
+    {
+     "t": "Oil of wintergreen",
+     "why": "This is methyl salicylate, made with methanol."
+    },
+    {
+     "t": "Ibuprofen",
+     "why": "This is a propanoic acid derivative."
+    }
+   ],
+   "trick": "A-SPIR-in: Acetyl + SPIRic (salicylic) acid."
+  },
+  {
+   "id": "che-u15-b05",
+   "kind": "book",
+   "topic": "Polyamides",
+   "bookBack": 5,
+   "exams": [],
+   "q": "Two monomers with six carbons each join by amide links and lose water. What repeats along the chain?",
+   "options": [
+    {
+     "t": "–NH–(CH_2)_6–NH–CO–(CH_2)_4–CO–",
+     "why": "Hexamethylenediamine has six CH_2 groups. Adipic acid has four, plus two C=O carbons. This is nylon-6,6."
+    },
+    {
+     "t": "–NH–(CH_2)_5–CO–",
+     "why": "This is nylon-6, from caprolactam."
+    },
+    {
+     "t": "–O–CH_2–CH_2–O–CO–C_6H_4–CO–",
+     "why": "This is terylene."
+    },
+    {
+     "t": "–CH_2–CH(CN)–",
+     "why": "This is PAN."
+    }
+   ],
+   "trick": "6,6 = 6 carbons in the amine, 6 in the acid (4 CH_2 + 2 C=O)."
+  },
+  {
+   "id": "che-u15-b06",
+   "kind": "book",
+   "topic": "Rubber",
+   "bookBack": 6,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Natural rubber is elastic but gutta-percha is hard, though both come from isoprene. What makes the difference?",
+   "options": [
+    {
+     "t": "Rubber has cis double bonds and gutta-percha has trans",
+     "why": "The cis chains coil and stretch. Trans chains pack closely."
+    },
+    {
+     "t": "Rubber has trans double bonds and gutta-percha has cis",
+     "why": "These are swapped."
+    },
+    {
+     "t": "Rubber has no double bonds",
+     "why": "It has one in each unit, which is where sulphur attacks."
+    },
+    {
+     "t": "Rubber has cis and trans in turn",
+     "why": "Natural rubber is all cis."
+    }
+   ],
+   "trick": "CIS = Coils and Is Stretchy."
+  },
+  {
+   "id": "che-u15-b07",
+   "kind": "book",
+   "topic": "Polyamides",
+   "bookBack": 7,
+   "exams": [],
+   "q": "Wool, silk and nylon all have the link –CO–NH–. What class of polymer is nylon?",
+   "options": [
+    {
+     "t": "Polyamide",
+     "why": "The amide link repeats along its chain."
+    },
+    {
+     "t": "Polyester",
+     "why": "This has the –CO–O– link."
+    },
+    {
+     "t": "Polyolefin",
+     "why": "This has only carbon in its backbone."
+    },
+    {
+     "t": "Polysaccharide",
+     "why": "This is made of sugar units."
+    }
+   ],
+   "trick": "NyloN has N → amide."
+  },
+  {
+   "id": "che-u15-b08",
+   "kind": "book",
+   "topic": "Polyesters",
+   "bookBack": 8,
+   "exams": [],
+   "q": "Ethylene glycol and terephthalic acid react to give a fibre for crease-free shirts. Which link joins the units?",
+   "options": [
+    {
+     "t": "An ester link, so it is a polyester",
+     "why": "The fibre is terylene or dacron."
+    },
+    {
+     "t": "An amide link, so it is a polyamide",
+     "why": "No nitrogen is present."
+    },
+    {
+     "t": "An ether link, so it is a polyether",
+     "why": "The acid group makes an ester."
+    },
+    {
+     "t": "A C–C link, so it is a vinyl polymer",
+     "why": "Water is lost here, so it is condensation."
+    }
+   ],
+   "trick": "TErylene = polyESTEr. Alcohol + acid = ester."
+  },
+  {
+   "id": "che-u15-b09",
+   "kind": "book",
+   "topic": "Synthetic rubber",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Neoprene is made from a diene like isoprene, but with chlorine in place of the methyl group. What is the monomer?",
+   "options": [
+    {
+     "t": "2-Chlorobuta-1,3-diene",
+     "why": "It is called chloroprene. Neoprene resists oil and is used in hoses."
+    },
+    {
+     "t": "2-Methylbuta-1,3-diene",
+     "why": "This is isoprene, the unit of natural rubber."
+    },
+    {
+     "t": "Buta-1,3-diene",
+     "why": "This is used for Buna-N and Buna-S."
+    },
+    {
+     "t": "Chloroethene",
+     "why": "This is the monomer of PVC."
+    }
+   ],
+   "trick": "NeoPRENE ← chloroPRENE. Cl stays in the polymer."
+  },
+  {
+   "id": "che-u15-b10",
+   "kind": "book",
+   "topic": "Biodegradable polymers",
+   "bookBack": 10,
+   "exams": [
+    "Jun 2025",
+    "Jun 2026"
+   ],
+   "q": "Which polymer would be best for a capsule that must break down inside the body?",
+   "options": [
+    {
+     "t": "PHBV",
+     "why": "Bacteria and body fluids can break its ester links. It is used in medicine capsules and packing."
+    },
+    {
+     "t": "Polythene",
+     "why": "Its C–C chain resists attack."
+    },
+    {
+     "t": "PVC",
+     "why": "It lasts for many years."
+    },
+    {
+     "t": "Bakelite",
+     "why": "Its cross-linked network does not break down."
+    }
+   ],
+   "trick": "PHBV: “Please Have Biodegradable Vessels”."
+  },
+  {
+   "id": "che-u15-b11",
+   "kind": "book",
+   "topic": "Addition polymers",
+   "bookBack": 11,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Food does not stick to a pan coated with a polymer in which every H of polythene is replaced by F. What is the monomer?",
+   "options": [
+    {
+     "t": "Tetrafluoroethene, CF_2=CF_2",
+     "why": "It gives Teflon. A monomer for addition must have a double bond."
+    },
+    {
+     "t": "Vinyl chloride, CH_2=CHCl",
+     "why": "It gives PVC."
+    },
+    {
+     "t": "Acrylonitrile, CH_2=CHCN",
+     "why": "It gives PAN."
+    },
+    {
+     "t": "Ethene, CH_2=CH_2",
+     "why": "It gives polythene."
+    }
+   ],
+   "trick": "TEFLON = TEtra FLuOro.",
+   "note": "The book and exam papers print “tetrafluoroethane”. The monomer is tetrafluoroethene, but choose the printed option if you see it."
+  },
+  {
+   "id": "che-u15-b12",
+   "kind": "book",
+   "topic": "Rubber",
+   "bookBack": 12,
+   "exams": [],
+   "q": "Assertion: The repeating unit of natural rubber comes from isoprene. Reason: Rubber trees make it by anionic addition in a factory.",
+   "options": [
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "Isoprene is 2-methylbuta-1,3-diene. Nature joins it with enzymes, not by anionic polymerisation."
+    },
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "The reason is not how rubber is formed."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The reason is not true at all."
+    },
+    {
+     "t": "Both are false",
+     "why": "The assertion is correct."
+    }
+   ],
+   "trick": "Rubber → isoprene: true. Anionic: false."
+  },
+  {
+   "id": "che-u15-b13",
+   "kind": "book",
+   "topic": "Copolymers",
+   "bookBack": 13,
+   "exams": [],
+   "q": "A polymer made from two or more different monomers is a copolymer. Which one is an example?",
+   "options": [
+    {
+     "t": "Buna-S",
+     "why": "It comes from buta-1,3-diene and styrene. PHBV is also a copolymer, made from two hydroxy acids."
+    },
+    {
+     "t": "Polythene",
+     "why": "It comes only from ethene."
+    },
+    {
+     "t": "Teflon",
+     "why": "It comes only from tetrafluoroethene."
+    },
+    {
+     "t": "Orlon",
+     "why": "It comes only from acrylonitrile."
+    }
+   ],
+   "trick": "CO = company of two. PHBV, Buna-S, Buna-N, nylon-6,6."
+  },
+  {
+   "id": "che-u15-b14",
+   "kind": "book",
+   "topic": "Addition polymers",
+   "bookBack": 14,
+   "exams": [],
+   "q": "A blanket label says “acrylic”, a cheap substitute for wool. Which polymer is it?",
+   "options": [
+    {
+     "t": "Polyacrylonitrile",
+     "why": "PAN, also called orlon or acrilan, is used for blankets and sweaters."
+    },
+    {
+     "t": "Polystyrene",
+     "why": "This is used for packing and cups."
+    },
+    {
+     "t": "Polythene",
+     "why": "This is used for bags."
+    },
+    {
+     "t": "Polyvinyl chloride",
+     "why": "This is used for pipes."
+    }
+   ],
+   "trick": "PAN keeps you warm: PAN = artificial wool."
+  },
+  {
+   "id": "che-u15-b15",
+   "kind": "book",
+   "topic": "Cross-linked polymers",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Bakelite and melamine do not melt again once set. Which statement does NOT describe such polymers?",
+   "options": [
+    {
+     "t": "Their chains are separate and held only by weak forces",
+     "why": "This describes linear polymers. Here covalent bonds cross-link the chains."
+    },
+    {
+     "t": "They have covalent links between chains",
+     "why": "This is true, and it makes them hard."
+    },
+    {
+     "t": "They use a monomer with three reacting points",
+     "why": "This is true. A third point allows branching."
+    },
+    {
+     "t": "They are thermosetting",
+     "why": "This is true."
+    }
+   ],
+   "trick": "Cross-linked = strong bonds BETWEEN chains too.",
+   "note": "Read this kind of question slowly. In the exam, look for the statement that gives a cross-linked polymer the features of a linear one."
+  },
+  {
+   "id": "che-u15-x01",
+   "kind": "exam",
+   "topic": "Drug safety",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "A doctor compares the dose that harms with the dose that heals. A large ratio means the drug is safe. What is the ratio called?",
+   "options": [
+    {
+     "t": "Therapeutic index",
+     "why": "It is the ratio of the maximum tolerated dose to the minimum curative dose."
+    },
+    {
+     "t": "Gold number",
+     "why": "This measures the protective power of a colloid."
+    },
+    {
+     "t": "Refractive index",
+     "why": "This is about light."
+    },
+    {
+     "t": "Octane number",
+     "why": "This is about petrol."
+    }
+   ],
+   "trick": "THERApeutic = THERApy. Higher index, safer drug."
+  },
+  {
+   "id": "che-u15-x02",
+   "kind": "exam",
+   "topic": "Drug classes",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Which list correctly gives a tranquiliser, a pain reliever and a drug injected for general anaesthesia?",
+   "options": [
+    {
+     "t": "Clozapine, aspirin, propofol",
+     "why": "Clozapine is a major tranquiliser, aspirin is an analgesic and also an NSAID, and propofol is given into a vein."
+    },
+    {
+     "t": "Propofol, clozapine, aspirin",
+     "why": "All three are out of place."
+    },
+    {
+     "t": "Aspirin, propofol, clozapine",
+     "why": "Aspirin is not a tranquiliser."
+    },
+    {
+     "t": "Clozapine, propofol, aspirin",
+     "why": "The last two are swapped."
+    }
+   ],
+   "trick": "PropoFOL: FALL asleep. CloZAPine: ZAPs anxiety."
+  },
+  {
+   "id": "che-u15-x03",
+   "kind": "exam",
+   "topic": "Antacids",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "A white suspension of Mg(OH)_2 is taken for burning pain in the stomach. How does it work?",
+   "options": [
+    {
+     "t": "It neutralises extra acid",
+     "why": "Milk of magnesia is an antacid."
+    },
+    {
+     "t": "It blocks pain signals in the brain",
+     "why": "This is how some analgesics work."
+    },
+    {
+     "t": "It kills bacteria",
+     "why": "This is how antibiotics work."
+    },
+    {
+     "t": "It makes the patient sleep",
+     "why": "This is what tranquilisers and sedatives can do."
+    }
+   ],
+   "trick": "Magnesia = base. ANT-ACID."
+  },
+  {
+   "id": "che-u15-p01",
+   "kind": "practice",
+   "topic": "Soaps and detergents",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why does a detergent lather in hard water while soap forms scum?",
+   "options": [
+    {
+     "t": "Calcium salts of detergents dissolve in water",
+     "why": "Soap gives insoluble calcium and magnesium salts, which waste it."
+    },
+    {
+     "t": "Detergents remove all calcium from water",
+     "why": "The calcium stays in solution."
+    },
+    {
+     "t": "Soap has no oily tail",
+     "why": "Both have oily tails."
+    },
+    {
+     "t": "Detergents are made only from natural fats",
+     "why": "They are made mostly from petroleum products."
+    }
+   ],
+   "trick": "Soap + Ca = Scum."
+  },
+  {
+   "id": "che-u15-p02",
+   "kind": "practice",
+   "topic": "Food additives",
+   "bookBack": null,
+   "exams": [],
+   "q": "Sodium benzoate is written on a jam bottle. What is its job?",
+   "options": [
+    {
+     "t": "It stops the growth of microbes",
+     "why": "It is a preservative."
+    },
+    {
+     "t": "It makes the jam sweet",
+     "why": "Sweeteners such as sucralose do this."
+    },
+    {
+     "t": "It gives colour",
+     "why": "Dyes do this."
+    },
+    {
+     "t": "It adds vitamins",
+     "why": "It has no food value."
+    }
+   ],
+   "trick": "BENzoate = BANs microbes."
+  },
+  {
+   "id": "che-u15-p03",
+   "kind": "practice",
+   "topic": "Vulcanisation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Raw rubber is heated with sulphur. How does it improve?",
+   "options": [
+    {
+     "t": "Sulphur bridges form between chains, so it becomes stronger and more elastic",
+     "why": "About 3–5% sulphur gives good elasticity. More makes it hard."
+    },
+    {
+     "t": "Sulphur removes all double bonds and makes it liquid",
+     "why": "It becomes firmer, not liquid."
+    },
+    {
+     "t": "Sulphur turns rubber into nylon",
+     "why": "The two are not related."
+    },
+    {
+     "t": "Sulphur burns away and leaves pure rubber",
+     "why": "Sulphur stays in the product."
+    }
+   ],
+   "trick": "Sulphur = Stitches between chains."
+  },
+  {
+   "id": "che-u15-p04",
+   "kind": "practice",
+   "topic": "Artificial sweeteners",
+   "bookBack": null,
+   "exams": [],
+   "q": "A diabetic wants a sweetener that can also be used in baking. Which one breaks down on heating and should be avoided?",
+   "options": [
+    {
+     "t": "Aspartame",
+     "why": "It is a dipeptide ester and is not stable at cooking temperature, so it is used in cold foods and drinks."
+    },
+    {
+     "t": "Sucralose",
+     "why": "It is stable to heat."
+    },
+    {
+     "t": "Saccharin",
+     "why": "It can stand heat."
+    },
+    {
+     "t": "Alitame",
+     "why": "It is more stable than aspartame."
+    }
+   ],
+   "trick": "ASPartame: “A Soft drink, Please”. Cold only."
+  }
+ ]
+}

@@ -12,72 +12,72 @@
     {
      "n": 2,
      "title": "p-Block Elements I",
-     "file": null
+     "file": "data/chemistry/unit-02.json"
     },
     {
      "n": 3,
      "title": "p-Block Elements II",
-     "file": null
+     "file": "data/chemistry/unit-03.json"
     },
     {
      "n": 4,
      "title": "Transition and Inner Transition Elements",
-     "file": null
+     "file": "data/chemistry/unit-04.json"
     },
     {
      "n": 5,
      "title": "Coordination Chemistry",
-     "file": null
+     "file": "data/chemistry/unit-05.json"
     },
     {
      "n": 6,
      "title": "Solid State",
-     "file": null
+     "file": "data/chemistry/unit-06.json"
     },
     {
      "n": 7,
      "title": "Chemical Kinetics",
-     "file": null
+     "file": "data/chemistry/unit-07.json"
     },
     {
      "n": 8,
      "title": "Ionic Equilibrium",
-     "file": null
+     "file": "data/chemistry/unit-08.json"
     },
     {
      "n": 9,
      "title": "Electrochemistry",
-     "file": null
+     "file": "data/chemistry/unit-09.json"
     },
     {
      "n": 10,
      "title": "Surface Chemistry",
-     "file": null
+     "file": "data/chemistry/unit-10.json"
     },
     {
      "n": 11,
      "title": "Hydroxy Compounds and Ethers",
-     "file": null
+     "file": "data/chemistry/unit-11.json"
     },
     {
      "n": 12,
      "title": "Carbonyl Compounds and Carboxylic Acids",
-     "file": null
+     "file": "data/chemistry/unit-12.json"
     },
     {
      "n": 13,
      "title": "Organic Nitrogen Compounds",
-     "file": null
+     "file": "data/chemistry/unit-13.json"
     },
     {
      "n": 14,
      "title": "Biomolecules",
-     "file": null
+     "file": "data/chemistry/unit-14.json"
     },
     {
      "n": 15,
      "title": "Chemistry in Everyday Life",
-     "file": null
+     "file": "data/chemistry/unit-15.json"
     }
    ]
   },

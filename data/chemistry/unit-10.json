@@ -1,0 +1,763 @@
+{
+ "subject": "chemistry",
+ "unit": 10,
+ "title": "Surface Chemistry",
+ "bookBackCount": 20,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u10-b01",
+   "kind": "book",
+   "topic": "Freundlich isotherm",
+   "bookBack": 1,
+   "exams": [],
+   "q": "Log(x/m) is plotted against log p for a gas on charcoal. The line has slope 0.4 and cuts the axis at 0.3. What are 1/n and log k?",
+   "options": [
+    {
+     "t": "1/n = 0.4 and log k = 0.3",
+     "why": "log(x/m) = log k + (1/n) log p has the form y = c + mx."
+    },
+    {
+     "t": "1/n = 0.3 and log k = 0.4",
+     "why": "Slope and intercept are swapped."
+    },
+    {
+     "t": "n = 0.4 and k = 0.3",
+     "why": "The slope is 1/n and the intercept is log k, not k."
+    },
+    {
+     "t": "1/n = 0.7 and log k = 0",
+     "why": "The two values are not to be added."
+    }
+   ],
+   "trick": "Slope = 1/n (one over). Intercept = log k (still a log)."
+  },
+  {
+   "id": "che-u10-b02",
+   "kind": "book",
+   "topic": "Physisorption",
+   "bookBack": 2,
+   "exams": [],
+   "q": "A gas is held on charcoal by van der Waals forces. The charcoal is then warmed. What happens?",
+   "options": [
+    {
+     "t": "Less gas is held",
+     "why": "Physical adsorption is weak and gives out heat, so warming drives the gas off."
+    },
+    {
+     "t": "More gas is held",
+     "why": "This happens at first in chemisorption, which needs activation energy."
+    },
+    {
+     "t": "The amount does not change",
+     "why": "Adsorption depends on temperature."
+    },
+    {
+     "t": "The gas forms a compound with charcoal",
+     "why": "This would be chemisorption."
+    }
+   ],
+   "trick": "Physisorption likes it cool."
+  },
+  {
+   "id": "che-u10-b03",
+   "kind": "book",
+   "topic": "Thermodynamics of adsorption",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Gas molecules settle on a surface by themselves. They lose freedom of movement and give out heat. What are the signs of ΔG, ΔH and ΔS?",
+   "options": [
+    {
+     "t": "All three are negative",
+     "why": "Spontaneous (ΔG < 0), exothermic (ΔH < 0) and more ordered (ΔS < 0)."
+    },
+    {
+     "t": "ΔG and ΔH negative, ΔS positive",
+     "why": "Molecules become more ordered, so entropy falls."
+    },
+    {
+     "t": "ΔG negative, ΔH and ΔS positive",
+     "why": "Adsorption gives out heat."
+    },
+    {
+     "t": "All three are positive",
+     "why": "Then it would not take place by itself."
+    }
+   ],
+   "trick": "Adsorption: all negative, all three."
+  },
+  {
+   "id": "che-u10-b04",
+   "kind": "book",
+   "topic": "Types of colloids",
+   "bookBack": 4,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "Mist hides a hill road in the early morning. What is dispersed, and in what?",
+   "options": [
+    {
+     "t": "Liquid droplets in a gas",
+     "why": "Fog, mist and cloud are liquid aerosols."
+    },
+    {
+     "t": "Solid particles in a gas",
+     "why": "This is smoke or dust."
+    },
+    {
+     "t": "Gas bubbles in a liquid",
+     "why": "This is foam."
+    },
+    {
+     "t": "Gas in a gas",
+     "why": "Gases mix fully and never form a colloid."
+    }
+   ],
+   "trick": "Fog = liquid in gas. Smoke = solid in gas."
+  },
+  {
+   "id": "che-u10-b05",
+   "kind": "book",
+   "topic": "Coagulation",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Equal drops of 0.1 M NaCl, MgCl_2 and AlCl_3 are added to three tubes of a negative sol. In which tube does it settle first, and why?",
+   "options": [
+    {
+     "t": "AlCl_3, because Al^{3+} has the highest charge",
+     "why": "Hardy–Schulze rule: the higher the valency of the opposite ion, the greater its power."
+    },
+    {
+     "t": "NaCl, because Na^+ is the smallest in charge",
+     "why": "Low charge means low power."
+    },
+    {
+     "t": "MgCl_2, because Mg^{2+} is lighter",
+     "why": "Mass is not the deciding factor."
+    },
+    {
+     "t": "All settle together, as chloride is common",
+     "why": "Chloride has the same charge as the sol, so it is not the active ion."
+    }
+   ],
+   "trick": "Opposite charge, higher number, faster settling."
+  },
+  {
+   "id": "che-u10-b06",
+   "kind": "book",
+   "topic": "Coagulation",
+   "bookBack": 6,
+   "exams": [],
+   "q": "A shaving cut is dabbed with alum or ferric chloride and stops bleeding. What is the science?",
+   "options": [
+    {
+     "t": "Highly charged positive ions coagulate the negative blood sol",
+     "why": "Al^{3+} and Fe^{3+} neutralise the charge on the colloidal particles, so blood clots."
+    },
+    {
+     "t": "Chloride or sulphate ions coagulate a positive blood sol",
+     "why": "Blood particles are negatively charged."
+    },
+    {
+     "t": "The salts seal the cut like paint",
+     "why": "They act by neutralising charge."
+    },
+    {
+     "t": "The salts cool the skin until blood freezes",
+     "why": "No freezing takes place."
+    }
+   ],
+   "trick": "Blood is negative. Fe^{3+} is very positive. Clot!"
+  },
+  {
+   "id": "che-u10-b07",
+   "kind": "book",
+   "topic": "Types of colloids",
+   "bookBack": 7,
+   "exams": [],
+   "q": "Hair cream, milk and cold cream all have tiny drops of one liquid spread in another. What are they called?",
+   "options": [
+    {
+     "t": "Emulsions",
+     "why": "Both the dispersed phase and the medium are liquids."
+    },
+    {
+     "t": "Gels",
+     "why": "These are liquid in solid, such as butter or cheese."
+    },
+    {
+     "t": "Sols",
+     "why": "These are solid in liquid, such as paint or ink."
+    },
+    {
+     "t": "Solid sols",
+     "why": "These are solid in solid, such as coloured glass."
+    }
+   ],
+   "trick": "Creams and milk = liquid in liquid = emulsion."
+  },
+  {
+   "id": "che-u10-b08",
+   "kind": "book",
+   "topic": "Types of colloids",
+   "bookBack": 8,
+   "exams": [
+    "Mar 2023",
+    "Jun 2025"
+   ],
+   "q": "Which example is placed in the wrong class?",
+   "options": [
+    {
+     "t": "Smoke: emulsion",
+     "why": "Smoke is solid in gas, an aerosol. An emulsion is liquid in liquid."
+    },
+    {
+     "t": "Butter: gel",
+     "why": "This is right. It is liquid dispersed in solid."
+    },
+    {
+     "t": "Whipped cream: foam",
+     "why": "This is right. It is gas dispersed in liquid."
+    },
+    {
+     "t": "Ink: sol",
+     "why": "This is right. It is solid dispersed in liquid."
+    }
+   ],
+   "trick": "Gel–Butter, Foam–Whipped cream, Sol–Ink, Emulsion–Cream."
+  },
+  {
+   "id": "che-u10-b09",
+   "kind": "book",
+   "topic": "Coagulation",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Arsenic sulphide sol is negatively charged. Which electrolyte clears it in the smallest amount?",
+   "options": [
+    {
+     "t": "Al_2(SO_4)_3",
+     "why": "The active ion is the cation, and Al^{3+} has the highest charge."
+    },
+    {
+     "t": "K_4[Fe(CN)_6]",
+     "why": "Its highly charged ion is an anion. The cation is only K^+."
+    },
+    {
+     "t": "BaCl_2",
+     "why": "Ba^{2+} is good, but Al^{3+} is better."
+    },
+    {
+     "t": "NaNO_3",
+     "why": "Na^+ is weak."
+    }
+   ],
+   "trick": "First find the sign of the sol. Then look only at the opposite ion."
+  },
+  {
+   "id": "che-u10-b10",
+   "kind": "book",
+   "topic": "Surfactants",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A soap-like molecule needs a long oily tail and a strongly water-loving ionic head. Which of these fails to qualify?",
+   "options": [
+    {
+     "t": "C_{16}H_{33}NH_2",
+     "why": "A plain amine has no ionic head, so it does not act as a surfactant."
+    },
+    {
+     "t": "C_{17}H_{35}COONa",
+     "why": "This is a soap with an ionic –COO^- head."
+    },
+    {
+     "t": "C_{12}H_{25}OSO_3Na",
+     "why": "This is a detergent with an ionic sulphate head."
+    },
+    {
+     "t": "C_{16}H_{33}N(CH_3)_3Br",
+     "why": "This is a cationic detergent."
+    }
+   ],
+   "trick": "No charge on the head, no soap action."
+  },
+  {
+   "id": "che-u10-b11",
+   "kind": "book",
+   "topic": "Optical properties",
+   "bookBack": 11,
+   "exams": [
+    "Aug 2021",
+    "Jul 2022"
+   ],
+   "q": "Sunlight through a dusty room shows as a bright path, but the same light through salt water does not. What causes the bright path?",
+   "options": [
+    {
+     "t": "Scattering of light by colloidal particles, the Tyndall effect",
+     "why": "True solutions have particles too small to scatter light."
+    },
+    {
+     "t": "Movement of particles to an electrode, electrophoresis",
+     "why": "This needs an electric field."
+    },
+    {
+     "t": "Particles joining together, coagulation",
+     "why": "The dust does not settle at once."
+    },
+    {
+     "t": "Light being absorbed and given out later, phosphorescence",
+     "why": "The path vanishes when the light is off."
+    }
+   ],
+   "trick": "TyndaLL = LLight path you can see."
+  },
+  {
+   "id": "che-u10-b12",
+   "kind": "book",
+   "topic": "Coagulation",
+   "bookBack": 12,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Particles of a sol move to the cathode. Which salt will coagulate it best?",
+   "options": [
+    {
+     "t": "Na_3PO_4",
+     "why": "Moving to the cathode means the sol is positive, so the anion matters. PO_4^{3−} beats the others here."
+    },
+    {
+     "t": "AlCl_3",
+     "why": "Al^{3+} has the same charge as the sol. The active ion is only Cl^-."
+    },
+    {
+     "t": "MgSO_4",
+     "why": "SO_4^{2−} is weaker than PO_4^{3−}."
+    },
+    {
+     "t": "KCl",
+     "why": "Cl^- is the weakest."
+    }
+   ],
+   "trick": "Goes to cathode → positive sol → count the minus charge: Fe(CN)_6^{4−} > PO_4^{3−} > SO_4^{2−} > Cl^-."
+  },
+  {
+   "id": "che-u10-b13",
+   "kind": "book",
+   "topic": "Uses of colloids",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Collodion is painted on skin or on dialysis bags and leaves a thin film. What is dissolved in its alcohol–ether solvent?",
+   "options": [
+    {
+     "t": "Nitrocellulose",
+     "why": "Collodion is about a 4% solution of cellulose nitrate."
+    },
+    {
+     "t": "Cellulose acetate",
+     "why": "This is used for films and fibres, but it is not collodion."
+    },
+    {
+     "t": "Glycerol",
+     "why": "This would not leave a film."
+    },
+    {
+     "t": "Starch",
+     "why": "Starch does not dissolve in alcohol–ether."
+    }
+   ],
+   "trick": "ColloDION: cellulose NITRate in alcohol + ether."
+  },
+  {
+   "id": "che-u10-b14",
+   "kind": "book",
+   "topic": "Catalysis",
+   "bookBack": 14,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "In which process are the catalyst and the reactants all in the same phase?",
+   "options": [
+    {
+     "t": "Cane sugar in water with dilute acid",
+     "why": "The acid, sugar and water form one liquid phase, so it is homogeneous."
+    },
+    {
+     "t": "N_2 and H_2 over iron",
+     "why": "The catalyst is solid and the reactants are gases."
+    },
+    {
+     "t": "SO_2 and O_2 over V_2O_5",
+     "why": "This is solid and gas."
+    },
+    {
+     "t": "Vegetable oil and H_2 over nickel",
+     "why": "Here three phases meet."
+    }
+   ],
+   "trick": "HOMO = same phase. If a solid metal is there, it is heterogeneous."
+  },
+  {
+   "id": "che-u10-b15",
+   "kind": "book",
+   "topic": "Catalysis",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Which catalyst is matched with the right product?",
+   "options": [
+    {
+     "t": "Ziegler–Natta catalyst: high density polythene",
+     "why": "TiCl_4 with (C_2H_5)_3Al joins ethene into straight chains. Peroxides start the making of PAN."
+    },
+    {
+     "t": "V_2O_5: ammonia",
+     "why": "V_2O_5 is for SO_3 and sulphuric acid."
+    },
+    {
+     "t": "Powdered iron: sulphuric acid",
+     "why": "Iron is for ammonia."
+    },
+    {
+     "t": "Peroxide: high density polythene",
+     "why": "Peroxide gives the low density form, by free radicals."
+    }
+   ],
+   "trick": "V_2O_5 → H_2SO_4. Fe → NH_3. Ziegler → HDPE."
+  },
+  {
+   "id": "che-u10-b16",
+   "kind": "book",
+   "topic": "Coagulation",
+   "bookBack": 16,
+   "exams": [],
+   "q": "Three salts coagulate a sol at 60, 0.8 and 0.1 millimoles per litre. Which has the greatest coagulating power?",
+   "options": [
+    {
+     "t": "The one with 0.1",
+     "why": "Coagulation value is the least amount needed. A small amount means high power."
+    },
+    {
+     "t": "The one with 60",
+     "why": "It needs the largest amount, so it is the weakest."
+    },
+    {
+     "t": "The one with 0.8",
+     "why": "It is in the middle."
+    },
+    {
+     "t": "All are equal, as all of them work",
+     "why": "The amounts needed are very different."
+    }
+   ],
+   "trick": "Low value = high power, like a strong medicine with a small dose."
+  },
+  {
+   "id": "che-u10-b17",
+   "kind": "book",
+   "topic": "Thermodynamics of adsorption",
+   "bookBack": 17,
+   "exams": [
+    "Jun 2023",
+    "Jun 2026"
+   ],
+   "q": "Hydrogen settles on a nickel surface by itself. What must be true of the entropy of the gas?",
+   "options": [
+    {
+     "t": "It decreases",
+     "why": "Molecules fixed on a surface have less freedom."
+    },
+    {
+     "t": "It increases",
+     "why": "This happens on desorption."
+    },
+    {
+     "t": "It stays constant",
+     "why": "The freedom of movement has changed."
+    },
+    {
+     "t": "It becomes zero",
+     "why": "Entropy falls but does not vanish."
+    }
+   ],
+   "trick": "Stuck to a wall = less disorder."
+  },
+  {
+   "id": "che-u10-b18",
+   "kind": "book",
+   "topic": "Adsorption isotherms",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Which statement about the extent of adsorption, x/m, is wrong?",
+   "options": [
+    {
+     "t": "x/m always equals pressure times temperature",
+     "why": "This is false. No such simple product exists."
+    },
+    {
+     "t": "At fixed temperature, x/m depends on pressure",
+     "why": "This is true. It is the isotherm."
+    },
+    {
+     "t": "At fixed pressure, x/m depends on temperature",
+     "why": "This is true. It is the isobar."
+    },
+    {
+     "t": "For a fixed x/m, pressure depends on temperature",
+     "why": "This is true. It is the isostere."
+    }
+   ],
+   "trick": "IsoTHERM: T fixed. IsoBAR: P fixed. IsoSTERE: amount fixed."
+  },
+  {
+   "id": "che-u10-b19",
+   "kind": "book",
+   "topic": "Coagulation",
+   "bookBack": 19,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Mg^{2+} coagulates a certain sol easily, but SO_4^{2−} with the same size of charge does not. What does this prove?",
+   "options": [
+    {
+     "t": "The sign of the charge matters as well as its size",
+     "why": "The ion must be opposite to the sol. Here the sol is negative."
+    },
+    {
+     "t": "Only the size of the charge matters",
+     "why": "Then both ions would work equally."
+    },
+    {
+     "t": "Only the sign matters",
+     "why": "Then Na^+ would work as well as Mg^{2+}."
+    },
+    {
+     "t": "Only the size of the ion matters",
+     "why": "The charge is what neutralises the particle."
+    }
+   ],
+   "trick": "Sign AND size of charge."
+  },
+  {
+   "id": "che-u10-b20",
+   "kind": "book",
+   "topic": "Preparation",
+   "bookBack": 20,
+   "exams": [],
+   "q": "Heating barium azide or sodium azide is a neat way to get one very pure gas. Which gas?",
+   "options": [
+    {
+     "t": "Nitrogen",
+     "why": "2NaN_3 → 2Na + 3N_2. Other pairs: Haber – ammonia, Contact – sulphuric acid, Deacon – chlorine."
+    },
+    {
+     "t": "Ammonia",
+     "why": "This comes from the Haber process."
+    },
+    {
+     "t": "Chlorine",
+     "why": "This comes from the Deacon process."
+    },
+    {
+     "t": "Oxygen",
+     "why": "Azides contain no oxygen."
+    }
+   ],
+   "trick": "AZide → AZote = nitrogen."
+  },
+  {
+   "id": "che-u10-x01",
+   "kind": "exam",
+   "topic": "Thermodynamics of adsorption",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "ΔS is negative when a gas is adsorbed, so −TΔS is positive. How can ΔG still be negative?",
+   "options": [
+    {
+     "t": "ΔH must be negative, so adsorption gives out heat",
+     "why": "In ΔG = ΔH − TΔS, only a negative ΔH can overcome the positive term."
+    },
+    {
+     "t": "ΔH must be positive, so adsorption takes in heat",
+     "why": "Then ΔG would be positive."
+    },
+    {
+     "t": "ΔH must be zero",
+     "why": "Then ΔG would be positive."
+    },
+    {
+     "t": "T must be negative",
+     "why": "Kelvin temperature is never negative."
+    }
+   ],
+   "trick": "ΔS bad → ΔH must be good: ADsorption is EXothermic."
+  },
+  {
+   "id": "che-u10-x02",
+   "kind": "exam",
+   "topic": "Types of colloids",
+   "bookBack": null,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "Match in your mind: emulsion, gel, foam, sol. Which list gives one example of each, in this order?",
+   "options": [
+    {
+     "t": "Cream, butter, whipped cream, ink",
+     "why": "Liquid in liquid, liquid in solid, gas in liquid, solid in liquid."
+    },
+    {
+     "t": "Butter, cream, ink, whipped cream",
+     "why": "Each pair has been swapped."
+    },
+    {
+     "t": "Ink, butter, cream, whipped cream",
+     "why": "Ink is a sol and cream is an emulsion."
+    },
+    {
+     "t": "Whipped cream, ink, butter, cream",
+     "why": "None of these matches."
+    }
+   ],
+   "trick": "“Every Good Friend Smiles” → Cream, Butter, Whipped cream, Ink."
+  },
+  {
+   "id": "che-u10-x03",
+   "kind": "exam",
+   "topic": "Promoters and poisons",
+   "bookBack": null,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "Iron catalyst in the Haber process works better when a little of another substance is mixed in. Which one helps, and which one harms?",
+   "options": [
+    {
+     "t": "Al_2O_3 helps, As_2O_3 harms",
+     "why": "Alumina is a promoter, while arsenic compounds and H_2S poison catalysts."
+    },
+    {
+     "t": "As_2O_3 helps, Al_2O_3 harms",
+     "why": "These are swapped."
+    },
+    {
+     "t": "H_2S helps, Mo harms",
+     "why": "H_2S is a poison and molybdenum is a promoter."
+    },
+    {
+     "t": "CO helps, K_2O harms",
+     "why": "CO is a poison and K_2O is a promoter."
+    }
+   ],
+   "trick": "Arsenic is poison, to people and to catalysts."
+  },
+  {
+   "id": "che-u10-p01",
+   "kind": "practice",
+   "topic": "Purification",
+   "bookBack": null,
+   "exams": [],
+   "q": "A cellophane bag of sol is hung in running water. Ions pass out, and the colloid stays inside. What is this called?",
+   "options": [
+    {
+     "t": "Dialysis",
+     "why": "The membrane lets ions and small molecules through but not colloidal particles."
+    },
+    {
+     "t": "Peptisation",
+     "why": "This turns a precipitate into a sol."
+    },
+    {
+     "t": "Electrophoresis",
+     "why": "This is movement in an electric field."
+    },
+    {
+     "t": "Coagulation",
+     "why": "This makes the particles settle."
+    }
+   ],
+   "trick": "Dialysis: a filter bag for blood and sols."
+  },
+  {
+   "id": "che-u10-p02",
+   "kind": "practice",
+   "topic": "Lyophilic colloids",
+   "bookBack": null,
+   "exams": [],
+   "q": "Gelatin is added to a gold sol, which then needs much more salt to settle. What is gelatin doing?",
+   "options": [
+    {
+     "t": "It protects the gold particles",
+     "why": "A lyophilic colloid forms a coat around lyophobic particles. This is measured by gold number."
+    },
+    {
+     "t": "It reacts with gold to form a salt",
+     "why": "No reaction with gold takes place."
+    },
+    {
+     "t": "It removes the charge from gold",
+     "why": "This would make the sol settle sooner."
+    },
+    {
+     "t": "It raises the temperature",
+     "why": "The effect is due to coating."
+    }
+   ],
+   "trick": "LyoPHILic = friend and bodyguard. Small gold number = strong protection."
+  },
+  {
+   "id": "che-u10-p03",
+   "kind": "practice",
+   "topic": "Enzymes",
+   "bookBack": null,
+   "exams": [],
+   "q": "An enzyme works well at 37 °C but fails after being boiled. Why?",
+   "options": [
+    {
+     "t": "Heat changes its shape, so the active site is lost",
+     "why": "Enzymes are proteins with an optimum temperature."
+    },
+    {
+     "t": "Boiling removes all the water from its formula",
+     "why": "The change is in shape, not in formula."
+    },
+    {
+     "t": "The substrate becomes a gas",
+     "why": "This is not why the enzyme fails."
+    },
+    {
+     "t": "Enzymes work only below 0 °C",
+     "why": "They work best near body temperature."
+    }
+   ],
+   "trick": "Cooked key no longer fits the lock."
+  },
+  {
+   "id": "che-u10-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Colloidal particles do not settle quickly. Reason: They show Brownian movement and carry like charges.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Constant knocks and repulsion keep them apart."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "These are the two main causes of stability."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is correct."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both are correct."
+    }
+   ],
+   "trick": "Kicked by molecules, pushed by charge: never at rest."
+  }
+ ]
+}

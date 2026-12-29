@@ -1,0 +1,736 @@
+{
+ "subject": "chemistry",
+ "unit": 3,
+ "title": "p-Block Elements II",
+ "bookBackCount": 18,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u03-b01",
+   "kind": "book",
+   "topic": "Ammonia",
+   "bookBack": 1,
+   "exams": [],
+   "q": "Three of these laboratory reagents need ammonia in their preparation. Which one is made with mercury(II) iodide and KOH instead?",
+   "options": [
+    {
+     "t": "Nessler's reagent",
+     "why": "It is alkaline K_2[HgI_4]. It detects ammonia but contains none."
+    },
+    {
+     "t": "Tollens' reagent",
+     "why": "This is ammoniacal silver nitrate."
+    },
+    {
+     "t": "The group III reagent, NH_4Cl with NH_4OH",
+     "why": "Ammonium hydroxide is ammonia in water."
+    },
+    {
+     "t": "The group IV reagent, NH_4OH with H_2S",
+     "why": "This also uses ammonium hydroxide."
+    }
+   ],
+   "trick": "Nessler looks for NH_3, so it cannot already have it."
+  },
+  {
+   "id": "che-u03-b02",
+   "kind": "book",
+   "topic": "Nitrogen",
+   "bookBack": 2,
+   "exams": [],
+   "q": "Nitrogen exists as N_2 gas, while phosphorus exists as P_4 with single bonds only. What ability of nitrogen explains this?",
+   "options": [
+    {
+     "t": "Its small 2p orbitals overlap sideways to form strong pi bonds",
+     "why": "Good pπ–pπ overlap gives the N≡N triple bond."
+    },
+    {
+     "t": "Its empty d orbitals accept electrons",
+     "why": "Nitrogen has no d orbitals in its valence shell."
+    },
+    {
+     "t": "Its very low electronegativity",
+     "why": "Nitrogen is highly electronegative."
+    },
+    {
+     "t": "Its large size compared with phosphorus",
+     "why": "Nitrogen is the smaller atom."
+    }
+   ],
+   "trick": "Small atoms stand close enough to hold hands sideways."
+  },
+  {
+   "id": "che-u03-b03",
+   "kind": "book",
+   "topic": "Group 15",
+   "bookBack": 3,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "An unknown element lies directly below nitrogen. How are its outermost electrons arranged?",
+   "options": [
+    {
+     "t": "3s^2 3p^3",
+     "why": "The element is phosphorus. Same group means five valence electrons, and period 3 means n = 3."
+    },
+    {
+     "t": "2s^2 2p^3",
+     "why": "This is nitrogen itself."
+    },
+    {
+     "t": "3s^2 3p^5",
+     "why": "This is chlorine in group 17."
+    },
+    {
+     "t": "4s^2 4p^3",
+     "why": "This is arsenic, one period lower."
+    }
+   ],
+   "trick": "Period = n. Group 15 = s^2p^3."
+  },
+  {
+   "id": "che-u03-b04",
+   "kind": "book",
+   "topic": "Phosphorus",
+   "bookBack": 4,
+   "exams": [],
+   "q": "A waxy solid kept under water is warmed with NaOH solution. The gas that bubbles out smells of rotten fish and catches fire by itself. What are the solid and the gas?",
+   "options": [
+    {
+     "t": "White phosphorus and phosphine",
+     "why": "P_4 + 3NaOH + 3H_2O → PH_3 + 3NaH_2PO_2. White phosphorus is stored under water because it ignites in air."
+    },
+    {
+     "t": "Red phosphorus and phosphine",
+     "why": "Red phosphorus does not react with alkali like this."
+    },
+    {
+     "t": "Sulphur and hydrogen sulphide",
+     "why": "H_2S smells of rotten eggs and does not self-ignite here."
+    },
+    {
+     "t": "White phosphorus and hydrogen",
+     "why": "Hydrogen has no smell."
+    }
+   ],
+   "trick": "White = Wild (reactive). Fishy smell = PH_3."
+  },
+  {
+   "id": "che-u03-b05",
+   "kind": "book",
+   "topic": "Phosphorus halides",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2023",
+    "Jun 2024"
+   ],
+   "q": "PCl_3 fumes in moist air because it reacts with water. Apart from HCl, which acid forms?",
+   "options": [
+    {
+     "t": "H_3PO_3",
+     "why": "PCl_3 + 3H_2O → H_3PO_3 + 3HCl. Phosphorus stays +3."
+    },
+    {
+     "t": "H_3PO_4",
+     "why": "This needs phosphorus +5, as in PCl_5."
+    },
+    {
+     "t": "H_3PO_2",
+     "why": "Phosphorus is only +1 here."
+    },
+    {
+     "t": "HNO_3",
+     "why": "There is no nitrogen in the reaction."
+    }
+   ],
+   "trick": "PCl_3 → acid ending in O_3. PCl_5 → O_4 (through POCl_3)."
+  },
+  {
+   "id": "che-u03-b06",
+   "kind": "book",
+   "topic": "Oxides of phosphorus",
+   "bookBack": 6,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Phosphorus burnt in a limited supply of air gives an oxide with P in the +3 state. What does this oxide give with cold water?",
+   "options": [
+    {
+     "t": "Phosphorous acid, H_3PO_3",
+     "why": "P_4O_6 + 6H_2O → 4H_3PO_3. The +3 state is kept."
+    },
+    {
+     "t": "Phosphoric acid, H_3PO_4",
+     "why": "This comes from P_4O_{10}, the +5 oxide."
+    },
+    {
+     "t": "Phosphine alone",
+     "why": "Phosphine appears with hot water, not cold."
+    },
+    {
+     "t": "Metaphosphoric acid, HPO_3",
+     "why": "This has phosphorus +5."
+    }
+   ],
+   "trick": "P_4O_6 (+3) → H_3PO_3 (+3). Keep the number the same."
+  },
+  {
+   "id": "che-u03-b07",
+   "kind": "book",
+   "topic": "Oxoacids of phosphorus",
+   "bookBack": 7,
+   "exams": [],
+   "q": "Only H joined to O can be replaced by a metal. H_4P_2O_5 has two P–H bonds. How many moles of NaOH neutralise one mole of it?",
+   "options": [
+    {
+     "t": "2",
+     "why": "Four hydrogens minus two on phosphorus leaves two P–OH groups, so it is dibasic."
+    },
+    {
+     "t": "4",
+     "why": "This counts the P–H hydrogens, which are not acidic."
+    },
+    {
+     "t": "1",
+     "why": "Both OH groups react."
+    },
+    {
+     "t": "3",
+     "why": "H_3PO_4 is the tribasic one."
+    }
+   ],
+   "trick": "Count OH, ignore P–H."
+  },
+  {
+   "id": "che-u03-b08",
+   "kind": "book",
+   "topic": "Oxoacids of phosphorus",
+   "bookBack": 8,
+   "exams": [],
+   "q": "A bottle holds 0.5 M H_3PO_4. What is its normality when all three hydrogens react?",
+   "options": [
+    {
+     "t": "1.5 N",
+     "why": "Normality = molarity × basicity = 0.5 × 3."
+    },
+    {
+     "t": "0.5 N",
+     "why": "This is right only for a monobasic acid."
+    },
+    {
+     "t": "1.0 N",
+     "why": "This treats the acid as dibasic."
+    },
+    {
+     "t": "0.17 N",
+     "why": "This divides by 3 instead of multiplying."
+    }
+   ],
+   "trick": "N = M × basicity. H_3PO_4 → multiply by 3."
+  },
+  {
+   "id": "che-u03-b09",
+   "kind": "book",
+   "topic": "Halogens",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Assertion: The F–F bond is weaker than the Cl–Cl bond. Reason: Lone pairs in the tiny F_2 molecule repel each other strongly.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Repulsion between close lone pairs weakens F–F. Exam versions often reverse both statements, which makes both false."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The repulsion is the accepted cause."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is correct."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both are correct as written here."
+    }
+   ],
+   "trick": "F_2 is crowded, so it breaks easily. Read which halogen is named first."
+  },
+  {
+   "id": "che-u03-b10",
+   "kind": "book",
+   "topic": "Halogens",
+   "bookBack": 10,
+   "exams": [],
+   "q": "One halogen can push out all the others from solutions of their salts. Which one, and why?",
+   "options": [
+    {
+     "t": "Fluorine, because its reduction potential is the highest",
+     "why": "It takes electrons most readily, helped by a weak F–F bond and high hydration energy of F^-."
+    },
+    {
+     "t": "Iodine, because it is the largest",
+     "why": "Size makes iodine the weakest oxidising agent here."
+    },
+    {
+     "t": "Chlorine, because it has the highest electron gain enthalpy",
+     "why": "That fact is true, but fluorine still oxidises better in water."
+    },
+    {
+     "t": "Bromine, because it is a liquid",
+     "why": "Physical state does not decide this."
+    }
+   ],
+   "trick": "Oxidising power: F > Cl > Br > I, straight down the group."
+  },
+  {
+   "id": "che-u03-b11",
+   "kind": "book",
+   "topic": "Hydrogen halides",
+   "bookBack": 11,
+   "exams": [],
+   "q": "Four hydrogen halides are heated slowly. Which one breaks up into its elements first?",
+   "options": [
+    {
+     "t": "HI",
+     "why": "The H–I bond is the longest and weakest, so HI is the least stable."
+    },
+    {
+     "t": "HF",
+     "why": "The H–F bond is the strongest, so HF lasts longest."
+    },
+    {
+     "t": "HCl",
+     "why": "Its bond is stronger than H–Br and H–I."
+    },
+    {
+     "t": "HBr",
+     "why": "It breaks after HI."
+    }
+   ],
+   "trick": "Longer bond, weaker bond: stability HF > HCl > HBr > HI."
+  },
+  {
+   "id": "che-u03-b12",
+   "kind": "book",
+   "topic": "Noble gases",
+   "bookBack": 12,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "Xenon forms several fluorides but neon forms none. Why is a compound such as NeF_2 not made?",
+   "options": [
+    {
+     "t": "Neon holds its electrons too tightly and has no d orbitals",
+     "why": "Its ionisation energy is very high, so bonding with fluorine does not pay."
+    },
+    {
+     "t": "Neon is larger than xenon",
+     "why": "Neon is much smaller."
+    },
+    {
+     "t": "Fluorine is too weak an oxidising agent for any noble gas",
+     "why": "Fluorine does react with xenon."
+    },
+    {
+     "t": "Neon is a solid at room temperature",
+     "why": "It is a gas."
+    }
+   ],
+   "trick": "Xe says yes, Ne says no."
+  },
+  {
+   "id": "che-u03-b13",
+   "kind": "book",
+   "topic": "Noble gases",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Cooling a mixture of He, Ne, Ar and Kr turns one gas into liquid before the others. Which one?",
+   "options": [
+    {
+     "t": "Kr",
+     "why": "It has the most electrons, so its dispersion forces are strongest and its boiling point highest."
+    },
+    {
+     "t": "Ar",
+     "why": "It comes second."
+    },
+    {
+     "t": "Ne",
+     "why": "Its forces are weak."
+    },
+    {
+     "t": "He",
+     "why": "It has the lowest boiling point of all and liquefies last."
+    }
+   ],
+   "trick": "Bigger atom, stickier atom."
+  },
+  {
+   "id": "che-u03-b14",
+   "kind": "book",
+   "topic": "Xenon compounds",
+   "bookBack": 14,
+   "exams": [
+    "Jul 2022",
+    "Mar 2026"
+   ],
+   "q": "XeF_6 is dropped into plenty of water, so every fluorine is replaced. What xenon compound remains?",
+   "options": [
+    {
+     "t": "XeO_3",
+     "why": "XeF_6 + 3H_2O → XeO_3 + 6HF. The +6 state is kept."
+    },
+    {
+     "t": "XeOF_4",
+     "why": "This forms with only one mole of water."
+    },
+    {
+     "t": "XeO_2F_2",
+     "why": "This forms with two moles of water."
+    },
+    {
+     "t": "XeF_4",
+     "why": "Water does not remove just two fluorines as F_2."
+    }
+   ],
+   "trick": "1 water → XeOF_4, 2 → XeO_2F_2, 3 → XeO_3."
+  },
+  {
+   "id": "che-u03-b15",
+   "kind": "book",
+   "topic": "Hydrogen halides",
+   "bookBack": 15,
+   "exams": [
+    "Mar 2024",
+    "Jun 2026"
+   ],
+   "q": "In water, HI gives up its proton more easily than HF does. Which property is mainly responsible?",
+   "options": [
+    {
+     "t": "The H–I bond is much weaker",
+     "why": "The bond must break to release H^+, so acid strength rises: HF < HCl < HBr < HI."
+    },
+    {
+     "t": "Iodine is more electronegative than fluorine",
+     "why": "Fluorine is the most electronegative element."
+    },
+    {
+     "t": "HI molecules are held by hydrogen bonds",
+     "why": "Hydrogen bonding is strong in HF, not in HI."
+    },
+    {
+     "t": "HI is lighter than HF",
+     "why": "HI is much heavier, and mass is not the cause."
+    }
+   ],
+   "trick": "Acid strength is the reverse of stability. HI: least stable, most acidic."
+  },
+  {
+   "id": "che-u03-b16",
+   "kind": "book",
+   "topic": "Halogens",
+   "bookBack": 16,
+   "exams": [],
+   "q": "Bond enthalpy usually falls from Cl_2 to I_2. Where does F_2 fit in this list?",
+   "options": [
+    {
+     "t": "Between Br_2 and I_2",
+     "why": "The order is Cl_2 > Br_2 > F_2 > I_2, because of lone pair repulsion in F_2."
+    },
+    {
+     "t": "Above Cl_2",
+     "why": "This is what size alone would suggest, but repulsion spoils it."
+    },
+    {
+     "t": "Between Cl_2 and Br_2",
+     "why": "Br_2 is still stronger than F_2."
+    },
+    {
+     "t": "Below I_2",
+     "why": "I_2 is slightly weaker than F_2."
+    }
+   ],
+   "trick": "“Clever Boys Fear Insects”: Cl > Br > F > I."
+  },
+  {
+   "id": "che-u03-b17",
+   "kind": "book",
+   "topic": "Oxoacids of halogens",
+   "bookBack": 17,
+   "exams": [],
+   "q": "Chlorine forms acids with one to four oxygen atoms. How does acid strength change as oxygens are added?",
+   "options": [
+    {
+     "t": "It rises, so HClO_4 is the strongest",
+     "why": "More oxygens spread the negative charge of the ion better, and Cl goes from +1 to +7."
+    },
+    {
+     "t": "It falls, so HClO is the strongest",
+     "why": "HClO is the weakest."
+    },
+    {
+     "t": "It stays the same, because all have one H",
+     "why": "The number of H atoms does not decide strength."
+    },
+    {
+     "t": "It rises up to HClO_2 and then falls",
+     "why": "There is no such peak."
+    }
+   ],
+   "trick": "More O, more acidic: ClO < ClO_2 < ClO_3 < ClO_4."
+  },
+  {
+   "id": "che-u03-b18",
+   "kind": "book",
+   "topic": "Nitric acid",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Copper turnings in concentrated nitric acid give a blue solution and brown fumes. What are the fumes, and what would dilute acid mainly give?",
+   "options": [
+    {
+     "t": "NO_2, and dilute acid gives NO",
+     "why": "Cu + 4HNO_3 (conc) → Cu(NO_3)_2 + 2NO_2 + 2H_2O. The dilute acid is reduced further, to NO."
+    },
+    {
+     "t": "NO, and dilute acid gives NO_2",
+     "why": "These are swapped. NO is colourless."
+    },
+    {
+     "t": "N_2O, and dilute acid gives H_2",
+     "why": "Copper does not release hydrogen from acids."
+    },
+    {
+     "t": "H_2, and dilute acid gives NO_2",
+     "why": "Hydrogen is colourless and does not form with copper."
+    }
+   ],
+   "trick": "Conc → 2 (NO_2, brown). Dilute → 1 (NO, colourless)."
+  },
+  {
+   "id": "che-u03-x01",
+   "kind": "exam",
+   "topic": "Mixed facts",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Which pairing of substance and fact is correct?",
+   "options": [
+    {
+     "t": "Borax: gives coloured beads that identify metal ions",
+     "why": "The borax bead test uses this. Other useful pairs are fluorine with strongest oxidiser, aluminium with most abundant metal, and sulphur with volcanic ash."
+    },
+    {
+     "t": "Fluorine: most abundant metal in the crust",
+     "why": "Fluorine is a non-metal. That title belongs to aluminium."
+    },
+    {
+     "t": "Sulphur: strongest oxidising agent",
+     "why": "That title belongs to fluorine."
+    },
+    {
+     "t": "Aluminium: a chalcogen found near volcanoes",
+     "why": "That is sulphur."
+    }
+   ],
+   "trick": "Bead = Borax, Bite = Fluorine, Bulk = Aluminium, Brimstone = Sulphur."
+  },
+  {
+   "id": "che-u03-x02",
+   "kind": "exam",
+   "topic": "Oxoacids of nitrogen",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Two HNO units joined through nitrogen give an unstable acid with nitrogen in the +1 state. What is its formula?",
+   "options": [
+    {
+     "t": "H_2N_2O_2",
+     "why": "This is hyponitrous acid, HO–N=N–OH."
+    },
+    {
+     "t": "HNO_2",
+     "why": "This is nitrous acid, with nitrogen +3."
+    },
+    {
+     "t": "HNO_3",
+     "why": "This is nitric acid, with nitrogen +5."
+    },
+    {
+     "t": "HNO_4",
+     "why": "This is pernitric acid."
+    }
+   ],
+   "trick": "HYPO = low: nitrogen only +1. Two N, two O, two H."
+  },
+  {
+   "id": "che-u03-x03",
+   "kind": "exam",
+   "topic": "Phosphine",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "A ship releases a gas that burns in air to a dense white cloud of oxide and hides it from view. Which gas suits this job?",
+   "options": [
+    {
+     "t": "Phosphine",
+     "why": "PH_3 burns to P_4O_{10} fumes, so it is used for smoke screens and in Holme's signal."
+    },
+    {
+     "t": "Ammonia",
+     "why": "It does not burn in air under ordinary conditions."
+    },
+    {
+     "t": "Nitrogen",
+     "why": "It is inert and gives no smoke."
+    },
+    {
+     "t": "Hydrogen chloride",
+     "why": "It does not burn."
+    }
+   ],
+   "trick": "PH_3 → Puffs of smoke."
+  },
+  {
+   "id": "che-u03-x04",
+   "kind": "exam",
+   "topic": "Noble gases",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "One noble gas is radioactive and has been used in cancer treatment as a source of gamma rays. Which one is it?",
+   "options": [
+    {
+     "t": "Radon",
+     "why": "Rn is the only one of these that is radioactive in all its forms."
+    },
+    {
+     "t": "Krypton",
+     "why": "It is used in fluorescent and airport lamps."
+    },
+    {
+     "t": "Argon",
+     "why": "It gives an inert atmosphere for welding."
+    },
+    {
+     "t": "Xenon",
+     "why": "It is used in high-speed flash lamps."
+    }
+   ],
+   "trick": "RAdon = RAdioactive = RAys."
+  },
+  {
+   "id": "che-u03-p01",
+   "kind": "practice",
+   "topic": "Interhalogens",
+   "bookBack": null,
+   "exams": [],
+   "q": "ClF_3 has three bond pairs and two lone pairs around chlorine. What is its shape?",
+   "options": [
+    {
+     "t": "T-shaped",
+     "why": "Five pairs are arranged as a trigonal bipyramid, with lone pairs in two equatorial places."
+    },
+    {
+     "t": "Trigonal planar",
+     "why": "This needs three bond pairs and no lone pair."
+    },
+    {
+     "t": "Pyramidal",
+     "why": "This needs three bond pairs and one lone pair."
+    },
+    {
+     "t": "Linear",
+     "why": "This needs only two bonded atoms."
+    }
+   ],
+   "trick": "AX_3 with 2 lone pairs = T."
+  },
+  {
+   "id": "che-u03-p02",
+   "kind": "practice",
+   "topic": "Sulphuric acid",
+   "bookBack": null,
+   "exams": [],
+   "q": "A few drops of concentrated H_2SO_4 on sugar leave a black mass. Which property is at work?",
+   "options": [
+    {
+     "t": "It removes water from the sugar",
+     "why": "C_{12}H_{22}O_{11} loses 11H_2O and leaves carbon. The acid acts as a dehydrating agent."
+    },
+    {
+     "t": "It neutralises the sugar",
+     "why": "Sugar is not a base."
+    },
+    {
+     "t": "It reduces the sugar",
+     "why": "The acid is an oxidising agent, not a reducing one."
+    },
+    {
+     "t": "It dissolves the sugar without change",
+     "why": "The black carbon shows that the sugar has changed."
+    }
+   ],
+   "trick": "Black = carbon left after water is stolen."
+  },
+  {
+   "id": "che-u03-p03",
+   "kind": "practice",
+   "topic": "Chlorine",
+   "bookBack": null,
+   "exams": [],
+   "q": "Chlorine is passed into cold, dilute NaOH. Which chlorine compounds form?",
+   "options": [
+    {
+     "t": "Sodium chloride and sodium hypochlorite",
+     "why": "Chlorine goes to −1 and +1. This is disproportionation."
+    },
+    {
+     "t": "Sodium chloride and sodium chlorate",
+     "why": "This happens with hot, concentrated alkali."
+    },
+    {
+     "t": "Sodium chloride only",
+     "why": "Some chlorine must be oxidised if some is reduced."
+    },
+    {
+     "t": "Sodium perchlorate only",
+     "why": "Chlorine does not reach +7 here."
+    }
+   ],
+   "trick": "COld → hypOchlorite. HOt → chlOrAte."
+  },
+  {
+   "id": "che-u03-p04",
+   "kind": "practice",
+   "topic": "Oxygen and ozone",
+   "bookBack": null,
+   "exams": [],
+   "q": "Ozone near the ground is measured by passing air through a buffered KI solution. What is seen, and why?",
+   "options": [
+    {
+     "t": "A brown colour, because iodide is oxidised to iodine",
+     "why": "O_3 + 2KI + H_2O → 2KOH + O_2 + I_2. The iodine is then titrated."
+    },
+    {
+     "t": "A green colour, because iodide is reduced",
+     "why": "Ozone oxidises, so iodide is not reduced."
+    },
+    {
+     "t": "A white solid, because KI crystallises",
+     "why": "No such change takes place."
+    },
+    {
+     "t": "No change, because ozone is inert",
+     "why": "Ozone is a strong oxidising agent."
+    }
+   ],
+   "trick": "O_3 + I^- = I_2 (brown)."
+  }
+ ]
+}

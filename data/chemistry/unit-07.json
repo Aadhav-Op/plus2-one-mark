@@ -1,0 +1,842 @@
+{
+ "subject": "chemistry",
+ "unit": 7,
+ "title": "Chemical Kinetics",
+ "bookBackCount": 25,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u07-b01",
+   "kind": "book",
+   "topic": "First order kinetics",
+   "bookBack": 1,
+   "exams": [],
+   "q": "A drug breaks down by a first order reaction with k = 0.02 per minute. Its starting concentration is C. Which expression gives the amount left after 2 hours?",
+   "options": [
+    {
+     "t": "C e^{−2.4}",
+     "why": "Use the same time unit: 120 min × 0.02 = 2.4. Then [A] = [A]_0e^{−kt}."
+    },
+    {
+     "t": "C e^{−0.04}",
+     "why": "This multiplies 0.02 by 2 without changing hours to minutes."
+    },
+    {
+     "t": "C(1 − e^{−2.4})",
+     "why": "This is the amount that has reacted."
+    },
+    {
+     "t": "C − 2.4",
+     "why": "This is the zero order form."
+    }
+   ],
+   "trick": "First check units of k and t. Then what is left = C e^{−kt}."
+  },
+  {
+   "id": "che-u07-b02",
+   "kind": "book",
+   "topic": "Zero order kinetics",
+   "bookBack": 2,
+   "exams": [],
+   "q": "A zero order reaction starting at 0.10 M has a half-life of 6 minutes. What is the half-life if it starts at 0.05 M?",
+   "options": [
+    {
+     "t": "3 minutes",
+     "why": "For zero order the half-life is [A]_0/2k, so half the concentration gives half the time."
+    },
+    {
+     "t": "6 minutes",
+     "why": "This is true only for first order."
+    },
+    {
+     "t": "12 minutes",
+     "why": "This is the second order behaviour."
+    },
+    {
+     "t": "1.5 minutes",
+     "why": "This would need the square of the concentration."
+    }
+   ],
+   "trick": "Zero order: more stuff, more time, in direct proportion."
+  },
+  {
+   "id": "che-u07-b03",
+   "kind": "book",
+   "topic": "Arrhenius equation",
+   "bookBack": 3,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "Rate constants are measured at many temperatures. Which plot gives a straight line sloping down?",
+   "options": [
+    {
+     "t": "ln k against 1/T",
+     "why": "ln k = ln A − E_a/(RT). The slope is −E_a/R."
+    },
+    {
+     "t": "ln k against T",
+     "why": "This gives a curve."
+    },
+    {
+     "t": "k against 1/T",
+     "why": "This also gives a curve."
+    },
+    {
+     "t": "k against T",
+     "why": "This rises steeply as a curve."
+    }
+   ],
+   "trick": "“ln k vs 1/T goes down”: slope = −E_a/R."
+  },
+  {
+   "id": "che-u07-b04",
+   "kind": "book",
+   "topic": "Half-life",
+   "bookBack": 4,
+   "exams": [],
+   "q": "A first order decay takes 40 s to fall from 0.8 M to 0.4 M. How long does it take to fall from 0.1 M to 0.05 M?",
+   "options": [
+    {
+     "t": "40 s",
+     "why": "The half-life of a first order reaction does not depend on concentration."
+    },
+    {
+     "t": "5 s",
+     "why": "This assumes time is proportional to concentration, as in zero order."
+    },
+    {
+     "t": "320 s",
+     "why": "This assumes second order behaviour."
+    },
+    {
+     "t": "It cannot be found without k",
+     "why": "k is known from the half-life, and the answer is the same half-life."
+    }
+   ],
+   "trick": "First order half-life never changes."
+  },
+  {
+   "id": "che-u07-b05",
+   "kind": "book",
+   "topic": "Rate expressions",
+   "bookBack": 5,
+   "exams": [],
+   "q": "For N_2 + 3H_2 → 2NH_3, hydrogen is used up at 0.6 mol L^{−1}s^{−1}. How fast does ammonia form?",
+   "options": [
+    {
+     "t": "0.4 mol L^{−1}s^{−1}",
+     "why": "Divide by the coefficient of H_2 and multiply by that of NH_3: 0.6 × 2/3."
+    },
+    {
+     "t": "0.9 mol L^{−1}s^{−1}",
+     "why": "This multiplies by 3/2 instead of 2/3."
+    },
+    {
+     "t": "0.2 mol L^{−1}s^{−1}",
+     "why": "This is the rate of the reaction, or the rate for N_2."
+    },
+    {
+     "t": "0.6 mol L^{−1}s^{−1}",
+     "why": "The rates are equal only if the coefficients are equal."
+    }
+   ],
+   "trick": "Rate ÷ own number = same for all."
+  },
+  {
+   "id": "che-u07-b06",
+   "kind": "book",
+   "topic": "Surface reactions",
+   "bookBack": 6,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "A gas decomposes on a hot metal surface. At very high pressure its order drops to zero. Why?",
+   "options": [
+    {
+     "t": "The surface is completely covered",
+     "why": "More gas cannot find free sites, so the rate stays constant. At low pressure, rate follows coverage and the order is one."
+    },
+    {
+     "t": "The gas stops touching the metal",
+     "why": "At high pressure the surface is full of gas."
+    },
+    {
+     "t": "The metal melts",
+     "why": "The order does not depend on melting."
+    },
+    {
+     "t": "The activation energy becomes zero",
+     "why": "The energy barrier is still there."
+    }
+   ],
+   "trick": "Low pressure: first order. Full surface: zero order."
+  },
+  {
+   "id": "che-u07-b07",
+   "kind": "book",
+   "topic": "Units",
+   "bookBack": 7,
+   "exams": [],
+   "q": "A rate law reads: rate = k[A]^{1/2}[B]. What are the units of k?",
+   "options": [
+    {
+     "t": "mol^{−1/2} L^{1/2} s^{−1}",
+     "why": "The order is 3/2. Units are (mol L^{−1})^{1−n} s^{−1} with n = 3/2."
+    },
+    {
+     "t": "s^{−1}",
+     "why": "This is for first order."
+    },
+    {
+     "t": "mol L^{−1} s^{−1}",
+     "why": "This is for zero order, and it is always the unit of rate."
+    },
+    {
+     "t": "mol^{−1} L s^{−1}",
+     "why": "This is for second order."
+    }
+   ],
+   "trick": "Unit of k: (mol L^{−1})^{1−n} s^{−1}. Unit of rate never changes."
+  },
+  {
+   "id": "che-u07-b08",
+   "kind": "book",
+   "topic": "Catalysis",
+   "bookBack": 8,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Two flasks run the same reaction, one with a catalyst. Which quantity is different for the catalysed flask?",
+   "options": [
+    {
+     "t": "The energy barrier to be crossed",
+     "why": "A catalyst gives a new path with lower activation energy."
+    },
+    {
+     "t": "The enthalpy change",
+     "why": "It depends only on reactants and products."
+    },
+    {
+     "t": "The entropy change",
+     "why": "This also depends only on the two end states."
+    },
+    {
+     "t": "The equilibrium constant",
+     "why": "Both directions speed up equally, so it is unchanged."
+    }
+   ],
+   "trick": "A catalyst digs a tunnel. It does not move the towns."
+  },
+  {
+   "id": "che-u07-b09",
+   "kind": "book",
+   "topic": "Arrhenius equation",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Suppose a reaction had no activation energy at all. What would its rate constant equal?",
+   "options": [
+    {
+     "t": "The frequency factor A",
+     "why": "k = Ae^{−E_a/RT}, and e^0 = 1."
+    },
+    {
+     "t": "Zero",
+     "why": "This would be the case for an infinitely high barrier."
+    },
+    {
+     "t": "Infinity",
+     "why": "The rate is still limited by the number of collisions."
+    },
+    {
+     "t": "E_a/R",
+     "why": "This is the size of the slope of the Arrhenius plot."
+    }
+   ],
+   "trick": "No hill to climb → k = A."
+  },
+  {
+   "id": "che-u07-b10",
+   "kind": "book",
+   "topic": "Energy profile",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A reversible reaction releases 30 kJ mol^{−1} in the forward direction. Its forward activation energy is 50 kJ mol^{−1}. What is the barrier for the reverse?",
+   "options": [
+    {
+     "t": "80 kJ mol^{−1}",
+     "why": "For an exothermic reaction the products lie lower, so the reverse climb is 50 + 30."
+    },
+    {
+     "t": "20 kJ mol^{−1}",
+     "why": "This is for an endothermic forward reaction."
+    },
+    {
+     "t": "50 kJ mol^{−1}",
+     "why": "Barriers are equal only if ΔH = 0."
+    },
+    {
+     "t": "30 kJ mol^{−1}",
+     "why": "This is only the enthalpy difference."
+    }
+   ],
+   "trick": "Going back up from a deeper valley costs more. Reverse = forward + heat released."
+  },
+  {
+   "id": "che-u07-b11",
+   "kind": "book",
+   "topic": "Arrhenius equation",
+   "bookBack": 11,
+   "exams": [],
+   "q": "A rate doubles when the temperature goes from T_1 to T_2. Which expression gives E_a?",
+   "options": [
+    {
+     "t": "2.303 R log 2 × T_1T_2/(T_2 − T_1)",
+     "why": "This comes from log(k_2/k_1) = (E_a/2.303R)(1/T_1 − 1/T_2)."
+    },
+    {
+     "t": "2.303 R log 2 × (T_2 − T_1)/(T_1T_2)",
+     "why": "The temperature term is upside down."
+    },
+    {
+     "t": "R log 2 × (T_1 + T_2)",
+     "why": "The equation has a difference, not a sum."
+    },
+    {
+     "t": "2.303 log 2/(R T_1T_2)",
+     "why": "R must be on top."
+    }
+   ],
+   "trick": "Product over difference: T_1T_2/(T_2 − T_1)."
+  },
+  {
+   "id": "che-u07-b12",
+   "kind": "book",
+   "topic": "First order kinetics",
+   "bookBack": 12,
+   "exams": [],
+   "q": "A gas isomerises by first order kinetics with half-life 5 hours. It starts at 0.4 M. What is its concentration after 15 hours?",
+   "options": [
+    {
+     "t": "0.05 M",
+     "why": "15 h is three half-lives: 0.4 → 0.2 → 0.1 → 0.05."
+    },
+    {
+     "t": "0.1 M",
+     "why": "This is after two half-lives."
+    },
+    {
+     "t": "0.13 M",
+     "why": "This divides by 3, but each half-life halves the amount."
+    },
+    {
+     "t": "0.2 M",
+     "why": "This is after one half-life."
+    }
+   ],
+   "trick": "Before using logs, check whether t is a whole number of half-lives."
+  },
+  {
+   "id": "che-u07-b13",
+   "kind": "book",
+   "topic": "First order kinetics",
+   "bookBack": 13,
+   "exams": [],
+   "q": "How many half-lives does a first order reaction need to be 75% complete?",
+   "options": [
+    {
+     "t": "2",
+     "why": "After one half-life 50% is left. After two, 25% is left, so 75% is done."
+    },
+    {
+     "t": "1.5",
+     "why": "This is a guess from 75 ÷ 50. The decay is not linear."
+    },
+    {
+     "t": "3",
+     "why": "Three half-lives give 87.5%."
+    },
+    {
+     "t": "4",
+     "why": "Four half-lives give 93.75%."
+    }
+   ],
+   "trick": "50, 75, 87.5, 93.75 for 1, 2, 3, 4 half-lives."
+  },
+  {
+   "id": "che-u07-b14",
+   "kind": "book",
+   "topic": "Half-life",
+   "bookBack": 14,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "A first order reaction starts at 0.5 M and has rate constant k. Which expression gives its half-life?",
+   "options": [
+    {
+     "t": "ln 2/k",
+     "why": "This equals 0.6932/k, whatever the starting concentration."
+    },
+    {
+     "t": "0.5/2k",
+     "why": "This is the zero order formula."
+    },
+    {
+     "t": "1/(0.5k)",
+     "why": "This is the second order formula."
+    },
+    {
+     "t": "2.303/k",
+     "why": "This is the time for 90% completion."
+    }
+   ],
+   "trick": "If the question gives a concentration for first order half-life, ignore it. It is bait."
+  },
+  {
+   "id": "che-u07-b15",
+   "kind": "book",
+   "topic": "Rate law",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Doubling [P] doubles the rate. Doubling [Q] makes it four times larger. What is the rate law?",
+   "options": [
+    {
+     "t": "k[P][Q]^2",
+     "why": "2^1 = 2, so P has order 1. 2^2 = 4, so Q has order 2."
+    },
+    {
+     "t": "k[P]^2[Q]",
+     "why": "The two orders are swapped."
+    },
+    {
+     "t": "k[P][Q]^4",
+     "why": "The factor 4 is not the order. The order is the power of 2."
+    },
+    {
+     "t": "k[P]^2[Q]^2",
+     "why": "Doubling P would then give four times."
+    }
+   ],
+   "trick": "Rate factor = 2^{order}. ×1, ×2, ×4, ×8 → 0, 1, 2, 3."
+  },
+  {
+   "id": "che-u07-b16",
+   "kind": "book",
+   "topic": "Assertion and reason",
+   "bookBack": 16,
+   "exams": [],
+   "q": "Assertion: For a first order reaction, tripling the concentration triples the rate. Reason: The rate constant also becomes three times larger.",
+   "options": [
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "Rate = k[A]. The constant k changes only with temperature or a catalyst."
+    },
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "k does not depend on concentration."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The reason itself is wrong."
+    },
+    {
+     "t": "Both are false",
+     "why": "The assertion is correct for first order."
+    }
+   ],
+   "trick": "k is called a constant for a reason. Only T and catalyst move it."
+  },
+  {
+   "id": "che-u07-b17",
+   "kind": "book",
+   "topic": "Units",
+   "bookBack": 17,
+   "exams": [
+    "Sep 2020",
+    "Jun 2023",
+    "Mar 2024"
+   ],
+   "q": "A table lists k = 3.2 × 10^{−4} s^{−1} with no other details. What can you say about the reaction?",
+   "options": [
+    {
+     "t": "It is first order",
+     "why": "The unit s^{−1}, with no concentration, belongs only to first order."
+    },
+    {
+     "t": "It is zero order",
+     "why": "The unit would be mol L^{−1} s^{−1}."
+    },
+    {
+     "t": "It is second order",
+     "why": "The unit would be L mol^{−1} s^{−1}."
+    },
+    {
+     "t": "Nothing, because the order cannot be known from k",
+     "why": "The unit of k reveals the order."
+    }
+   ],
+   "trick": "Only “per second” → first order."
+  },
+  {
+   "id": "che-u07-b18",
+   "kind": "book",
+   "topic": "Rate expressions",
+   "bookBack": 18,
+   "exams": [],
+   "q": "In 2N_2O_5 → 4NO_2 + O_2, oxygen forms at 0.01 mol L^{−1}s^{−1}. At what rates do N_2O_5 disappear and NO_2 form?",
+   "options": [
+    {
+     "t": "0.02 and 0.04 mol L^{−1}s^{−1}",
+     "why": "Rates follow the coefficients 2 : 4 : 1."
+    },
+    {
+     "t": "0.04 and 0.02 mol L^{−1}s^{−1}",
+     "why": "The two are swapped."
+    },
+    {
+     "t": "0.005 and 0.0025 mol L^{−1}s^{−1}",
+     "why": "This divides instead of multiplying."
+    },
+    {
+     "t": "0.01 and 0.01 mol L^{−1}s^{−1}",
+     "why": "The coefficients are not equal."
+    }
+   ],
+   "trick": "N_2O_5 : NO_2 : O_2 = 2 : 4 : 1."
+  },
+  {
+   "id": "che-u07-b19",
+   "kind": "book",
+   "topic": "Rate expressions",
+   "bookBack": 19,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Hydrogen peroxide decomposes and gives 16 g of O_2 each minute. How many moles of water form each minute?",
+   "options": [
+    {
+     "t": "1.0",
+     "why": "16 g is 0.5 mol O_2. From 2H_2O_2 → 2H_2O + O_2, water is twice the oxygen."
+    },
+    {
+     "t": "0.5",
+     "why": "This equals the oxygen, but the ratio is 2 : 1."
+    },
+    {
+     "t": "0.25",
+     "why": "This halves instead of doubling."
+    },
+    {
+     "t": "2.0",
+     "why": "This treats 16 g as one mole of O_2."
+    }
+   ],
+   "trick": "Grams → moles first (O_2 = 32), then × 2 for water."
+  },
+  {
+   "id": "che-u07-b20",
+   "kind": "book",
+   "topic": "Order of reaction",
+   "bookBack": 20,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "The half-life of a reaction becomes three times longer when the starting concentration is tripled. What is the order?",
+   "options": [
+    {
+     "t": "Zero",
+     "why": "Half-life is proportional to [A]_0^{1−n}. Direct proportion means n = 0."
+    },
+    {
+     "t": "One",
+     "why": "The half-life would not change."
+    },
+    {
+     "t": "Two",
+     "why": "The half-life would become one third."
+    },
+    {
+     "t": "Three",
+     "why": "The half-life would become one ninth."
+    }
+   ],
+   "trick": "Half-life goes UP with concentration → zero. Same → one. DOWN → two."
+  },
+  {
+   "id": "che-u07-b21",
+   "kind": "book",
+   "topic": "First order kinetics",
+   "bookBack": 21,
+   "exams": [],
+   "q": "Gas A breaks into three gases, all in one vessel: A → B + C + D. The pressure rises from P_0 to P. How much has the pressure of A dropped?",
+   "options": [
+    {
+     "t": "(P − P_0)/2",
+     "why": "If A falls by x, the total is P_0 + 2x. So x = (P − P_0)/2, and A left is (3P_0 − P)/2."
+    },
+    {
+     "t": "P − P_0",
+     "why": "This is the total rise, which is 2x."
+    },
+    {
+     "t": "(P − P_0)/3",
+     "why": "One gas becomes three, so the net gain is two, not three."
+    },
+    {
+     "t": "P_0 − P",
+     "why": "This is negative."
+    }
+   ],
+   "trick": "1 → 3 means rise = 2x. Then k = (2.303/t) log[2P_0/(3P_0 − P)]."
+  },
+  {
+   "id": "che-u07-b22",
+   "kind": "book",
+   "topic": "First order kinetics",
+   "bookBack": 22,
+   "exams": [
+    "May 2022",
+    "Jun 2025"
+   ],
+   "q": "A first order reaction is 87.5% complete in 90 minutes. When was it 50% complete?",
+   "options": [
+    {
+     "t": "At 30 minutes",
+     "why": "87.5% done means 1/8 is left, which is three half-lives. 90 ÷ 3 = 30."
+    },
+    {
+     "t": "At 45 minutes",
+     "why": "This halves the time, but the decay is not linear."
+    },
+    {
+     "t": "At 51 minutes",
+     "why": "This uses simple proportion, 50/87.5 × 90."
+    },
+    {
+     "t": "At 60 minutes",
+     "why": "By then 75% is complete."
+    }
+   ],
+   "trick": "Turn “% done” into “fraction left”: 1/2, 1/4, 1/8."
+  },
+  {
+   "id": "che-u07-b23",
+   "kind": "book",
+   "topic": "Radioactive decay",
+   "bookBack": 23,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "A sample of an isotope with half-life 8 days is left for 32 days. What fraction remains?",
+   "options": [
+    {
+     "t": "1/16",
+     "why": "32 ÷ 8 = 4 half-lives, and (1/2)^4 = 1/16."
+    },
+    {
+     "t": "1/4",
+     "why": "This just divides 8 by 32."
+    },
+    {
+     "t": "1/8",
+     "why": "This is after three half-lives."
+    },
+    {
+     "t": "1/32",
+     "why": "This is after five half-lives."
+    }
+   ],
+   "trick": "n = total time ÷ half-life. Left = 1/2^n."
+  },
+  {
+   "id": "che-u07-b24",
+   "kind": "book",
+   "topic": "Order of reaction",
+   "bookBack": 24,
+   "exams": [],
+   "q": "How can a half-life measurement tell first order from second order?",
+   "options": [
+    {
+     "t": "Only the second order half-life changes with starting concentration",
+     "why": "First order: 0.693/k. Second order: 1/(k[A]_0)."
+    },
+    {
+     "t": "Only the first order half-life changes with starting concentration",
+     "why": "This is the reverse."
+    },
+    {
+     "t": "Only first order reactions can be catalysed",
+     "why": "Any order can be catalysed."
+    },
+    {
+     "t": "Second order rates do not depend on concentration",
+     "why": "They depend on it even more strongly."
+    }
+   ],
+   "trick": "First = fixed half-life."
+  },
+  {
+   "id": "che-u07-b25",
+   "kind": "book",
+   "topic": "Radioactive decay",
+   "bookBack": 25,
+   "exams": [],
+   "q": "After 3 hours only 1/64 of a radioactive sample remains. What is its half-life?",
+   "options": [
+    {
+     "t": "30 minutes",
+     "why": "1/64 = (1/2)^6, so six half-lives take 180 minutes."
+    },
+    {
+     "t": "60 minutes",
+     "why": "This is for 1/8."
+    },
+    {
+     "t": "45 minutes",
+     "why": "This is for 1/16."
+    },
+    {
+     "t": "20 minutes",
+     "why": "This is for 1/512."
+    }
+   ],
+   "trick": "Write the fraction as a power of 1/2: 16 → 4, 32 → 5, 64 → 6."
+  },
+  {
+   "id": "che-u07-x01",
+   "kind": "exam",
+   "topic": "Half-life",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "A chemist notes the moment when exactly half of the starting reactant is left. What is the time from the start to this moment called?",
+   "options": [
+    {
+     "t": "Half-life period",
+     "why": "It is the time in which the concentration falls to one half of its first value."
+    },
+    {
+     "t": "Order of the reaction",
+     "why": "Order is a number from the rate law, not a time."
+    },
+    {
+     "t": "Rate constant",
+     "why": "This is the rate at unit concentration."
+    },
+    {
+     "t": "Average rate",
+     "why": "This is change in concentration divided by time."
+    }
+   ],
+   "trick": "Half left = half-life."
+  },
+  {
+   "id": "che-u07-p01",
+   "kind": "practice",
+   "topic": "Molecularity",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which statement about order and molecularity is correct?",
+   "options": [
+    {
+     "t": "Order can be zero or a fraction, but molecularity cannot",
+     "why": "Order comes from experiment. Molecularity counts the particles in one elementary step."
+    },
+    {
+     "t": "Molecularity can be zero, but order cannot",
+     "why": "This is the reverse."
+    },
+    {
+     "t": "Both must be whole numbers",
+     "why": "Order can be a fraction."
+    },
+    {
+     "t": "Both are found only from the balanced equation",
+     "why": "Order must be measured."
+    }
+   ],
+   "trick": "ORDER = OR any number. MOLEcularity = count of MOLEcules."
+  },
+  {
+   "id": "che-u07-p02",
+   "kind": "practice",
+   "topic": "Pseudo first order",
+   "bookBack": null,
+   "exams": [],
+   "q": "Ethyl acetate is hydrolysed in a large excess of water. Why does the reaction behave as first order?",
+   "options": [
+    {
+     "t": "The concentration of water hardly changes",
+     "why": "Water becomes part of the constant, so rate = k'[ester]."
+    },
+    {
+     "t": "Water does not take part",
+     "why": "Water is a reactant."
+    },
+    {
+     "t": "The ester is present in large excess",
+     "why": "Water is in excess, not the ester."
+    },
+    {
+     "t": "The acid is used up",
+     "why": "The acid is a catalyst and is recovered."
+    }
+   ],
+   "trick": "PSEUDO first order: one reactant is an ocean."
+  },
+  {
+   "id": "che-u07-p03",
+   "kind": "practice",
+   "topic": "Collision theory",
+   "bookBack": null,
+   "exams": [],
+   "q": "Many collisions between molecules have enough energy but still give no product. What is missing?",
+   "options": [
+    {
+     "t": "The right orientation",
+     "why": "Molecules must also face each other correctly. This is the steric or probability factor."
+    },
+    {
+     "t": "A lower temperature",
+     "why": "Lower temperature reduces energetic collisions."
+    },
+    {
+     "t": "A larger ΔH",
+     "why": "The enthalpy change does not decide success."
+    },
+    {
+     "t": "More product molecules",
+     "why": "Product does not help the forward collision."
+    }
+   ],
+   "trick": "Energy + correct angle = success, like a key in a lock."
+  },
+  {
+   "id": "che-u07-p04",
+   "kind": "practice",
+   "topic": "Temperature",
+   "bookBack": null,
+   "exams": [],
+   "q": "For many reactions near room temperature, what does a rise of 10 °C do?",
+   "options": [
+    {
+     "t": "It roughly doubles the rate constant",
+     "why": "Many more molecules can cross the barrier."
+    },
+    {
+     "t": "It halves the activation energy",
+     "why": "E_a stays nearly the same."
+    },
+    {
+     "t": "It doubles the number of collisions",
+     "why": "Collisions rise only slightly. Energetic ones rise a lot."
+    },
+    {
+     "t": "It has no effect on k",
+     "why": "k depends strongly on temperature."
+    }
+   ],
+   "trick": "10 degrees → 2 times."
+  }
+ ]
+}

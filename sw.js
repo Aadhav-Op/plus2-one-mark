@@ -1,6 +1,6 @@
 // Works offline: tries the network first so updates arrive, and falls back to the saved copy.
-const CACHE="plus2-v1";
-const FILES=["./","index.html","manifest.json","app/style.css","app/app.js","data/subjects.json","data/chemistry/unit-01.json","data/chemistry/exams.json","fonts/outfit-latin-400-normal.woff2","fonts/outfit-latin-600-normal.woff2","fonts/zilla-slab-latin-600-normal.woff2","icons/icon-192.png","icons/icon-512.png"];
+const CACHE="plus2-v2";
+const FILES=["./","index.html","manifest.json","app/style.css","app/app.js","data/subjects.json","data/chemistry/unit-01.json","data/chemistry/unit-02.json","data/chemistry/unit-03.json","data/chemistry/unit-04.json","data/chemistry/unit-05.json","data/chemistry/unit-06.json","data/chemistry/unit-07.json","data/chemistry/unit-08.json","data/chemistry/unit-09.json","data/chemistry/unit-10.json","data/chemistry/unit-11.json","data/chemistry/unit-12.json","data/chemistry/unit-13.json","data/chemistry/unit-14.json","data/chemistry/unit-15.json","data/chemistry/exams.json","fonts/outfit-latin-400-normal.woff2","fonts/outfit-latin-600-normal.woff2","fonts/zilla-slab-latin-600-normal.woff2","icons/icon-192.png","icons/icon-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("plus2-")&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{

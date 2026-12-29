@@ -1,0 +1,899 @@
+{
+ "subject": "chemistry",
+ "unit": 14,
+ "title": "Biomolecules",
+ "bookBackCount": 25,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u14-b01",
+   "kind": "book",
+   "topic": "Optical rotation",
+   "bookBack": 1,
+   "exams": [],
+   "q": "Four sugar solutions are placed in a polarimeter. One of them turns the plane to the left even though it belongs to the D family. Which one?",
+   "options": [
+    {
+     "t": "Fructose",
+     "why": "D(−)-fructose is laevorotatory. D tells about structure, while (−) tells about rotation."
+    },
+    {
+     "t": "Glucose",
+     "why": "D(+)-glucose turns it to the right."
+    },
+    {
+     "t": "Galactose",
+     "why": "D(+)-galactose turns it to the right."
+    },
+    {
+     "t": "Ribose with a (+) sign",
+     "why": "A (+) sign means right by definition."
+    }
+   ],
+   "trick": "Fructose = laevulose = left. Dextrose = glucose = right."
+  },
+  {
+   "id": "che-u14-b02",
+   "kind": "book",
+   "topic": "Configuration",
+   "bookBack": 2,
+   "exams": [],
+   "q": "In a Fischer projection of a four-carbon aldose, both OH groups are on the right. What is the sugar?",
+   "options": [
+    {
+     "t": "D-Erythrose",
+     "why": "The lowest chiral OH is on the right, so it is D. OH groups on the same side mean erythrose."
+    },
+    {
+     "t": "D-Threose",
+     "why": "Its OH groups are on opposite sides."
+    },
+    {
+     "t": "L-Erythrose",
+     "why": "Both OH groups would be on the left."
+    },
+    {
+     "t": "L-Threose",
+     "why": "The lowest OH would be on the left, with the other on the right."
+    }
+   ],
+   "trick": "Bottom OH right = D. Erythro = same side, Threo = across."
+  },
+  {
+   "id": "che-u14-b03",
+   "kind": "book",
+   "topic": "Reducing sugars",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Four sugars are warmed with Fehling's solution. Which one leaves it blue?",
+   "options": [
+    {
+     "t": "Sucrose",
+     "why": "Both anomeric carbons are locked in the bond between glucose and fructose, so no free CHO can form."
+    },
+    {
+     "t": "Maltose",
+     "why": "One glucose unit has a free anomeric carbon."
+    },
+    {
+     "t": "Lactose",
+     "why": "Its glucose unit is free to open."
+    },
+    {
+     "t": "Fructose",
+     "why": "It changes to an aldose in alkali and reduces the reagent."
+    }
+   ],
+   "trick": "SUcrose = SUrrendered both ends = non-reducing."
+  },
+  {
+   "id": "che-u14-b04",
+   "kind": "book",
+   "topic": "Reactions of glucose",
+   "bookBack": 4,
+   "exams": [],
+   "q": "Glucose adds HCN, and the product is hydrolysed and then heated with HI and red phosphorus. How many carbons are in the straight-chain acid formed?",
+   "options": [
+    {
+     "t": "7",
+     "why": "HCN adds one carbon, hydrolysis gives COOH, and HI removes all OH groups. The product is heptanoic acid."
+    },
+    {
+     "t": "6",
+     "why": "This forgets the carbon of HCN."
+    },
+    {
+     "t": "5",
+     "why": "No carbon is lost."
+    },
+    {
+     "t": "8",
+     "why": "Only one HCN adds."
+    }
+   ],
+   "trick": "6 + 1 = 7 → HEPTanoic. HI alone on glucose gives n-hexane."
+  },
+  {
+   "id": "che-u14-b05",
+   "kind": "book",
+   "topic": "Sucrose",
+   "bookBack": 5,
+   "exams": [],
+   "q": "A cane sugar solution reads +66.6°. After warming with dilute acid it reads about −20°. What has happened?",
+   "options": [
+    {
+     "t": "It has split into equal glucose and fructose, and fructose rotates more strongly to the left",
+     "why": "+52.5° and −92.4° give a net negative value. The product is called invert sugar."
+    },
+    {
+     "t": "It has changed into starch",
+     "why": "Hydrolysis breaks sugars. It does not build them."
+    },
+    {
+     "t": "It has changed into its mirror image",
+     "why": "Then the reading would be exactly −66.6°."
+    },
+    {
+     "t": "The acid itself rotates light to the left",
+     "why": "Mineral acids are not optically active."
+    }
+   ],
+   "trick": "INVERT sugar: the sign is inverted. Fructose pulls harder."
+  },
+  {
+   "id": "che-u14-b06",
+   "kind": "book",
+   "topic": "Nucleic acids",
+   "bookBack": 6,
+   "exams": [],
+   "q": "A gene is copied, the copy is read, and an enzyme is made. Which order of molecules shows this flow?",
+   "options": [
+    {
+     "t": "DNA, RNA, protein",
+     "why": "Copying DNA to RNA is transcription, and RNA to protein is translation."
+    },
+    {
+     "t": "RNA, protein, DNA",
+     "why": "Protein is not used to write DNA."
+    },
+    {
+     "t": "Protein, RNA, DNA",
+     "why": "This is the reverse."
+    },
+    {
+     "t": "DNA, protein, RNA",
+     "why": "RNA must come before protein."
+    }
+   ],
+   "trick": "Do Read Properly: DNA → RNA → Protein."
+  },
+  {
+   "id": "che-u14-b07",
+   "kind": "book",
+   "topic": "Proteins",
+   "bookBack": 7,
+   "exams": [],
+   "q": "COOH of glycine and NH_2 of alanine lose water. What is the new link between them called?",
+   "options": [
+    {
+     "t": "Peptide bond",
+     "why": "It is an amide link, –CO–NH–, which joins amino acids in proteins."
+    },
+    {
+     "t": "Glycosidic bond",
+     "why": "This joins sugar units."
+    },
+    {
+     "t": "Phosphodiester bond",
+     "why": "This joins nucleotides."
+    },
+    {
+     "t": "Disulphide bond",
+     "why": "This joins two sulphur atoms in cysteine units."
+    }
+   ],
+   "trick": "Peptide–Protein, Glyco–suGar, Phospho–DNA."
+  },
+  {
+   "id": "che-u14-b08",
+   "kind": "book",
+   "topic": "Amino acids",
+   "bookBack": 8,
+   "exams": [],
+   "q": "An amino acid is achiral if its alpha carbon carries two identical groups. Which one fits?",
+   "options": [
+    {
+     "t": "H_2N–C(CH_3)_2–COOH",
+     "why": "Two methyl groups make the alpha carbon achiral. Serine with a second CH_2OH group works in the same way."
+    },
+    {
+     "t": "H_2N–CH(CH_3)–COOH",
+     "why": "This is alanine, with four different groups."
+    },
+    {
+     "t": "H_2N–CH(CH_2OH)–COOH",
+     "why": "This is serine, with four different groups."
+    },
+    {
+     "t": "H_2N–CH(CH_2C_6H_5)–COOH",
+     "why": "This is phenylalanine, with four different groups."
+    }
+   ],
+   "trick": "Twins on the alpha carbon = achiral."
+  },
+  {
+   "id": "che-u14-b09",
+   "kind": "book",
+   "topic": "Nucleic acids",
+   "bookBack": 9,
+   "exams": [],
+   "q": "One OH group makes the sugar of RNA different from that of DNA. On which carbon is it, and which has it?",
+   "options": [
+    {
+     "t": "Carbon 2', and RNA has it",
+     "why": "RNA has ribose. DNA has 2'-deoxyribose, which means the oxygen on carbon 2' is missing."
+    },
+    {
+     "t": "Carbon 2', and DNA has it",
+     "why": "“Deoxy” means without oxygen."
+    },
+    {
+     "t": "Carbon 3', and RNA has it",
+     "why": "Both sugars have OH on carbon 3'."
+    },
+    {
+     "t": "Carbon 5', and DNA has it",
+     "why": "Both sugars have oxygen on carbon 5'."
+    }
+   ],
+   "trick": "DEoxy = minus Oxygen, at 2'."
+  },
+  {
+   "id": "che-u14-b10",
+   "kind": "book",
+   "topic": "Amino acids",
+   "bookBack": 10,
+   "exams": [],
+   "q": "Solid amino acids melt at high temperatures and dissolve in water rather than in ether. Which form explains this?",
+   "options": [
+    {
+     "t": "A dipolar ion with NH_3^+ and COO^-",
+     "why": "This is the zwitterion. It behaves like a salt inside one molecule."
+    },
+    {
+     "t": "A neutral molecule with NH_2 and COOH",
+     "why": "Such a molecule would melt low and dissolve in ether."
+    },
+    {
+     "t": "A cation with NH_3^+ and COOH",
+     "why": "This exists in strong acid."
+    },
+    {
+     "t": "An anion with NH_2 and COO^-",
+     "why": "This exists in strong alkali."
+    }
+   ],
+   "trick": "ZWITTERion = both charges in one body."
+  },
+  {
+   "id": "che-u14-b11",
+   "kind": "book",
+   "topic": "Vitamins",
+   "bookBack": 11,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Our cells can build hormones, enzymes and DNA. Which substances must mostly come from food?",
+   "options": [
+    {
+     "t": "Vitamins",
+     "why": "The body cannot make most of them, or not enough of them. That is why lack of them causes disease."
+    },
+    {
+     "t": "Nucleic acids",
+     "why": "Cells build these for themselves."
+    },
+    {
+     "t": "Enzymes",
+     "why": "These are proteins made in cells."
+    },
+    {
+     "t": "Hormones",
+     "why": "These are made by glands."
+    }
+   ],
+   "trick": "VITal for life, but bought from outside."
+  },
+  {
+   "id": "che-u14-b12",
+   "kind": "book",
+   "topic": "Fructose",
+   "bookBack": 12,
+   "exams": [],
+   "q": "In open-chain fructose, one carbon has a double bond to oxygen and all the others have only single bonds. What are the numbers of sp^2 and sp^3 carbons?",
+   "options": [
+    {
+     "t": "1 and 5",
+     "why": "Carbon 2 is C=O, so it is sp^2. The other five are sp^3."
+    },
+    {
+     "t": "2 and 4",
+     "why": "There is only one double bond."
+    },
+    {
+     "t": "0 and 6",
+     "why": "This is for the closed ring form."
+    },
+    {
+     "t": "5 and 1",
+     "why": "These are swapped."
+    }
+   ],
+   "trick": "Six carbons in all, one C=O."
+  },
+  {
+   "id": "che-u14-b13",
+   "kind": "book",
+   "topic": "Vitamins",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Match vitamin numbers with names. Which one is riboflavin?",
+   "options": [
+    {
+     "t": "B_2",
+     "why": "B_1 is thiamine, B_2 is riboflavin, B_3 is niacin and B_6 is pyridoxine."
+    },
+    {
+     "t": "B_1",
+     "why": "This is thiamine."
+    },
+    {
+     "t": "B_6",
+     "why": "This is pyridoxine."
+    },
+    {
+     "t": "B_{12}",
+     "why": "This is cobalamin."
+    }
+   ],
+   "trick": "“The Rhythm Nearly Proved Contagious”: Thiamine 1, Riboflavin 2, Niacin 3, Pyridoxine 6, Cobalamin 12."
+  },
+  {
+   "id": "che-u14-b14",
+   "kind": "book",
+   "topic": "Nucleic acids",
+   "bookBack": 14,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "DNA has two bases with a single ring and two with a double ring. Which are the single-ring ones?",
+   "options": [
+    {
+     "t": "Cytosine and thymine",
+     "why": "These are pyrimidines. Adenine and guanine are purines, with two rings."
+    },
+    {
+     "t": "Adenine and guanine",
+     "why": "These have two fused rings."
+    },
+    {
+     "t": "Cytosine and guanine",
+     "why": "Guanine is a purine."
+    },
+    {
+     "t": "Thymine and adenine",
+     "why": "Adenine is a purine."
+    }
+   ],
+   "trick": "CUT the PYramid: Cytosine, Uracil, Thymine are PYrimidines.",
+   "note": "The book and exam papers print “thiamine” here. The base is thymine. Thiamine is vitamin B_1."
+  },
+  {
+   "id": "che-u14-b15",
+   "kind": "book",
+   "topic": "Configuration",
+   "bookBack": 15,
+   "exams": [],
+   "q": "In the Fischer projection of an amino acid, COOH is at the top and the side chain is at the bottom. Where is NH_2 in the L form?",
+   "options": [
+    {
+     "t": "On the left",
+     "why": "L amino acids have NH_2 on the left. Natural proteins are built from them."
+    },
+    {
+     "t": "On the right",
+     "why": "This is the D form."
+    },
+    {
+     "t": "At the top",
+     "why": "COOH is there."
+    },
+    {
+     "t": "At the bottom",
+     "why": "The side chain is there."
+    }
+   ],
+   "trick": "L = Left, with COOH on top."
+  },
+  {
+   "id": "che-u14-b16",
+   "kind": "book",
+   "topic": "Proteins",
+   "bookBack": 16,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "A protein chain coils like a spring, held by hydrogen bonds between C=O and N–H groups. Which level of structure is this?",
+   "options": [
+    {
+     "t": "Secondary",
+     "why": "Alpha helix and beta sheet are secondary structures."
+    },
+    {
+     "t": "Primary",
+     "why": "This is only the order of amino acids."
+    },
+    {
+     "t": "Tertiary",
+     "why": "This is the folding of the whole chain into a 3D shape."
+    },
+    {
+     "t": "Quaternary",
+     "why": "This is the joining of two or more chains."
+    }
+   ],
+   "trick": "1 = order, 2 = coil or sheet, 3 = fold, 4 = team."
+  },
+  {
+   "id": "che-u14-b17",
+   "kind": "book",
+   "topic": "Vitamins",
+   "bookBack": 17,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "Extra vitamin of one kind is washed out in urine every day, so it must be eaten often. Which one is it?",
+   "options": [
+    {
+     "t": "Vitamin C",
+     "why": "Vitamins B and C dissolve in water. A, D, E and K dissolve in fat and are stored."
+    },
+    {
+     "t": "Vitamin D",
+     "why": "It is fat-soluble."
+    },
+    {
+     "t": "Vitamin A",
+     "why": "It is stored in the liver."
+    },
+    {
+     "t": "Vitamin E",
+     "why": "It is fat-soluble."
+    }
+   ],
+   "trick": "Fat = KEDA (or ADEK). Water = B and C."
+  },
+  {
+   "id": "che-u14-b18",
+   "kind": "book",
+   "topic": "Polysaccharides",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Starch and cellulose are both boiled with acid until nothing larger is left. What does each give?",
+   "options": [
+    {
+     "t": "D-glucose from both",
+     "why": "Starch has alpha links and cellulose has beta links, but the unit is the same."
+    },
+    {
+     "t": "D-glucose from starch and D-fructose from cellulose",
+     "why": "Cellulose has no fructose."
+    },
+    {
+     "t": "D-ribose from both",
+     "why": "Ribose is found in RNA."
+    },
+    {
+     "t": "Maltose from both",
+     "why": "Maltose breaks down further to glucose."
+    }
+   ],
+   "trick": "Paper and rice: same brick, different cement."
+  },
+  {
+   "id": "che-u14-b19",
+   "kind": "book",
+   "topic": "Proteins",
+   "bookBack": 19,
+   "exams": [],
+   "q": "An egg is boiled and its white turns solid. Which statement about the protein is right?",
+   "options": [
+    {
+     "t": "It is denatured and loses its biological activity",
+     "why": "The 3D shape is lost, but the order of amino acids stays."
+    },
+    {
+     "t": "It is denatured and becomes more active",
+     "why": "Activity depends on the shape, so it is lost."
+    },
+    {
+     "t": "It is hydrolysed to free amino acids",
+     "why": "Peptide bonds are not broken by gentle boiling."
+    },
+    {
+     "t": "It is unchanged, as only water is lost",
+     "why": "The change cannot be undone by adding water."
+    }
+   ],
+   "trick": "DEnatured = DEad activity. Primary structure survives."
+  },
+  {
+   "id": "che-u14-b20",
+   "kind": "book",
+   "topic": "Reactions of glucose",
+   "bookBack": 20,
+   "exams": [],
+   "q": "Glucose has an aldehyde group but fails one test that simple aldehydes pass. Which test is it?",
+   "options": [
+    {
+     "t": "Pink colour with Schiff's reagent",
+     "why": "Most glucose is in the ring form, so very little free CHO is present. It also gives no bisulphite compound."
+    },
+    {
+     "t": "Silver mirror with Tollens' reagent",
+     "why": "Glucose passes this."
+    },
+    {
+     "t": "Red precipitate with Fehling's solution",
+     "why": "Glucose passes this."
+    },
+    {
+     "t": "Oxime with hydroxylamine",
+     "why": "Glucose forms an oxime."
+    }
+   ],
+   "trick": "Glucose hides its CHO in a ring: no Schiff, no NaHSO_3."
+  },
+  {
+   "id": "che-u14-b21",
+   "kind": "book",
+   "topic": "Nucleic acids",
+   "bookBack": 21,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "One strand of DNA reads G G A T C A. What does the partner strand read, base by base?",
+   "options": [
+    {
+     "t": "C C T A G T",
+     "why": "A pairs with T, and G pairs with C."
+    },
+    {
+     "t": "G G A T C A",
+     "why": "Like bases do not pair."
+    },
+    {
+     "t": "C C U A G U",
+     "why": "U is found in RNA, not in DNA."
+    },
+    {
+     "t": "T T C G A C",
+     "why": "This pairs G with T, which is wrong."
+    }
+   ],
+   "trick": "A–T: Apple on Tree. G–C: Car in Garage."
+  },
+  {
+   "id": "che-u14-b22",
+   "kind": "book",
+   "topic": "Hormones",
+   "bookBack": 22,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Insulin must be injected, because the stomach would digest it like meat. What does this tell you about it?",
+   "options": [
+    {
+     "t": "It is a protein",
+     "why": "It is a chain of amino acids. Digestive enzymes break its peptide bonds."
+    },
+    {
+     "t": "It is a steroid",
+     "why": "Steroid hormones such as cortisone can be swallowed."
+    },
+    {
+     "t": "It is a fat",
+     "why": "Fats are digested in another way, and insulin is not one."
+    },
+    {
+     "t": "It is a carbohydrate",
+     "why": "It controls sugar, but it is not a sugar."
+    }
+   ],
+   "trick": "INsulin = proteIN."
+  },
+  {
+   "id": "che-u14-b23",
+   "kind": "book",
+   "topic": "Glucose structure",
+   "bookBack": 23,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Freshly dissolved glucose slowly changes its rotation, as one ring form turns into another that differs only at carbon 1. What are the two forms called?",
+   "options": [
+    {
+     "t": "Anomers",
+     "why": "Alpha and beta glucose differ only at the anomeric carbon. The change in rotation is mutarotation."
+    },
+    {
+     "t": "Enantiomers",
+     "why": "These are full mirror images."
+    },
+    {
+     "t": "Epimers at carbon 4",
+     "why": "These are glucose and galactose."
+    },
+    {
+     "t": "Structural isomers",
+     "why": "The atoms are joined in the same order."
+    }
+   ],
+   "trick": "ANOMer = difference at carbon numbered ONE."
+  },
+  {
+   "id": "che-u14-b24",
+   "kind": "book",
+   "topic": "Epimers",
+   "bookBack": 24,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "Glucose, mannose and galactose differ in small ways. At which carbons does each differ from glucose?",
+   "options": [
+    {
+     "t": "Mannose at C-2 and galactose at C-4",
+     "why": "Each differs at one chiral carbon only, so each is an epimer of glucose."
+    },
+    {
+     "t": "Mannose at C-4 and galactose at C-2",
+     "why": "These are swapped."
+    },
+    {
+     "t": "Both at C-1",
+     "why": "Differences at C-1 are called anomers."
+    },
+    {
+     "t": "Both at every chiral carbon",
+     "why": "This would be L-glucose."
+    }
+   ],
+   "trick": "M-2, G-4: “MAN has 2 legs, GALaxy S4”."
+  },
+  {
+   "id": "che-u14-b25",
+   "kind": "book",
+   "topic": "Amino acids",
+   "bookBack": 25,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "One natural amino acid shows no optical activity. Which one, and why?",
+   "options": [
+    {
+     "t": "Glycine, because its side chain is just H",
+     "why": "The alpha carbon then has two hydrogens."
+    },
+    {
+     "t": "Proline, because it has a ring",
+     "why": "Its alpha carbon is still chiral."
+    },
+    {
+     "t": "Leucine, because its chain is branched",
+     "why": "The alpha carbon has four different groups."
+    },
+    {
+     "t": "Alanine, because it is small",
+     "why": "Its alpha carbon carries H, CH_3, NH_2 and COOH."
+    }
+   ],
+   "trick": "GLycine: Gets no Light turned."
+  },
+  {
+   "id": "che-u14-x01",
+   "kind": "exam",
+   "topic": "Vitamin deficiency",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "A child has sore cracks at the corners of the mouth. The doctor suspects a B vitamin that is found in milk and eggs. Which one?",
+   "options": [
+    {
+     "t": "Riboflavin",
+     "why": "Lack of B_2 causes cheilosis."
+    },
+    {
+     "t": "Thiamine",
+     "why": "Lack of B_1 causes beriberi."
+    },
+    {
+     "t": "Biotin",
+     "why": "Lack of B_7 affects skin and hair."
+    },
+    {
+     "t": "Folic acid",
+     "why": "Lack of B_9 causes megaloblastic anaemia."
+    }
+   ],
+   "trick": "LIps have 2 → B_2."
+  },
+  {
+   "id": "che-u14-x02",
+   "kind": "exam",
+   "topic": "Nucleic acids",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023",
+    "Mar 2024"
+   ],
+   "q": "One base is found in RNA and never as a normal part of DNA. Which base is it, and which other pyrimidine does RNA have?",
+   "options": [
+    {
+     "t": "Uracil, together with cytosine",
+     "why": "RNA has A, G, C and U. DNA has T in place of U."
+    },
+    {
+     "t": "Thymine, together with cytosine",
+     "why": "These are the pyrimidines of DNA."
+    },
+    {
+     "t": "Uracil, together with thymine",
+     "why": "RNA has no thymine."
+    },
+    {
+     "t": "Adenine, together with guanine",
+     "why": "These are purines and are found in both."
+    }
+   ],
+   "trick": "RNA: U R in RNA. Thymine stays in DNA."
+  },
+  {
+   "id": "che-u14-x03",
+   "kind": "exam",
+   "topic": "Vitamins",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "A vitamin of the B group with the name pyridoxine is given to stop convulsions caused by its lack. What is its number?",
+   "options": [
+    {
+     "t": "B_6",
+     "why": "Pyridoxine is vitamin B_6."
+    },
+    {
+     "t": "B_1",
+     "why": "This is thiamine."
+    },
+    {
+     "t": "B_2",
+     "why": "This is riboflavin."
+    },
+    {
+     "t": "B_3",
+     "why": "This is niacin."
+    }
+   ],
+   "trick": "PyriDOXine has “x”, like siX."
+  },
+  {
+   "id": "che-u14-p01",
+   "kind": "practice",
+   "topic": "Starch",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which part of starch dissolves in water and gives a blue colour with iodine?",
+   "options": [
+    {
+     "t": "Amylose",
+     "why": "It is a long chain with few branches. Amylopectin is branched and gives a purple colour."
+    },
+    {
+     "t": "Amylopectin",
+     "why": "It is insoluble and highly branched."
+    },
+    {
+     "t": "Glycogen",
+     "why": "This is found in animals, and gives a reddish colour."
+    },
+    {
+     "t": "Cellulose",
+     "why": "It gives no colour with iodine."
+    }
+   ],
+   "trick": "AmyLOSE: LOOSE straight chain, dissolves."
+  },
+  {
+   "id": "che-u14-p02",
+   "kind": "practice",
+   "topic": "Lipids",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which molecules form the double layer of a cell membrane?",
+   "options": [
+    {
+     "t": "Phospholipids",
+     "why": "They have a water-loving head and two water-hating tails."
+    },
+    {
+     "t": "Waxes",
+     "why": "They form waterproof coats on leaves and feathers."
+    },
+    {
+     "t": "Triglycerides",
+     "why": "They store energy."
+    },
+    {
+     "t": "Steroid hormones",
+     "why": "They carry messages."
+    }
+   ],
+   "trick": "PhosphoLIPid = LIP of the cell."
+  },
+  {
+   "id": "che-u14-p03",
+   "kind": "practice",
+   "topic": "Enzymes",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which enzyme and substrate pair is correct?",
+   "options": [
+    {
+     "t": "Lactase: milk sugar",
+     "why": "Lactase splits lactose into glucose and galactose."
+    },
+    {
+     "t": "Maltase: protein",
+     "why": "Maltase splits maltose."
+    },
+    {
+     "t": "Pepsin: starch",
+     "why": "Pepsin splits proteins."
+    },
+    {
+     "t": "Amylase: fat",
+     "why": "Amylase splits starch."
+    }
+   ],
+   "trick": "-OSE is the sugar, -ASE is the scissors."
+  },
+  {
+   "id": "che-u14-p04",
+   "kind": "practice",
+   "topic": "DNA",
+   "bookBack": null,
+   "exams": [],
+   "q": "In a DNA sample 30% of the bases are adenine. What percentage is guanine?",
+   "options": [
+    {
+     "t": "20%",
+     "why": "A = T = 30%, which makes 60%. The remaining 40% is shared equally by G and C."
+    },
+    {
+     "t": "30%",
+     "why": "This is thymine."
+    },
+    {
+     "t": "40%",
+     "why": "This is G and C together."
+    },
+    {
+     "t": "70%",
+     "why": "This is all the bases other than adenine."
+    }
+   ],
+   "trick": "A = T, G = C, and the total is 100."
+  }
+ ]
+}

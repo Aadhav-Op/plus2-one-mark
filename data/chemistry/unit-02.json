@@ -1,0 +1,680 @@
+{
+ "subject": "chemistry",
+ "unit": 2,
+ "title": "p-Block Elements I",
+ "bookBackCount": 18,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u02-b01",
+   "kind": "book",
+   "topic": "Borax",
+   "bookBack": 1,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "A few drops of phenolphthalein turn pink in a freshly made borax solution. What is the reason?",
+   "options": [
+    {
+     "t": "Hydrolysis gives a strong base along with weak boric acid",
+     "why": "Borax reacts with water to give NaOH and H_3BO_3. The strong base decides the pH, so the solution is alkaline."
+    },
+    {
+     "t": "Borax releases H^+ ions as it dissolves",
+     "why": "Phenolphthalein stays colourless in acid."
+    },
+    {
+     "t": "Borax does not react with water at all",
+     "why": "Then the solution would be neutral and stay colourless."
+    },
+    {
+     "t": "Boric acid is a stronger acid than NaOH is a base",
+     "why": "Boric acid is very weak."
+    }
+   ],
+   "trick": "BORAX → BOth formed: NaOH (strong) + boric acid (weak). Strong one wins."
+  },
+  {
+   "id": "che-u02-b02",
+   "kind": "book",
+   "topic": "Boric acid",
+   "bookBack": 2,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Boric acid has three OH groups, yet each molecule sets free only one H^+ in water. Where does this H^+ come from?",
+   "options": [
+    {
+     "t": "From a water molecule whose OH^- has been taken up by boron",
+     "why": "Boron has an empty orbital, so it accepts OH^- and forms [B(OH)_4]^-. The H^+ left behind makes the solution acidic."
+    },
+    {
+     "t": "From one of its own O–H bonds breaking",
+     "why": "Boric acid is not a proton donor. It is a Lewis acid."
+    },
+    {
+     "t": "From two boric acid molecules joining",
+     "why": "Joining loses water on heating. It is not the source of acidity."
+    },
+    {
+     "t": "From sodium ions reacting with water",
+     "why": "There is no sodium in boric acid."
+    }
+   ],
+   "trick": "Boric acid is a taker, not a giver: it takes OH^-."
+  },
+  {
+   "id": "che-u02-b03",
+   "kind": "book",
+   "topic": "Boranes",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Boranes fit either B_nH_{n+4} or B_nH_{n+6}. Which formula fits neither, so it cannot be a borane?",
+   "options": [
+    {
+     "t": "B_3H_6",
+     "why": "With n = 3 the two series give B_3H_7 and B_3H_9. Six hydrogens match neither."
+    },
+    {
+     "t": "B_5H_9",
+     "why": "This fits B_nH_{n+4} with n = 5."
+    },
+    {
+     "t": "B_4H_{10}",
+     "why": "This fits B_nH_{n+6} with n = 4."
+    },
+    {
+     "t": "B_{10}H_{14}",
+     "why": "This fits B_nH_{n+4} with n = 10."
+    }
+   ],
+   "trick": "Add 4 (nido) or add 6 (arachno). Anything else is out."
+  },
+  {
+   "id": "che-u02-b04",
+   "kind": "book",
+   "topic": "Abundance",
+   "bookBack": 4,
+   "exams": [],
+   "q": "Arrange the metals in the earth's crust by mass. Which one takes first place?",
+   "options": [
+    {
+     "t": "Aluminium",
+     "why": "It makes up about 8% of the crust, more than any other metal."
+    },
+    {
+     "t": "Iron",
+     "why": "Iron comes second among metals."
+    },
+    {
+     "t": "Calcium",
+     "why": "Calcium comes after aluminium and iron."
+    },
+    {
+     "t": "Sodium",
+     "why": "Sodium is less abundant than calcium."
+    }
+   ],
+   "trick": "O, Si, Al, Fe: “Oh See Al's Fence”."
+  },
+  {
+   "id": "che-u02-b05",
+   "kind": "book",
+   "topic": "Diborane",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "In B_2H_6 the terminal B–H bonds use 8 of the 12 valence electrons. What holds the two bridging hydrogens?",
+   "options": [
+    {
+     "t": "The remaining 4 electrons, two in each B–H–B bridge",
+     "why": "Each bridge is a three-centre two-electron bond, also called a banana bond."
+    },
+    {
+     "t": "The remaining 4 electrons, all in one B–B bond",
+     "why": "There is no ordinary B–B bond in diborane."
+    },
+    {
+     "t": "6 electrons, three in each bridge",
+     "why": "Only 12 − 8 = 4 electrons are left."
+    },
+    {
+     "t": "Hydrogen bonds that need no electrons",
+     "why": "Bridges are covalent bonds, not hydrogen bonds."
+    }
+   ],
+   "trick": "2 bridges × 2 electrons = 4. “3c–2e, twice.”"
+  },
+  {
+   "id": "che-u02-b06",
+   "kind": "book",
+   "topic": "Catenation",
+   "bookBack": 6,
+   "exams": [
+    "Jul 2022",
+    "Jun 2024"
+   ],
+   "q": "Long chains need strong bonds between like atoms. Which group 14 element has M–M bonds so weak that it hardly forms chains?",
+   "options": [
+    {
+     "t": "Lead",
+     "why": "Bond strength falls down the group: C > Si > Ge ≈ Sn > Pb. Lead shows practically no catenation."
+    },
+    {
+     "t": "Carbon",
+     "why": "C–C is the strongest bond in the group, so carbon forms endless chains."
+    },
+    {
+     "t": "Silicon",
+     "why": "Silicon forms short chains, as in silanes."
+    },
+    {
+     "t": "Germanium",
+     "why": "It forms a few short chains."
+    }
+   ],
+   "trick": "Catenation: Carbon champion, Lead last."
+  },
+  {
+   "id": "che-u02-b07",
+   "kind": "book",
+   "topic": "Allotropes of carbon",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "In buckminsterfullerene each carbon forms three sigma bonds and shares one electron in delocalised pi bonding. What is its hybridisation?",
+   "options": [
+    {
+     "t": "sp^2",
+     "why": "Three sigma bonds need three hybrid orbitals. The unhybridised p orbital gives the pi system."
+    },
+    {
+     "t": "sp^3",
+     "why": "This needs four sigma bonds, as in diamond."
+    },
+    {
+     "t": "sp",
+     "why": "This needs two sigma bonds, as in CO_2."
+    },
+    {
+     "t": "sp^{3}d",
+     "why": "Carbon has no d orbitals available for this."
+    }
+   ],
+   "trick": "Balls and sheets (fullerene, graphite, graphene) are sp^2. Only diamond is sp^3."
+  },
+  {
+   "id": "che-u02-b08",
+   "kind": "book",
+   "topic": "Oxidation state",
+   "bookBack": 8,
+   "exams": [],
+   "q": "Silicon is less electronegative than hydrogen, but carbon is slightly more electronegative. By the usual rules, what oxidation states do they have in SiH_4 and CH_4?",
+   "options": [
+    {
+     "t": "Si is +4 and C is −4",
+     "why": "Shared electrons are assigned to the more electronegative atom. That is H in SiH_4 and C in CH_4."
+    },
+    {
+     "t": "Both are +4",
+     "why": "This would need hydrogen to be more electronegative than carbon."
+    },
+    {
+     "t": "Both are −4",
+     "why": "This would need silicon to be more electronegative than hydrogen."
+    },
+    {
+     "t": "Si is −4 and C is +4",
+     "why": "Both signs are reversed."
+    }
+   ],
+   "trick": "The greedy atom gets the minus sign.",
+   "note": "The answer printed at the back of the book for this item is +4. The usual rules give −4 for carbon in CH_4. Ask your teacher which one to write in the exam."
+  },
+  {
+   "id": "che-u02-b09",
+   "kind": "book",
+   "topic": "Silicates",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Every silicate, from olivine to quartz, is built by repeating one tetrahedral unit. What charge does this unit carry when it stands alone?",
+   "options": [
+    {
+     "t": "4−, as in SiO_4^{4-}",
+     "why": "Silicon is +4 and four oxygens total −8, which leaves 4−."
+    },
+    {
+     "t": "2−, as in SiO_3^{2-}",
+     "why": "This is the average formula of a chain or ring, where oxygens are shared."
+    },
+    {
+     "t": "1−, as in SiO_2^-",
+     "why": "No such building unit exists."
+    },
+    {
+     "t": "3−, as in SiO_4^{3-}",
+     "why": "The charges do not add up: +4 − 8 = −4."
+    }
+   ],
+   "trick": "One Si, four O: 4 − 8 = −4."
+  },
+  {
+   "id": "che-u02-b10",
+   "kind": "book",
+   "topic": "Silicones",
+   "bookBack": 10,
+   "exams": [],
+   "q": "Silicones resist water and heat because of their backbone. Which atoms alternate along it?",
+   "options": [
+    {
+     "t": "Silicon and oxygen, with two alkyl groups on each silicon",
+     "why": "The unit is –R_2SiO–. Strong Si–O bonds give heat resistance, and the alkyl groups repel water."
+    },
+    {
+     "t": "Silicon and carbon, with oxygen on the side",
+     "why": "The carbon is in the side groups, not in the backbone."
+    },
+    {
+     "t": "Silicon and silicon, with hydrogen on the side",
+     "why": "That would be a silane, which is far less stable."
+    },
+    {
+     "t": "Oxygen and oxygen, with silicon on the side",
+     "why": "O–O chains are weak and do not form silicones."
+    }
+   ],
+   "trick": "SilicONe = Si–O backbone + organic coat."
+  },
+  {
+   "id": "che-u02-b11",
+   "kind": "book",
+   "topic": "Silicones",
+   "bookBack": 11,
+   "exams": [],
+   "q": "A chemist wants long silicone chains, so each monomer must join at two or more ends. Which chloride can join at only one end and so stops the chain?",
+   "options": [
+    {
+     "t": "(CH_3)_3SiCl",
+     "why": "It has one Si–Cl bond, so it caps a chain end. It is used to control chain length."
+    },
+    {
+     "t": "(CH_3)_2SiCl_2",
+     "why": "Two Si–Cl bonds let it join at both ends and give linear chains."
+    },
+    {
+     "t": "CH_3SiCl_3",
+     "why": "Three Si–Cl bonds give cross-linking."
+    },
+    {
+     "t": "C_6H_5SiCl_3",
+     "why": "This also has three joining points."
+    }
+   ],
+   "trick": "Count the Cl: 1 = stop, 2 = chain, 3 = network."
+  },
+  {
+   "id": "che-u02-b12",
+   "kind": "book",
+   "topic": "Allotropes of carbon",
+   "bookBack": 12,
+   "exams": [
+    "Aug 2021",
+    "Mar 2024"
+   ],
+   "q": "Four carbon samples are compared. In three of them every carbon has one unhybridised p orbital in a delocalised system. Which is the odd one?",
+   "options": [
+    {
+     "t": "Diamond",
+     "why": "Each carbon is sp^3 with four sigma bonds, so no p orbital is left. Dry ice is another non-sp^2 case, where carbon is sp."
+    },
+    {
+     "t": "Graphene",
+     "why": "It is a single sp^2 sheet with delocalised electrons."
+    },
+    {
+     "t": "Graphite",
+     "why": "Its layers are sp^2 sheets."
+    },
+    {
+     "t": "Fullerene",
+     "why": "Its carbons are sp^2 on a curved surface."
+    }
+   ],
+   "trick": "Not sp^2: diamond (sp^3) and dry ice (sp)."
+  },
+  {
+   "id": "che-u02-b13",
+   "kind": "book",
+   "topic": "Allotropes of carbon",
+   "bookBack": 13,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Diamond is so hard because every carbon is locked to its neighbours in the same way. How are the neighbours arranged?",
+   "options": [
+    {
+     "t": "Four neighbours at the corners of a tetrahedron",
+     "why": "sp^3 carbon points its four bonds about 109.5° apart, giving a rigid network."
+    },
+    {
+     "t": "Three neighbours in a flat triangle",
+     "why": "This is the arrangement in graphite, which is soft and slippery."
+    },
+    {
+     "t": "Six neighbours at the corners of an octahedron",
+     "why": "Carbon cannot form six bonds in diamond."
+    },
+    {
+     "t": "Two neighbours in a straight line",
+     "why": "This is linear sp geometry."
+    }
+   ],
+   "trick": "Diamond = 4 bonds = tetrahedron. Graphite = 3 bonds = flat."
+  },
+  {
+   "id": "che-u02-b14",
+   "kind": "book",
+   "topic": "Silicates",
+   "bookBack": 14,
+   "exams": [],
+   "q": "Sort these minerals. Which description of a silicate is wrong?",
+   "options": [
+    {
+     "t": "Feldspar has no aluminium in it",
+     "why": "Feldspar is a three-dimensional aluminosilicate, so aluminium replaces some of the silicon."
+    },
+    {
+     "t": "Beryl has rings of six tetrahedra",
+     "why": "This is right. Beryl is a cyclic silicate."
+    },
+    {
+     "t": "Forsterite, Mg_2SiO_4, has separate SiO_4 units",
+     "why": "This is right. It is an orthosilicate."
+    },
+    {
+     "t": "Quartz shares all four corners of each tetrahedron",
+     "why": "This is right. It is a 3D network of SiO_2."
+    }
+   ],
+   "trick": "FeldspAr has Al. BeRyl has a Ring."
+  },
+  {
+   "id": "che-u02-b15",
+   "kind": "book",
+   "topic": "Boron compounds",
+   "bookBack": 15,
+   "exams": [],
+   "q": "One of these compounds is nicknamed “inorganic benzene” because of its flat six-membered ring. Which one is it?",
+   "options": [
+    {
+     "t": "B_3N_3H_6",
+     "why": "Borazole has alternating B and N atoms in the ring and is isoelectronic with benzene."
+    },
+    {
+     "t": "B(OH)_3",
+     "why": "This is boric acid, with separate flat molecules joined by hydrogen bonds."
+    },
+    {
+     "t": "Na_2[B_4O_5(OH)_4]·8H_2O",
+     "why": "This is borax, an ionic salt."
+    },
+    {
+     "t": "SiO_2",
+     "why": "This is quartz, a covalent network."
+    }
+   ],
+   "trick": "BorAZole: AZ reminds you of nitrogen (azote)."
+  },
+  {
+   "id": "che-u02-b16",
+   "kind": "book",
+   "topic": "Alloys",
+   "bookBack": 16,
+   "exams": [],
+   "q": "An aircraft alloy is mostly aluminium. Three other metals are added in small amounts to make it strong. Which three?",
+   "options": [
+    {
+     "t": "Copper, manganese and magnesium",
+     "why": "Duralumin is about 95% Al with 4% Cu, 0.5% Mn and 0.5% Mg."
+    },
+    {
+     "t": "Copper, tin and lead",
+     "why": "These belong to bronze and solder."
+    },
+    {
+     "t": "Iron, chromium and nickel",
+     "why": "These make stainless steel."
+    },
+    {
+     "t": "Zinc, tin and mercury",
+     "why": "These are not the duralumin metals."
+    }
+   ],
+   "trick": "Duralumin: “A CooMMon plane” = Al, Cu, Mn, Mg."
+  },
+  {
+   "id": "che-u02-b17",
+   "kind": "book",
+   "topic": "Uses of boron",
+   "bookBack": 17,
+   "exams": [],
+   "q": "Reactor control rods must soak up neutrons and survive great heat. Which class of compounds suits this job?",
+   "options": [
+    {
+     "t": "Metal borides",
+     "why": "The isotope ^{10}B absorbs neutrons well, and borides are hard with high melting points."
+    },
+    {
+     "t": "Metal carbonates",
+     "why": "They decompose on strong heating."
+    },
+    {
+     "t": "Metal chlorides",
+     "why": "They are not good neutron absorbers for this use and are far less heat-resistant."
+    },
+    {
+     "t": "Metal hydroxides",
+     "why": "They lose water when heated."
+    }
+   ],
+   "trick": "BORon makes neutrons BORed: it stops them."
+  },
+  {
+   "id": "che-u02-b18",
+   "kind": "book",
+   "topic": "Inert pair effect",
+   "bookBack": 18,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Going down group 13, the ns^2 pair becomes more reluctant to take part in bonding. Which ion is therefore the most stable in water?",
+   "options": [
+    {
+     "t": "Tl^+",
+     "why": "The inert pair effect is strongest at the bottom of the group, so +1 is favoured: Al < Ga < In < Tl."
+    },
+    {
+     "t": "Al^+",
+     "why": "Aluminium uses all three electrons and is stable as Al^{3+}."
+    },
+    {
+     "t": "Ga^+",
+     "why": "The effect is weak here, so Ga^{3+} is preferred."
+    },
+    {
+     "t": "In^+",
+     "why": "Stability is growing, but it is still less than for Tl^+."
+    }
+   ],
+   "trick": "Lower in the group, lazier the s pair. TL = Tends to be +1 Lazily."
+  },
+  {
+   "id": "che-u02-x01",
+   "kind": "exam",
+   "topic": "Borax",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Tetraboric acid is H_2B_4O_7. Its hydrated sodium salt is sold for softening water and for bead tests. What is the salt?",
+   "options": [
+    {
+     "t": "Na_2B_4O_7·10H_2O",
+     "why": "This is borax, the sodium salt of tetraboric acid with ten waters."
+    },
+    {
+     "t": "Na_3BO_3",
+     "why": "This would come from orthoboric acid."
+    },
+    {
+     "t": "NaBH_4",
+     "why": "This is sodium borohydride, a reducing agent."
+    },
+    {
+     "t": "NaBO_2",
+     "why": "This is sodium metaborate, from metaboric acid."
+    }
+   ],
+   "trick": "TETRAboric → B_4. Borax: 2 Na, 4 B, 7 O, 10 waters."
+  },
+  {
+   "id": "che-u02-x02",
+   "kind": "exam",
+   "topic": "Allotropes of carbon",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "A football has 12 pentagons, and so does C_{60}. How many hexagons complete the ball?",
+   "options": [
+    {
+     "t": "20",
+     "why": "C_{60} has 20 six-membered and 12 five-membered rings, like a football."
+    },
+    {
+     "t": "12",
+     "why": "This is the number of pentagons."
+    },
+    {
+     "t": "30",
+     "why": "This is the number of C=C double bonds."
+    },
+    {
+     "t": "60",
+     "why": "This is the number of carbon atoms."
+    }
+   ],
+   "trick": "C_{60}: 20 six-rings + 12 five-rings."
+  },
+  {
+   "id": "che-u02-p01",
+   "kind": "practice",
+   "topic": "Boron compounds",
+   "bookBack": null,
+   "exams": [],
+   "q": "Diborane is mixed with excess ammonia and heated strongly. Which useful ring compound can be obtained?",
+   "options": [
+    {
+     "t": "Borazole",
+     "why": "3B_2H_6 + 6NH_3 → 2B_3N_3H_6 + 12H_2 at high temperature."
+    },
+    {
+     "t": "Boric acid",
+     "why": "This forms when diborane meets water."
+    },
+    {
+     "t": "Borax",
+     "why": "This contains sodium, which is absent here."
+    },
+    {
+     "t": "Boron trifluoride",
+     "why": "There is no fluorine in the mixture."
+    }
+   ],
+   "trick": "B_2H_6 + NH_3 + heat = ring with B and N."
+  },
+  {
+   "id": "che-u02-p02",
+   "kind": "practice",
+   "topic": "Alums",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which formula has the right pattern for an alum?",
+   "options": [
+    {
+     "t": "K_2SO_4·Al_2(SO_4)_3·24H_2O",
+     "why": "An alum is a double salt of a monovalent and a trivalent metal sulphate with 24 waters."
+    },
+    {
+     "t": "FeSO_4·7H_2O",
+     "why": "This is a simple hydrated salt, green vitriol."
+    },
+    {
+     "t": "Na_2SO_4·10H_2O",
+     "why": "This has only one metal."
+    },
+    {
+     "t": "CaSO_4·2H_2O",
+     "why": "This is gypsum."
+    }
+   ],
+   "trick": "Alum = M^I + M^{III} + 24 waters."
+  },
+  {
+   "id": "che-u02-p03",
+   "kind": "practice",
+   "topic": "Carbon monoxide",
+   "bookBack": null,
+   "exams": [],
+   "q": "Water gas passed over a cobalt catalyst under pressure with an alkene gives an aldehyde. What is this industrial process called?",
+   "options": [
+    {
+     "t": "Oxo process",
+     "why": "CO and H_2 add across the double bond. It is also called hydroformylation."
+    },
+    {
+     "t": "Haber process",
+     "why": "This makes ammonia from N_2 and H_2."
+    },
+    {
+     "t": "Contact process",
+     "why": "This makes sulphuric acid."
+    },
+    {
+     "t": "Fischer–Tropsch synthesis",
+     "why": "This turns CO and H_2 into hydrocarbons and does not start with an alkene."
+    }
+   ],
+   "trick": "OXO adds H and CHO to an alkene."
+  },
+  {
+   "id": "che-u02-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Graphite conducts electricity but diamond does not. Reason: In graphite one electron per carbon is delocalised over the layer.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Delocalised pi electrons carry current. Diamond has none."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The free electrons are exactly why graphite conducts."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is correct for sp^2 carbon."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both statements are correct."
+    }
+   ],
+   "trick": "Three bonds used, one electron free = conductor."
+  }
+ ]
+}

@@ -1,0 +1,788 @@
+{
+ "subject": "chemistry",
+ "unit": 5,
+ "title": "Coordination Chemistry",
+ "bookBackCount": 20,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u05-b01",
+   "kind": "book",
+   "topic": "Werner's theory",
+   "bookBack": 1,
+   "exams": [],
+   "q": "In [Co(en)_2(ox)]Cl the metal has primary valence 3. Two en and one oxalate are all bidentate. What is its secondary valence?",
+   "options": [
+    {
+     "t": "6",
+     "why": "Three bidentate ligands give 3 × 2 = 6 donor atoms. The two valences together add to 9."
+    },
+    {
+     "t": "3",
+     "why": "This counts ligands, not donor atoms."
+    },
+    {
+     "t": "4",
+     "why": "This counts only the en ligands."
+    },
+    {
+     "t": "9",
+     "why": "This is the sum of the two valences."
+    }
+   ],
+   "trick": "Primary = charge. Secondary = donor atoms. “Bi” counts twice."
+  },
+  {
+   "id": "che-u05-b02",
+   "kind": "book",
+   "topic": "Ionisable chloride",
+   "bookBack": 2,
+   "exams": [],
+   "q": "One mole of [Cr(H_2O)_5Cl]Cl_2 is dissolved, and excess AgNO_3 is added. How many moles of AgCl form?",
+   "options": [
+    {
+     "t": "2",
+     "why": "Only the two chlorides outside the bracket are free ions."
+    },
+    {
+     "t": "3",
+     "why": "The chloride inside the bracket is held by chromium and does not precipitate."
+    },
+    {
+     "t": "1",
+     "why": "Two chlorides are outside, not one."
+    },
+    {
+     "t": "0",
+     "why": "The outer chlorides do react."
+    }
+   ],
+   "trick": "Outside the bracket = free to react."
+  },
+  {
+   "id": "che-u05-b03",
+   "kind": "book",
+   "topic": "Werner's theory",
+   "bookBack": 3,
+   "exams": [],
+   "q": "A salt made of M, SO_4, Cl and 6H_2O gives a white precipitate with BaCl_2 but none with AgNO_3. The metal needs six donors. What is inside the coordination sphere?",
+   "options": [
+    {
+     "t": "Five waters and the chloride",
+     "why": "No AgCl means Cl is inside. That leaves room for five waters. Sulphate and one water stay outside."
+    },
+    {
+     "t": "Six waters, with chloride outside",
+     "why": "Then AgNO_3 would give a precipitate."
+    },
+    {
+     "t": "Five waters and the sulphate",
+     "why": "Then BaCl_2 would give no precipitate."
+    },
+    {
+     "t": "Four waters, chloride and sulphate",
+     "why": "Sulphate is clearly outside, as BaSO_4 forms."
+    }
+   ],
+   "trick": "No reaction with Ag^+ = Cl is locked in."
+  },
+  {
+   "id": "che-u05-b04",
+   "kind": "book",
+   "topic": "Brown ring complex",
+   "bookBack": 4,
+   "exams": [],
+   "q": "In the brown ring complex [Fe(H_2O)_5NO]SO_4, nitric oxide gives one electron to iron. What charges do iron and NO then carry?",
+   "options": [
+    {
+     "t": "Fe is +1 and NO is +1",
+     "why": "The complex ion is 2+. Water is neutral, so Fe^+ and NO^+ add up to 2+."
+    },
+    {
+     "t": "Fe is +2 and NO is 0",
+     "why": "The sum fits, but it ignores the electron transfer."
+    },
+    {
+     "t": "Fe is +3 and NO is −1",
+     "why": "This has the transfer going the wrong way."
+    },
+    {
+     "t": "Fe is 0 and NO is +2",
+     "why": "NO gives only one electron."
+    }
+   ],
+   "trick": "Brown ring: one–one. Fe^+ and NO^+."
+  },
+  {
+   "id": "che-u05-b05",
+   "kind": "book",
+   "topic": "Nomenclature",
+   "bookBack": 5,
+   "exams": [],
+   "q": "A cobalt(III) cation contains two en, one Cl^- and one nitrite bound through oxygen. Which part of the name shows how nitrite is bound?",
+   "options": [
+    {
+     "t": "nitrito-κO",
+     "why": "The κO tells you that oxygen is the donor atom. If N were the donor, it would be nitrito-κN."
+    },
+    {
+     "t": "nitro-κO",
+     "why": "“Nitro” refers to the N-bonded form."
+    },
+    {
+     "t": "nitrato",
+     "why": "This is the NO_3^- ligand."
+    },
+    {
+     "t": "bis(nitrito)",
+     "why": "This would mean two nitrite ligands."
+    }
+   ],
+   "trick": "κ points at the hand that holds the metal.",
+   "note": "The full book-back name also needs ligands in alphabetical order, “bis” for en, and cobalt(III), not cobaltate, because the complex is a cation."
+  },
+  {
+   "id": "che-u05-b06",
+   "kind": "book",
+   "topic": "Nomenclature",
+   "bookBack": 6,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "K_3[Fe(CN)_6] is potassium hexacyanidoferrate(III). By the same pattern, how should K_3[Cr(C_2O_4)_3] be named?",
+   "options": [
+    {
+     "t": "Potassium trioxalatochromate(III)",
+     "why": "The complex is an anion, so chromium becomes chromate. Three oxalates (−6) and charge −3 make Cr +3."
+    },
+    {
+     "t": "Potassium trioxalatochromium(III)",
+     "why": "An anionic complex must end in “ate”."
+    },
+    {
+     "t": "Tripotassium trioxalatochromate(VI)",
+     "why": "The number of potassium ions is not named, and Cr is not +6."
+    },
+    {
+     "t": "Potassium trioxalatochromate(II)",
+     "why": "The charge balance gives +3."
+    }
+   ],
+   "trick": "Minus charge → “-ate”. Do not count K in the name."
+  },
+  {
+   "id": "che-u05-b07",
+   "kind": "book",
+   "topic": "Magnetic moment",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "A complex shows a magnetic moment of 1.73 BM. Which one of these can it be?",
+   "options": [
+    {
+     "t": "[Cu(H_2O)_6]^{2+}",
+     "why": "Cu^{2+} is d^9 with one unpaired electron: √(1 × 3) = 1.73 BM."
+    },
+    {
+     "t": "[Zn(NH_3)_4]^{2+}",
+     "why": "Zn^{2+} is d^{10}, so the value is 0."
+    },
+    {
+     "t": "[Ni(CN)_4]^{2-}",
+     "why": "Ni^{2+} is d^8 with all electrons paired in a square planar field."
+    },
+    {
+     "t": "[MnCl_4]^{2-}",
+     "why": "Mn^{2+} has five unpaired electrons, so the value is 5.92 BM."
+    }
+   ],
+   "trick": "1.73 = √3 = one lone electron. Think Cu^{2+} or Ti^{3+}."
+  },
+  {
+   "id": "che-u05-b08",
+   "kind": "book",
+   "topic": "Crystal field theory",
+   "bookBack": 8,
+   "exams": [],
+   "q": "In a weak octahedral field a d^5 ion puts one electron in every d orbital. What is its crystal field stabilisation energy?",
+   "options": [
+    {
+     "t": "0",
+     "why": "3 × (−0.4) + 2 × (+0.6) = −1.2 + 1.2 = 0."
+    },
+    {
+     "t": "−1.2 Δ_o",
+     "why": "This counts only the three lower electrons."
+    },
+    {
+     "t": "−2.0 Δ_o",
+     "why": "This is the low spin d^5 value, before pairing energy is added."
+    },
+    {
+     "t": "+1.2 Δ_o",
+     "why": "This counts only the two upper electrons."
+    }
+   ],
+   "trick": "High spin d^5 is perfectly balanced: zero."
+  },
+  {
+   "id": "che-u05-b09",
+   "kind": "book",
+   "topic": "Spectrochemical series",
+   "bookBack": 9,
+   "exams": [],
+   "q": "The same Co^{3+} ion is placed with four different ligands, six of each kind. Which ligand splits the d orbitals the most?",
+   "options": [
+    {
+     "t": "CN^-",
+     "why": "It is a strong field ligand near the top of the spectrochemical series."
+    },
+    {
+     "t": "NH_3",
+     "why": "It is moderately strong, but below CN^-."
+    },
+    {
+     "t": "H_2O",
+     "why": "It is a weaker field ligand."
+    },
+    {
+     "t": "F^-",
+     "why": "It is one of the weakest."
+    }
+   ],
+   "trick": "Carbon donors (CO, CN^-) are the strongest splitters."
+  },
+  {
+   "id": "che-u05-b10",
+   "kind": "book",
+   "topic": "Optical isomerism",
+   "bookBack": 10,
+   "exams": [],
+   "q": "Mirror images that cannot be placed on each other need a complex with no plane of symmetry. Which one can give such a pair?",
+   "options": [
+    {
+     "t": "cis-[Co(en)_2Cl_2]^+",
+     "why": "Two en rings with cis chlorides have no symmetry plane, so d and l forms exist."
+    },
+    {
+     "t": "trans-[Co(en)_2Cl_2]^+",
+     "why": "This has a plane of symmetry and is inactive."
+    },
+    {
+     "t": "[Co(NH_3)_6]^{3+}",
+     "why": "Six identical ligands make it fully symmetric."
+    },
+    {
+     "t": "[Pt(NH_3)_4]^{2+}",
+     "why": "A flat complex has its own plane as a mirror."
+    }
+   ],
+   "trick": "cis + chelates = chiral."
+  },
+  {
+   "id": "che-u05-b11",
+   "kind": "book",
+   "topic": "Geometrical isomerism",
+   "bookBack": 11,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Cisplatin fights cancer, but the form with its two chlorides opposite each other does not. What kind of isomers are they?",
+   "options": [
+    {
+     "t": "Geometrical",
+     "why": "In square planar [Pt(NH_3)_2Cl_2] like ligands can be adjacent (cis) or opposite (trans)."
+    },
+    {
+     "t": "Linkage",
+     "why": "This needs a ligand with two possible donor atoms."
+    },
+    {
+     "t": "Coordination",
+     "why": "This needs a complex cation and a complex anion."
+    },
+    {
+     "t": "Ionisation",
+     "why": "This needs a counter ion to exchange places with a ligand."
+    }
+   ],
+   "trick": "Square planar MA_2B_2 = cis or trans."
+  },
+  {
+   "id": "che-u05-b12",
+   "kind": "book",
+   "topic": "Geometrical isomerism",
+   "bookBack": 12,
+   "exams": [
+    "Jun 2023",
+    "Mar 2026"
+   ],
+   "q": "A square planar platinum complex carries four different ligands a, b, c and d. Fix a in one corner. How many arrangements are possible?",
+   "options": [
+    {
+     "t": "3",
+     "why": "Any one of b, c or d can be opposite a, which gives three isomers."
+    },
+    {
+     "t": "2",
+     "why": "This is for MA_2B_2."
+    },
+    {
+     "t": "4",
+     "why": "This counts positions of a, which are all equivalent."
+    },
+    {
+     "t": "6",
+     "why": "Reflections in the plane are counted twice here."
+    }
+   ],
+   "trick": "Mabcd: “Who faces a?” Three answers."
+  },
+  {
+   "id": "che-u05-b13",
+   "kind": "book",
+   "topic": "Linkage isomerism",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Thiocyanate can hold a metal through S or through N. Two complexes that differ only in this are called what?",
+   "options": [
+    {
+     "t": "Linkage isomers",
+     "why": "The same ambidentate ligand is linked through a different atom."
+    },
+    {
+     "t": "Ionisation isomers",
+     "why": "Here a ligand and a counter ion trade places."
+    },
+    {
+     "t": "Hydrate isomers",
+     "why": "Here water moves in or out of the sphere."
+    },
+    {
+     "t": "Optical isomers",
+     "why": "Here the two forms are mirror images."
+    }
+   ],
+   "trick": "Same formula, different handshake: SCN or NCS, NO_2 or ONO. NO_3 and ONO do not count, as the formula differs."
+  },
+  {
+   "id": "che-u05-b14",
+   "kind": "book",
+   "topic": "Isomerism",
+   "bookBack": 14,
+   "exams": [],
+   "q": "[Co(NH_3)_4Cl_2]Br can be cis or trans. It can also exchange Br^- with a Cl^- of the sphere. Which two kinds of isomerism are these?",
+   "options": [
+    {
+     "t": "Geometrical and ionisation",
+     "why": "cis and trans are geometrical forms. Exchange of an inner and an outer ion is ionisation isomerism."
+    },
+    {
+     "t": "Geometrical and optical",
+     "why": "MA_4B_2 has a plane of symmetry in both forms, so it is not optically active."
+    },
+    {
+     "t": "Linkage and ionisation",
+     "why": "No ambidentate ligand is present."
+    },
+    {
+     "t": "Coordination and geometrical",
+     "why": "There is only one complex ion."
+    }
+   ],
+   "trick": "MA_4B_2 → cis/trans. Different halide outside → ionisation."
+  },
+  {
+   "id": "che-u05-b15",
+   "kind": "book",
+   "topic": "Isomerism",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Which complex can exist in only one form?",
+   "options": [
+    {
+     "t": "[Co(NH_3)_6]Cl_3",
+     "why": "Six identical ligands leave nothing to rearrange, and the counter ion is not in the sphere in any other form. [FeCl_6]^{3-} is similar."
+    },
+    {
+     "t": "[Co(NH_3)_4Cl_2]Cl",
+     "why": "This has cis and trans forms."
+    },
+    {
+     "t": "[Pt(NH_3)_2Cl_2]",
+     "why": "This has cis and trans forms."
+    },
+    {
+     "t": "[Co(NH_3)_5Br]SO_4",
+     "why": "Sulphate and bromide can exchange places."
+    }
+   ],
+   "trick": "All six the same = no isomers."
+  },
+  {
+   "id": "che-u05-b16",
+   "kind": "book",
+   "topic": "Oxidation state",
+   "bookBack": 16,
+   "exams": [
+    "May 2022",
+    "Jun 2026"
+   ],
+   "q": "CO is a neutral ligand. In which compound is the metal therefore in the zero oxidation state?",
+   "options": [
+    {
+     "t": "[Ni(CO)_4]",
+     "why": "Neutral ligands and no overall charge mean Ni is 0. [Fe(CO)_5] is the same type."
+    },
+    {
+     "t": "[Ni(CN)_4]^{2-}",
+     "why": "Cyanide is −1 each, so Ni is +2."
+    },
+    {
+     "t": "K_3[Fe(CN)_6]",
+     "why": "Iron is +3."
+    },
+    {
+     "t": "[Ni(NH_3)_6]Cl_2",
+     "why": "Ammonia is neutral, but the two chlorides make Ni +2."
+    }
+   ],
+   "trick": "Carbonyl alone = metal at zero."
+  },
+  {
+   "id": "che-u05-b17",
+   "kind": "book",
+   "topic": "Writing formulae",
+   "bookBack": 17,
+   "exams": [],
+   "q": "The cation [Fe(en)_3]^{2+} must be balanced by phosphate, PO_4^{3-}. In what ratio do they combine?",
+   "options": [
+    {
+     "t": "3 cations to 2 phosphates",
+     "why": "3 × (+2) = 2 × (−3) in size, so the salt is [Fe(en)_3]_3(PO_4)_2."
+    },
+    {
+     "t": "2 cations to 3 phosphates",
+     "why": "This gives +4 and −9."
+    },
+    {
+     "t": "1 cation to 1 phosphate",
+     "why": "This gives +2 and −3."
+    },
+    {
+     "t": "1 cation to 3 phosphates",
+     "why": "This gives +2 and −9."
+    }
+   ],
+   "trick": "Cross the charges: 2 and 3 become 3 and 2."
+  },
+  {
+   "id": "che-u05-b18",
+   "kind": "book",
+   "topic": "Magnetism",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Which complex would be drawn into a magnetic field?",
+   "options": [
+    {
+     "t": "[Ni(H_2O)_6]^{2+}",
+     "why": "Ni^{2+} is d^8 and has two unpaired electrons in an octahedral field."
+    },
+    {
+     "t": "[Zn(H_2O)_6]^{2+}",
+     "why": "d^{10} has no unpaired electrons."
+    },
+    {
+     "t": "[Co(NH_3)_6]^{3+}",
+     "why": "This is low spin d^6 with all electrons paired."
+    },
+    {
+     "t": "[Ni(CN)_4]^{2-}",
+     "why": "This square planar d^8 complex has all electrons paired."
+    }
+   ],
+   "trick": "Octahedral d^8 is always paramagnetic. Square planar d^8 is not."
+  },
+  {
+   "id": "che-u05-b19",
+   "kind": "book",
+   "topic": "Geometrical isomerism",
+   "bookBack": 19,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "When three like ligands share one face of an octahedron we get fac. When they run round its middle we get mer. What general formula allows this?",
+   "options": [
+    {
+     "t": "MA_3B_3",
+     "why": "Three of each are needed, as in [Co(NH_3)_3Cl_3]."
+    },
+    {
+     "t": "MA_4B_2",
+     "why": "This gives cis and trans."
+    },
+    {
+     "t": "MA_5B",
+     "why": "This has only one form."
+    },
+    {
+     "t": "MA_6",
+     "why": "This has only one form."
+    }
+   ],
+   "trick": "3 + 3 = fac + mer."
+  },
+  {
+   "id": "che-u05-b20",
+   "kind": "book",
+   "topic": "Crystal field theory",
+   "bookBack": 20,
+   "exams": [],
+   "q": "Ti^{2+} is d^2 and V^{2+} is d^3 in an octahedral field. Which has the larger stabilisation energy?",
+   "options": [
+    {
+     "t": "V^{2+}, with −1.2 Δ_o",
+     "why": "Each electron in t_2g adds −0.4 Δ_o, so three give −1.2 and two give −0.8."
+    },
+    {
+     "t": "Ti^{2+}, with −0.8 Δ_o",
+     "why": "The figure is right, but −1.2 is the larger stabilisation."
+    },
+    {
+     "t": "Both are equal, as both are 2+",
+     "why": "The electron counts differ."
+    },
+    {
+     "t": "Neither has any",
+     "why": "Zero needs d^0, d^{10} or high spin d^5."
+    }
+   ],
+   "trick": "Count t_2g × 0.4. d^3 fills the ground floor."
+  },
+  {
+   "id": "che-u05-x01",
+   "kind": "exam",
+   "topic": "Coordination number",
+   "bookBack": null,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "In yellow potassium ferrocyanide six cyanide ions surround iron, each through one carbon atom. What is iron's coordination number?",
+   "options": [
+    {
+     "t": "6",
+     "why": "The coordination number is the number of donor atoms attached to the metal."
+    },
+    {
+     "t": "4",
+     "why": "This is the number of potassium ions outside."
+    },
+    {
+     "t": "2",
+     "why": "This is the oxidation state of iron."
+    },
+    {
+     "t": "10",
+     "why": "Potassium ions are not ligands."
+    }
+   ],
+   "trick": "Coordination number = hands holding the metal."
+  },
+  {
+   "id": "che-u05-x02",
+   "kind": "exam",
+   "topic": "Double salts",
+   "bookBack": null,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "A pale green crystal dissolves and gives tests for Fe^{2+}, NH_4^+ and SO_4^{2-}. What kind of substance is it?",
+   "options": [
+    {
+     "t": "A double salt",
+     "why": "Mohr's salt, FeSO_4·(NH_4)_2SO_4·6H_2O, breaks completely into its simple ions in water."
+    },
+    {
+     "t": "A coordination compound",
+     "why": "A complex keeps its complex ion, so iron would not answer the usual tests."
+    },
+    {
+     "t": "A single salt",
+     "why": "Two different cations are present."
+    },
+    {
+     "t": "A metal carbonyl",
+     "why": "It contains no CO."
+    }
+   ],
+   "trick": "Double salt = breaks up fully. Complex = stays together."
+  },
+  {
+   "id": "che-u05-x03",
+   "kind": "exam",
+   "topic": "Oxidation state",
+   "bookBack": null,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Find the oxidation state of platinum in [Pt(NO_2)(H_2O)(NH_3)_2]Br.",
+   "options": [
+    {
+     "t": "+2",
+     "why": "The cation is 1+. NO_2 is −1 and the others are neutral, so Pt − 1 = +1."
+    },
+    {
+     "t": "+1",
+     "why": "This forgets the −1 of the nitrite ligand."
+    },
+    {
+     "t": "+3",
+     "why": "This gives water a charge."
+    },
+    {
+     "t": "+4",
+     "why": "This is another common state of Pt, but the charges do not support it here."
+    }
+   ],
+   "trick": "Outside ion gives the bracket charge. Then add 1 for each −1 ligand."
+  },
+  {
+   "id": "che-u05-x04",
+   "kind": "exam",
+   "topic": "Metal carbonyls",
+   "bookBack": null,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "In some carbonyls a CO group is shared by two metal atoms. Which one has such bridging groups?",
+   "options": [
+    {
+     "t": "[Fe_2(CO)_9]",
+     "why": "Three of its nine CO groups bridge the two iron atoms."
+    },
+    {
+     "t": "[Ni(CO)_4]",
+     "why": "It has one metal atom, so nothing can be bridged."
+    },
+    {
+     "t": "[Mn_2(CO)_{10}]",
+     "why": "The two metals are joined directly, and all CO groups are terminal."
+    },
+    {
+     "t": "[Cr(CO)_6]",
+     "why": "It has one metal atom."
+    }
+   ],
+   "trick": "Fe_2(CO)_9 bridges. M_2(CO)_{10} (Mn, Tc, Re) does not."
+  },
+  {
+   "id": "che-u05-p01",
+   "kind": "practice",
+   "topic": "Applications",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which metal and compound pair is matched correctly?",
+   "options": [
+    {
+     "t": "Magnesium: chlorophyll",
+     "why": "Mg^{2+} sits at the centre of the chlorophyll ring."
+    },
+    {
+     "t": "Cobalt: haemoglobin",
+     "why": "Haemoglobin has iron. Cobalt is in vitamin B_{12}."
+    },
+    {
+     "t": "Iron: vitamin B_{12}",
+     "why": "Vitamin B_{12} has cobalt."
+    },
+    {
+     "t": "Zinc: cisplatin",
+     "why": "Cisplatin has platinum."
+    }
+   ],
+   "trick": "Mg green, Fe red, Co in B_{12}."
+  },
+  {
+   "id": "che-u05-p02",
+   "kind": "practice",
+   "topic": "Ligands",
+   "bookBack": null,
+   "exams": [],
+   "q": "EDTA wraps a metal ion with two nitrogens and four oxygens. What is its denticity?",
+   "options": [
+    {
+     "t": "6",
+     "why": "All six atoms donate, so EDTA is hexadentate."
+    },
+    {
+     "t": "4",
+     "why": "This counts only oxygens."
+    },
+    {
+     "t": "2",
+     "why": "This counts only nitrogens."
+    },
+    {
+     "t": "1",
+     "why": "Monodentate ligands use one donor atom."
+    }
+   ],
+   "trick": "EDTA = 2 N + 4 O = 6 arms."
+  },
+  {
+   "id": "che-u05-p03",
+   "kind": "practice",
+   "topic": "Hybridisation",
+   "bookBack": null,
+   "exams": [],
+   "q": "[Fe(CN)_6]^{4-} is diamagnetic and uses inner d orbitals. What is the hybridisation of iron?",
+   "options": [
+    {
+     "t": "d^2sp^3",
+     "why": "Strong cyanide pairs the 3d electrons, freeing two inner d orbitals."
+    },
+    {
+     "t": "sp^3d^2",
+     "why": "This uses outer d orbitals, as with weak field ligands."
+    },
+    {
+     "t": "dsp^2",
+     "why": "This is square planar."
+    },
+    {
+     "t": "sp^3",
+     "why": "This is tetrahedral."
+    }
+   ],
+   "trick": "Inner d first: d^2sp^3. Outer d last: sp^3d^2."
+  },
+  {
+   "id": "che-u05-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: [Ti(H_2O)_6]^{3+} is violet. Reason: Its single d electron absorbs yellow-green light and jumps to a higher level.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "We see the colour that is left after absorption."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The d–d jump is the cause."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is correct for d^1."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both are correct."
+    }
+   ],
+   "trick": "Absorb yellow-green, see violet."
+  }
+ ]
+}

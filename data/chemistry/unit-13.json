@@ -1,0 +1,899 @@
+{
+ "subject": "chemistry",
+ "unit": 13,
+ "title": "Organic Nitrogen Compounds",
+ "bookBackCount": 25,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u13-b01",
+   "kind": "book",
+   "topic": "Reduction of nitro compounds",
+   "bookBack": 1,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "Nitrobenzene can give different products with different reagents. Which one takes it all the way to aniline?",
+   "options": [
+    {
+     "t": "Iron with hydrochloric acid",
+     "why": "A metal in strong acid gives full reduction. Tin with HCl also works."
+    },
+    {
+     "t": "Zinc with NH_4Cl solution",
+     "why": "In neutral medium it stops at N-phenylhydroxylamine."
+    },
+    {
+     "t": "Zinc with NaOH",
+     "why": "In alkali two molecules join, giving hydrazobenzene."
+    },
+    {
+     "t": "Glucose with NaOH",
+     "why": "This gives azoxybenzene."
+    }
+   ],
+   "trick": "Acid → Aniline. Neutral → hydroxylamiNe. Base → Bimolecular."
+  },
+  {
+   "id": "che-u13-b02",
+   "kind": "book",
+   "topic": "Gabriel synthesis",
+   "bookBack": 2,
+   "exams": [],
+   "q": "Potassium phthalimide is a good route to ethylamine but not to aniline. Why?",
+   "options": [
+    {
+     "t": "Chlorobenzene hardly undergoes nucleophilic substitution",
+     "why": "The C–Cl bond on the ring has partial double bond character, so the phthalimide ion cannot replace Cl."
+    },
+    {
+     "t": "Aniline breaks down in alkali",
+     "why": "Aniline is stable to alkali."
+    },
+    {
+     "t": "Phthalimide reacts only with acids",
+     "why": "Its potassium salt reacts well with alkyl halides."
+    },
+    {
+     "t": "Aniline has too many carbon atoms",
+     "why": "The number of carbons is not the problem."
+    }
+   ],
+   "trick": "GabrieL: aLiphatic 1° amines only."
+  },
+  {
+   "id": "che-u13-b03",
+   "kind": "book",
+   "topic": "Hofmann degradation",
+   "bookBack": 3,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Bromine and alkali remove the C=O from an amide, but only if nitrogen has two hydrogens. Which amide will not react?",
+   "options": [
+    {
+     "t": "N-Ethylpropanamide",
+     "why": "Its nitrogen has only one H, so it cannot form the isocyanate intermediate."
+    },
+    {
+     "t": "Propanamide",
+     "why": "It has NH_2 and gives ethylamine."
+    },
+    {
+     "t": "Butanamide",
+     "why": "It has NH_2 and gives propylamine."
+    },
+    {
+     "t": "p-Methylbenzamide",
+     "why": "It has NH_2 and gives p-toluidine."
+    }
+   ],
+   "trick": "Hofmann needs –CONH_2. If you see N-alkyl, say no."
+  },
+  {
+   "id": "che-u13-b04",
+   "kind": "book",
+   "topic": "Hofmann degradation",
+   "bookBack": 4,
+   "exams": [],
+   "q": "Propanamide is warmed with Br_2 and KOH. A student says propanoic acid forms because bromine helps hydrolysis. What really forms?",
+   "options": [
+    {
+     "t": "Ethanamine, so the student is wrong on both points",
+     "why": "The C=O carbon is lost as carbonate, and bromine takes part in the reaction. It is not a hydrolysis catalyst."
+    },
+    {
+     "t": "Propanoic acid, so the student is right",
+     "why": "This needs acid or alkali without bromine."
+    },
+    {
+     "t": "Propan-1-amine, with the same number of carbons",
+     "why": "This comes from reduction with LiAlH_4."
+    },
+    {
+     "t": "Propanenitrile, by loss of water",
+     "why": "This needs P_2O_5."
+    }
+   ],
+   "trick": "Hofmann: amine with ONE carbon LESS."
+  },
+  {
+   "id": "che-u13-b05",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 5,
+   "exams": [],
+   "q": "Propan-1-ol is oxidised to an acid, changed to its amide, and then treated with Br_2 and NaOH. What amine forms?",
+   "options": [
+    {
+     "t": "Ethanamine",
+     "why": "Propanoic acid → propanamide → ethanamine. One carbon is lost in the last step."
+    },
+    {
+     "t": "Propan-1-amine",
+     "why": "No carbon would be lost in that case."
+    },
+    {
+     "t": "Methanamine",
+     "why": "This is the product when you start with ethanol or bromoethane."
+    },
+    {
+     "t": "Propan-2-amine",
+     "why": "The chain does not rearrange."
+    }
+   ],
+   "trick": "Alcohol C_n → acid C_n → amide C_n → amine C_{n−1}."
+  },
+  {
+   "id": "che-u13-b06",
+   "kind": "book",
+   "topic": "Nitro compounds",
+   "bookBack": 6,
+   "exams": [],
+   "q": "Nitrous acid reacts with nitroalkanes that have an alpha hydrogen. Which one will not react?",
+   "options": [
+    {
+     "t": "2-Methyl-2-nitropropane",
+     "why": "The carbon holding NO_2 has no hydrogen, as it is tertiary."
+    },
+    {
+     "t": "Nitroethane",
+     "why": "It is primary and gives a nitrolic acid."
+    },
+    {
+     "t": "2-Nitrobutane",
+     "why": "It is secondary and gives a pseudonitrol."
+    },
+    {
+     "t": "Nitromethane",
+     "why": "It has three alpha hydrogens."
+    }
+   ],
+   "trick": "3° nitro = no alpha H = no reaction."
+  },
+  {
+   "id": "che-u13-b07",
+   "kind": "book",
+   "topic": "Schotten–Baumann reaction",
+   "bookBack": 7,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "An amine or phenol is shaken with benzoyl chloride and aqueous NaOH. What is this benzoylation called?",
+   "options": [
+    {
+     "t": "Schotten–Baumann reaction",
+     "why": "Aniline gives benzanilide. NaOH takes up the HCl formed."
+    },
+    {
+     "t": "Sandmeyer reaction",
+     "why": "This replaces a diazonium group using copper(I) salts."
+    },
+    {
+     "t": "Carbylamine reaction",
+     "why": "This uses chloroform and gives a foul-smelling isocyanide."
+    },
+    {
+     "t": "Gabriel synthesis",
+     "why": "This uses phthalimide."
+    }
+   ],
+   "trick": "BenZoyl → BaumanN. Both start with B."
+  },
+  {
+   "id": "che-u13-b08",
+   "kind": "book",
+   "topic": "Schiff's base",
+   "bookBack": 8,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Benzaldehyde and methylamine lose a molecule of water and join. What group is formed?",
+   "options": [
+    {
+     "t": "C=N, a Schiff's base",
+     "why": "RCHO + R'NH_2 → RCH=NR' + H_2O."
+    },
+    {
+     "t": "CONH, an amide",
+     "why": "An amide needs an acid derivative."
+    },
+    {
+     "t": "N=N, an azo compound",
+     "why": "This needs a diazonium salt."
+    },
+    {
+     "t": "COOR, an ester",
+     "why": "No alcohol is present."
+    }
+   ],
+   "trick": "SCHIFF: SHIFT the O out, put N in."
+  },
+  {
+   "id": "che-u13-b09",
+   "kind": "book",
+   "topic": "Reactions with nitrous acid",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Nitrous acid reacts with diethylamine. What does the product contain?",
+   "options": [
+    {
+     "t": "An N–N=O group",
+     "why": "Secondary amines give N-nitrosamines, which are yellow oils."
+    },
+    {
+     "t": "An N–N=N–Cl group",
+     "why": "Such a compound does not form from an aliphatic secondary amine."
+    },
+    {
+     "t": "An OH group in place of N, with N_2 gas",
+     "why": "This is for primary aliphatic amines."
+    },
+    {
+     "t": "A stable diazonium group",
+     "why": "This is for primary aromatic amines in the cold."
+    }
+   ],
+   "trick": "1° → N_2 bubbles. 2° → yellow oil. 3° → soluble salt."
+  },
+  {
+   "id": "che-u13-b10",
+   "kind": "book",
+   "topic": "Acetylation",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "Aniline is acetylated before nitration to make the ring less active. What is the acetylated compound?",
+   "options": [
+    {
+     "t": "N-Phenylethanamide",
+     "why": "This is acetanilide. The acetyl group goes on nitrogen, not on the ring."
+    },
+    {
+     "t": "4-Aminoacetophenone",
+     "why": "The acetyl group would be on the ring carbon."
+    },
+    {
+     "t": "2-Aminoacetophenone",
+     "why": "This is also a ring product."
+    },
+    {
+     "t": "Phenyl ethanoate",
+     "why": "This comes from phenol."
+    }
+   ],
+   "trick": "AcetANILIDE = acetyl on the N of ANILine."
+  },
+  {
+   "id": "che-u13-b11",
+   "kind": "book",
+   "topic": "Basic strength",
+   "bookBack": 11,
+   "exams": [],
+   "q": "Ethyl groups push electrons to nitrogen, but they also crowd it and block water. What is the order for ethylamines in water?",
+   "options": [
+    {
+     "t": "2° > 3° > 1° > NH_3",
+     "why": "For ethyl groups the order is (C_2H_5)_2NH > (C_2H_5)_3N > C_2H_5NH_2 > NH_3. For methyl groups it is 2° > 1° > 3° > NH_3."
+    },
+    {
+     "t": "3° > 2° > 1° > NH_3",
+     "why": "This is the order in the gas phase."
+    },
+    {
+     "t": "NH_3 > 1° > 2° > 3°",
+     "why": "Alkyl groups raise the basic strength."
+    },
+    {
+     "t": "1° > 2° > 3° > NH_3",
+     "why": "The secondary amine is the strongest in water."
+    }
+   ],
+   "trick": "Methyl: 2-1-3. Ethyl: 2-3-1. Ammonia is always last."
+  },
+  {
+   "id": "che-u13-b12",
+   "kind": "book",
+   "topic": "Diazonium salts",
+   "bookBack": 12,
+   "exams": [],
+   "q": "You have a diazonium salt and want to replace –N_2Cl by plain H. Which reagent does this?",
+   "options": [
+    {
+     "t": "Hypophosphorous acid with water",
+     "why": "H_3PO_2 reduces the salt to the arene. Ethanol can do the same."
+    },
+    {
+     "t": "Warm water",
+     "why": "This puts OH in place of N_2Cl."
+    },
+    {
+     "t": "Cu_2Cl_2 with HCl",
+     "why": "This puts Cl in place of N_2Cl."
+    },
+    {
+     "t": "Fluoroboric acid, then heat",
+     "why": "This puts F in place of N_2Cl."
+    }
+   ],
+   "trick": "H_3PO_2 gives H. H_2O gives OH. Cu_2Cl_2 gives Cl."
+  },
+  {
+   "id": "che-u13-b13",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 13,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Aniline is treated with NaNO_2 and HCl at 273 K, and the solution is then warmed with water. What is the organic product?",
+   "options": [
+    {
+     "t": "Phenol",
+     "why": "The diazonium salt loses nitrogen, and OH takes its place. Starting from nitrobenzene needs one more step, reduction."
+    },
+    {
+     "t": "Benzene",
+     "why": "This needs H_3PO_2."
+    },
+    {
+     "t": "Chlorobenzene",
+     "why": "This needs Cu_2Cl_2 and HCl."
+    },
+    {
+     "t": "Azobenzene",
+     "why": "No coupling with this product is planned here."
+    }
+   ],
+   "trick": "Diazonium + warm water = phenOL + N_2."
+  },
+  {
+   "id": "che-u13-b14",
+   "kind": "book",
+   "topic": "Nitration",
+   "bookBack": 14,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "Nitrobenzene is nitrated once more with hot mixed acid. Where does the second NO_2 go?",
+   "options": [
+    {
+     "t": "Meta to the first",
+     "why": "NO_2 pulls electrons from ortho and para, so meta is attacked. This gives 1,3-dinitrobenzene."
+    },
+    {
+     "t": "Para to the first",
+     "why": "This would need an electron-releasing group."
+    },
+    {
+     "t": "Ortho to the first",
+     "why": "This position is the most electron-poor."
+    },
+    {
+     "t": "On the nitrogen atom",
+     "why": "Nitrogen of NO_2 is not attacked."
+    }
+   ],
+   "trick": "NO_2 says “NOT ortho, NOT para”: meta only."
+  },
+  {
+   "id": "che-u13-b15",
+   "kind": "book",
+   "topic": "Reactions with nitrous acid",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Nitrous acid changes a C–NH_2 group into C–OH. Which amine gives an alcohol whose OH carbon is chiral?",
+   "options": [
+    {
+     "t": "Butan-2-amine",
+     "why": "It gives butan-2-ol. The carbon has H, OH, CH_3 and C_2H_5."
+    },
+    {
+     "t": "Butan-1-amine",
+     "why": "The OH carbon has two hydrogens."
+    },
+    {
+     "t": "2-Methylpropan-2-amine",
+     "why": "The OH carbon has three methyl groups."
+    },
+    {
+     "t": "Propan-2-amine",
+     "why": "The OH carbon has two methyl groups."
+    }
+   ],
+   "trick": "Chiral = four different groups. Check the carbon holding N."
+  },
+  {
+   "id": "che-u13-b16",
+   "kind": "book",
+   "topic": "Nitro compounds",
+   "bookBack": 16,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "2-Nitropropane is treated with NaNO_2 and acid, and then made alkaline. What colour is seen?",
+   "options": [
+    {
+     "t": "Blue",
+     "why": "Secondary nitroalkanes give a pseudonitrol, which is blue. Primary ones give red with alkali."
+    },
+    {
+     "t": "Red",
+     "why": "This is for primary nitroalkanes."
+    },
+    {
+     "t": "No colour",
+     "why": "This is for tertiary nitroalkanes."
+    },
+    {
+     "t": "Violet",
+     "why": "This is phenol with FeCl_3."
+    }
+   ],
+   "trick": "Same as Victor Meyer: Red 1°, Blue 2°, Colourless 3°."
+  },
+  {
+   "id": "che-u13-b17",
+   "kind": "book",
+   "topic": "Acetylation",
+   "bookBack": 17,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Acetyl chloride replaces an H on nitrogen. Which amine has no such H?",
+   "options": [
+    {
+     "t": "N,N-Dimethylaniline",
+     "why": "It is a tertiary amine, so it cannot be acetylated on nitrogen. Triethylamine is another example."
+    },
+    {
+     "t": "Aniline",
+     "why": "It has two H atoms on N."
+    },
+    {
+     "t": "N-Methylaniline",
+     "why": "It has one H on N."
+    },
+    {
+     "t": "tert-Butylamine",
+     "why": "Do not be fooled by “tert”. It is a primary amine with NH_2."
+    }
+   ],
+   "trick": "No N–H, no acetylation. Check N, not the carbon group."
+  },
+  {
+   "id": "che-u13-b18",
+   "kind": "book",
+   "topic": "Basic strength",
+   "bookBack": 18,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Which group on the para position makes aniline a stronger base?",
+   "options": [
+    {
+     "t": "CH_3",
+     "why": "It releases electrons, so the lone pair on N is more available."
+    },
+    {
+     "t": "NO_2",
+     "why": "It withdraws electrons strongly and makes the base very weak."
+    },
+    {
+     "t": "Cl",
+     "why": "It withdraws electrons by the inductive effect."
+    },
+    {
+     "t": "COOH",
+     "why": "It also withdraws electrons."
+    }
+   ],
+   "trick": "Givers make bases stronger: CH_3, OCH_3. Takers make them weaker: NO_2, halogens."
+  },
+  {
+   "id": "che-u13-b19",
+   "kind": "book",
+   "topic": "Alkyl nitrites",
+   "bookBack": 19,
+   "exams": [],
+   "q": "C_2H_5–NO_2 and C_2H_5–O–N=O are isomers. Tin and HCl reduce both. What does the second one give?",
+   "options": [
+    {
+     "t": "An alcohol and hydroxylamine (as its salt)",
+     "why": "In a nitrite, carbon is joined to oxygen, so C–O stays and ethanol forms."
+    },
+    {
+     "t": "A primary amine and water",
+     "why": "This is what the nitro compound gives, as its carbon is joined to N."
+    },
+    {
+     "t": "An amide and water",
+     "why": "No C=O is present."
+    },
+    {
+     "t": "An alkane and nitrogen",
+     "why": "The C–O bond is not broken."
+    }
+   ],
+   "trick": "C–O stays → alcohol. C–N stays → amine."
+  },
+  {
+   "id": "che-u13-b20",
+   "kind": "book",
+   "topic": "Nomenclature",
+   "bookBack": 20,
+   "exams": [],
+   "q": "What is the IUPAC name of CH_3CH_2CH(NHCH_3)CH_3?",
+   "options": [
+    {
+     "t": "N-Methylbutan-2-amine",
+     "why": "The longest chain is butane with N on carbon 2. The methyl on nitrogen is shown by N-."
+    },
+    {
+     "t": "2-(Methylamino)butane",
+     "why": "This does not use the amine ending."
+    },
+    {
+     "t": "N-Methylbutan-3-amine",
+     "why": "Numbering must give N the lower number."
+    },
+    {
+     "t": "N-Propylethanamine",
+     "why": "The main chain must be the longest one that holds N."
+    }
+   ],
+   "trick": "Group on N gets the letter N-, not a number."
+  },
+  {
+   "id": "che-u13-b21",
+   "kind": "book",
+   "topic": "Nitriles",
+   "bookBack": 21,
+   "exams": [],
+   "q": "Benzonitrile is treated with C_2H_5MgBr and then with dilute acid. What is formed?",
+   "options": [
+    {
+     "t": "Propiophenone, a ketone",
+     "why": "The Grignard reagent adds to C≡N to give an imine, and acid changes it to C=O."
+    },
+    {
+     "t": "Benzoic acid",
+     "why": "This comes from hydrolysis without a Grignard reagent."
+    },
+    {
+     "t": "Benzaldehyde",
+     "why": "This comes from Stephen's reduction."
+    },
+    {
+     "t": "A tertiary alcohol",
+     "why": "The ketone forms only when acid is added, so it does not react again."
+    }
+   ],
+   "trick": "Nitrile + RMgX → ketone. Ester + 2RMgX → 3° alcohol."
+  },
+  {
+   "id": "che-u13-b22",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 22,
+   "exams": [],
+   "q": "Ammonium acetate is heated with P_2O_5. The product is reduced with sodium and ethanol, and then treated with cold nitrous acid. What is the end product?",
+   "options": [
+    {
+     "t": "Ethanol",
+     "why": "Acetonitrile → ethylamine → ethanol. With ammonium benzoate the same steps give benzyl alcohol."
+    },
+    {
+     "t": "Methanol",
+     "why": "No carbon is lost in this route."
+    },
+    {
+     "t": "Ethanediazonium chloride",
+     "why": "Aliphatic diazonium salts break up at once."
+    },
+    {
+     "t": "Nitroethane",
+     "why": "Nitrous acid does not put NO_2 on carbon here."
+    }
+   ],
+   "trick": "CH_2NH_2 is not on the ring, so no stable diazonium. Answer: alcohol."
+  },
+  {
+   "id": "che-u13-b23",
+   "kind": "book",
+   "topic": "Carbylamine reaction",
+   "bookBack": 23,
+   "exams": [],
+   "q": "p-Toluidine is warmed with CHCl_3 and KOH. The foul-smelling product is then boiled with dilute acid. What is obtained?",
+   "options": [
+    {
+     "t": "p-Toluidine and formic acid",
+     "why": "The isocyanide RNC is hydrolysed back to RNH_2 and HCOOH."
+    },
+    {
+     "t": "p-Toluic acid and ammonia",
+     "why": "This is the hydrolysis of a cyanide, RCN."
+    },
+    {
+     "t": "p-Cresol and nitrogen",
+     "why": "This comes from a diazonium salt."
+    },
+    {
+     "t": "N-Methyl-p-toluidine",
+     "why": "This comes from reduction of the isocyanide."
+    }
+   ],
+   "trick": "RNC: N is next to R, so the amine comes back. RCN: C is next to R, so the acid forms."
+  },
+  {
+   "id": "che-u13-b24",
+   "kind": "book",
+   "topic": "Types of reactions",
+   "bookBack": 24,
+   "exams": [],
+   "q": "Which change is an electrophilic substitution on the ring?",
+   "options": [
+    {
+     "t": "Benzene with bromine and FeBr_3",
+     "why": "Br^+ attacks the ring and H^+ leaves."
+    },
+    {
+     "t": "Benzenediazonium chloride with Cu_2Cl_2",
+     "why": "This is the Sandmeyer reaction, a radical type change."
+    },
+    {
+     "t": "Benzene with chlorine in sunlight",
+     "why": "This is addition and gives BHC."
+    },
+    {
+     "t": "Benzyl alcohol with HCl",
+     "why": "This is nucleophilic substitution on the side chain."
+    }
+   ],
+   "trick": "Lewis acid (AlCl_3, FeBr_3) nearby = electrophilic substitution. UV = radicals."
+  },
+  {
+   "id": "che-u13-b25",
+   "kind": "book",
+   "topic": "Imides",
+   "bookBack": 25,
+   "exams": [],
+   "q": "Succinic acid is heated strongly with ammonia. Two COOH groups close into a ring. What kind of compound forms?",
+   "options": [
+    {
+     "t": "A cyclic imide, –CO–NH–CO–",
+     "why": "Succinimide forms. Phthalic acid gives phthalimide in the same way."
+    },
+    {
+     "t": "A cyclic ether, –CH_2–O–CH_2–",
+     "why": "No oxygen bridge of this type forms."
+    },
+    {
+     "t": "A diamine, with two NH_2 groups",
+     "why": "This needs loss of both C=O groups."
+    },
+    {
+     "t": "An azo compound, –N=N–",
+     "why": "This needs a diazonium salt."
+    }
+   ],
+   "trick": "Two acids side by side + NH_3 + heat = imide ring."
+  },
+  {
+   "id": "che-u13-x01",
+   "kind": "exam",
+   "topic": "Nitriles",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Two molecules of a nitrile that has an alpha hydrogen join in the presence of sodium in ether to give an imino nitrile. Which name goes with this?",
+   "options": [
+    {
+     "t": "Thorpe nitrile condensation",
+     "why": "One nitrile's alpha carbon attacks the C≡N of the other. It is like an aldol reaction for nitriles."
+    },
+    {
+     "t": "Levine and Hauser acetylation",
+     "why": "This uses a nitrile with an ester and gives a keto nitrile."
+    },
+    {
+     "t": "Perkin reaction",
+     "why": "This uses an aromatic aldehyde and an anhydride."
+    },
+    {
+     "t": "Claisen–Schmidt reaction",
+     "why": "This uses an aldehyde and a ketone."
+    }
+   ],
+   "trick": "ThorPe = Two nitriles Pair up."
+  },
+  {
+   "id": "che-u13-x02",
+   "kind": "exam",
+   "topic": "Nomenclature",
+   "bookBack": null,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "One monomer of nylon-6,6 is H_2N–(CH_2)_6–NH_2. What is its systematic name?",
+   "options": [
+    {
+     "t": "Hexane-1,6-diamine",
+     "why": "There are six carbons with an amine at each end. Hexamethylenediamine is its common name."
+    },
+    {
+     "t": "Hexane-1,6-amine",
+     "why": "“Di” is needed for two amine groups."
+    },
+    {
+     "t": "Heptane-1,7-diamine",
+     "why": "The chain has six carbons, not seven."
+    },
+    {
+     "t": "Hexane-1,2-diamine",
+     "why": "The groups are at the two ends."
+    }
+   ],
+   "trick": "Count all CH_2 groups, including those written outside the bracket."
+  },
+  {
+   "id": "che-u13-x03",
+   "kind": "exam",
+   "topic": "Reactions with nitrous acid",
+   "bookBack": null,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Aniline, N-ethylaniline, N,N-dimethylaniline and nitrobenzene are each treated with cold nitrous acid. Which gives a yellow oil?",
+   "options": [
+    {
+     "t": "N-Ethylaniline",
+     "why": "It is a secondary amine, so it gives an N-nitrosamine. The test is confirmed by Liebermann's nitroso reaction."
+    },
+    {
+     "t": "Aniline",
+     "why": "It gives a soluble diazonium salt."
+    },
+    {
+     "t": "N,N-Dimethylaniline",
+     "why": "It gives a green p-nitroso compound."
+    },
+    {
+     "t": "Nitrobenzene",
+     "why": "It does not react."
+    }
+   ],
+   "trick": "SEcondary → yellow oil SEparates."
+  },
+  {
+   "id": "che-u13-p01",
+   "kind": "practice",
+   "topic": "Distinguishing tests",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which test gives a very bad smell only with primary amines?",
+   "options": [
+    {
+     "t": "Warming with chloroform and alcoholic KOH",
+     "why": "This is the carbylamine test. Isocyanides smell foul."
+    },
+    {
+     "t": "Adding bromine water",
+     "why": "Aniline gives a white solid, not a smell."
+    },
+    {
+     "t": "Adding FeCl_3",
+     "why": "This is for phenols."
+    },
+    {
+     "t": "Adding litmus",
+     "why": "All amines turn it blue."
+    }
+   ],
+   "trick": "CARBYLamine = stinky = primary."
+  },
+  {
+   "id": "che-u13-p02",
+   "kind": "practice",
+   "topic": "Mustard oil reaction",
+   "bookBack": null,
+   "exams": [],
+   "q": "Primary amines are treated with CS_2 and then HgCl_2. A smell like mustard oil appears. What is the compound?",
+   "options": [
+    {
+     "t": "An alkyl isothiocyanate",
+     "why": "R–N=C=S forms, and black HgS separates."
+    },
+    {
+     "t": "An alkyl isocyanide",
+     "why": "This is from the carbylamine test."
+    },
+    {
+     "t": "A nitrosamine",
+     "why": "This comes from nitrous acid."
+    },
+    {
+     "t": "A sulphonamide",
+     "why": "This comes from benzenesulphonyl chloride."
+    }
+   ],
+   "trick": "Mustard has S: R–N=C=S."
+  },
+  {
+   "id": "che-u13-p03",
+   "kind": "practice",
+   "topic": "Coupling",
+   "bookBack": null,
+   "exams": [],
+   "q": "Benzenediazonium chloride couples with aniline in mild acid. What is the product used for?",
+   "options": [
+    {
+     "t": "As a yellow dye",
+     "why": "p-Aminoazobenzene, aniline yellow, has the N=N group that gives colour."
+    },
+    {
+     "t": "As an explosive",
+     "why": "Nitro compounds are used for that."
+    },
+    {
+     "t": "As an anaesthetic",
+     "why": "This is the use of compounds such as propofol."
+    },
+    {
+     "t": "As a refrigerant",
+     "why": "This is the use of volatile compounds."
+    }
+   ],
+   "trick": "N=N → colour."
+  },
+  {
+   "id": "che-u13-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Aniline does not undergo Friedel–Crafts reaction. Reason: Its nitrogen lone pair forms a salt with AlCl_3.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Nitrogen becomes positive and switches off the ring."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "Salt formation is the cause."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "Aniline is a Lewis base and binds AlCl_3."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both are correct."
+    }
+   ],
+   "trick": "Base meets Lewis acid first. The ring never gets a chance."
+  }
+ ]
+}

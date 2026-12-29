@@ -2,7 +2,7 @@
 
 Original one-mark practice questions for Tamil Nadu +2 students. Works on a laptop and on Android, and offline after the first visit.
 
-- `data/chemistry/unit-01.json`: questions, reasons and memory tricks. The first option is always the right one; the app shuffles them.
+- `data/chemistry/unit-01.json` to `unit-15.json`: questions, reasons and memory tricks. The first option is always the right one; the app shuffles them.
 - `data/chemistry/exams.json`: which topic came in which public exam.
 - `app/`: the quiz program. `sw.js` and `manifest.json` make it installable.
 

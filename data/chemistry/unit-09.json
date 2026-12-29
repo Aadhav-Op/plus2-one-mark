@@ -1,0 +1,870 @@
+{
+ "subject": "chemistry",
+ "unit": 9,
+ "title": "Electrochemistry",
+ "bookBackCount": 25,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u09-b01",
+   "kind": "book",
+   "topic": "Faraday's laws",
+   "bookBack": 1,
+   "exams": [
+    "Aug 2021",
+    "Jun 2023",
+    "Mar 2025"
+   ],
+   "q": "One mole of electrons carries about 96500 C. How many electrons pass when 19300 C flow through a cell?",
+   "options": [
+    {
+     "t": "1.204 × 10^{23}",
+     "why": "19300/96500 = 0.2 mol, and 0.2 × 6.022 × 10^{23}."
+    },
+    {
+     "t": "6.022 × 10^{23}",
+     "why": "This is for 96500 C."
+    },
+    {
+     "t": "3.011 × 10^{24}",
+     "why": "This divides by 0.2 instead of multiplying."
+    },
+    {
+     "t": "1.204 × 10^{−19}",
+     "why": "The number of electrons cannot be less than one."
+    }
+   ],
+   "trick": "Coulombs ÷ 96500 = moles of electrons. Then × Avogadro."
+  },
+  {
+   "id": "che-u09-b02",
+   "kind": "book",
+   "topic": "Cell potential",
+   "bookBack": 2,
+   "exams": [],
+   "q": "E° for Cu^{2+}/Cu^+ is +0.15 V and for Cu^+/Cu is +0.52 V. What happens to Cu^+ in water by 2Cu^+ → Cu^{2+} + Cu?",
+   "options": [
+    {
+     "t": "It happens by itself, with E° = +0.37 V",
+     "why": "Cathode 0.52 − anode 0.15 is positive, so the change is spontaneous. A negative result would mean it is not."
+    },
+    {
+     "t": "It does not happen, with E° = −0.37 V",
+     "why": "The subtraction is reversed."
+    },
+    {
+     "t": "It happens by itself, with E° = +0.67 V",
+     "why": "The potentials were added without changing a sign."
+    },
+    {
+     "t": "It is at equilibrium, with E° = 0",
+     "why": "The two potentials differ."
+    }
+   ],
+   "trick": "E° = cathode − anode. Plus = goes by itself, minus = does not."
+  },
+  {
+   "id": "che-u09-b03",
+   "kind": "book",
+   "topic": "Cell potential",
+   "bookBack": 3,
+   "exams": [],
+   "q": "In a button cell, zinc is oxidised (E°_{ox} = +0.76 V) and an oxide is reduced (E°_{red} = +0.34 V). What voltage does it give?",
+   "options": [
+    {
+     "t": "1.10 V",
+     "why": "One value is an oxidation potential and the other a reduction potential, so they are added."
+    },
+    {
+     "t": "0.42 V",
+     "why": "Subtract only when both are reduction potentials."
+    },
+    {
+     "t": "−1.10 V",
+     "why": "A working cell has a positive value."
+    },
+    {
+     "t": "0.55 V",
+     "why": "Potentials are not averaged."
+    }
+   ],
+   "trick": "Check the labels. One “ox” and one “red” → add."
+  },
+  {
+   "id": "che-u09-b04",
+   "kind": "book",
+   "topic": "Molar conductivity",
+   "bookBack": 4,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "A 0.2 M solution has a conductivity of 0.024 S cm^{−1}. What is its molar conductivity?",
+   "options": [
+    {
+     "t": "120 S cm^2 mol^{−1}",
+     "why": "Λ_m = κ × 1000/M = 0.024 × 1000/0.2."
+    },
+    {
+     "t": "4.8 S cm^2 mol^{−1}",
+     "why": "This multiplies by 0.2."
+    },
+    {
+     "t": "0.12 S cm^2 mol^{−1}",
+     "why": "This leaves out the factor 1000."
+    },
+    {
+     "t": "24 S cm^2 mol^{−1}",
+     "why": "This leaves out the division by 0.2."
+    }
+   ],
+   "trick": "Kappa × 1000 ÷ M."
+  },
+  {
+   "id": "che-u09-b05",
+   "kind": "book",
+   "topic": "Kohlrausch's law",
+   "bookBack": 5,
+   "exams": [],
+   "q": "Λ° values are known for HCl, NaCl and sodium formate. How do you find Λ° for formic acid?",
+   "options": [
+    {
+     "t": "Λ°(HCl) + Λ°(HCOONa) − Λ°(NaCl)",
+     "why": "H^+ and HCOO^- are kept, while Na^+ and Cl^- cancel out."
+    },
+    {
+     "t": "Λ°(HCl) + Λ°(HCOONa) + Λ°(NaCl)",
+     "why": "The extra ions would be counted twice."
+    },
+    {
+     "t": "Λ°(HCl) − Λ°(HCOONa) + Λ°(NaCl)",
+     "why": "This removes the formate ion that is needed."
+    },
+    {
+     "t": "Λ°(HCOONa) − Λ°(HCl)",
+     "why": "This leaves no H^+."
+    }
+   ],
+   "trick": "Add the two that hold what you want. Subtract the leftover salt."
+  },
+  {
+   "id": "che-u09-b06",
+   "kind": "book",
+   "topic": "Faraday constant",
+   "bookBack": 6,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "Which description matches one faraday?",
+   "options": [
+    {
+     "t": "The charge on 6.022 × 10^{23} electrons",
+     "why": "One mole of electrons carries about 96500 C."
+    },
+    {
+     "t": "The charge on a single electron",
+     "why": "That is 1.6 × 10^{−19} C."
+    },
+    {
+     "t": "The charge that deposits one mole of any metal",
+     "why": "Al^{3+} needs three faradays and Cu^{2+} needs two."
+    },
+    {
+     "t": "The current of one ampere for one second",
+     "why": "That is one coulomb."
+    }
+   ],
+   "trick": "1 F = 1 mole of electrons, nothing more."
+  },
+  {
+   "id": "che-u09-b07",
+   "kind": "book",
+   "topic": "Faraday's laws",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2020",
+    "Jul 2022",
+    "Jun 2024"
+   ],
+   "q": "In acid, Cr_2O_7^{2−} is reduced to 2Cr^{3+}. How many faradays does one mole of dichromate need?",
+   "options": [
+    {
+     "t": "6 F",
+     "why": "Each Cr goes from +6 to +3, and there are two. For MnO_4^- → Mn^{2+} the same method gives 7 − 2 = 5 F."
+    },
+    {
+     "t": "3 F",
+     "why": "This counts only one chromium."
+    },
+    {
+     "t": "2 F",
+     "why": "This is the charge on the ion."
+    },
+    {
+     "t": "12 F",
+     "why": "This doubles the correct value."
+    }
+   ],
+   "trick": "Faradays = change in oxidation number × number of atoms."
+  },
+  {
+   "id": "che-u09-b08",
+   "kind": "book",
+   "topic": "Faraday's laws",
+   "bookBack": 8,
+   "exams": [],
+   "q": "A current of 2 A flows for 16 minutes 5 seconds through molten MgCl_2. What mass of magnesium (24 g mol^{−1}) forms?",
+   "options": [
+    {
+     "t": "0.24 g",
+     "why": "Q = 2 × 965 = 1930 C = 0.02 F. Mg^{2+} needs 2 F per mole, so 0.01 mol."
+    },
+    {
+     "t": "0.48 g",
+     "why": "This forgets that magnesium takes two electrons."
+    },
+    {
+     "t": "0.12 g",
+     "why": "This divides by 2 once too often."
+    },
+    {
+     "t": "24 g",
+     "why": "This is one full mole."
+    }
+   ],
+   "trick": "Seconds × amps → ÷ 96500 → ÷ charge → × atomic mass."
+  },
+  {
+   "id": "che-u09-b09",
+   "kind": "book",
+   "topic": "Faraday's laws",
+   "bookBack": 9,
+   "exams": [],
+   "q": "How long must a 5 A current run to release 0.05 mole of chlorine gas from molten NaCl?",
+   "options": [
+    {
+     "t": "1930 s",
+     "why": "0.05 mol Cl_2 needs 0.1 mol of electrons = 9650 C, and 9650/5 = 1930."
+    },
+    {
+     "t": "965 s",
+     "why": "This gives one electron per Cl_2 molecule."
+    },
+    {
+     "t": "3860 s",
+     "why": "This uses four electrons per molecule."
+    },
+    {
+     "t": "9650 s",
+     "why": "This is the charge, not the time."
+    }
+   ],
+   "trick": "2Cl^- → Cl_2 + 2e^-. Cl_2 always costs 2 electrons."
+  },
+  {
+   "id": "che-u09-b10",
+   "kind": "book",
+   "topic": "Faraday's laws",
+   "bookBack": 10,
+   "exams": [],
+   "q": "About how many electrons pass through a wire in 80 s at 0.2 A? The electron charge is 1.6 × 10^{−19} C.",
+   "options": [
+    {
+     "t": "1 × 10^{20}",
+     "why": "Charge = 16 C, and 16 ÷ (1.6 × 10^{−19}) = 10^{20}."
+    },
+    {
+     "t": "1 × 10^{19}",
+     "why": "The power of ten is off by one."
+    },
+    {
+     "t": "2.6 × 10^{−18}",
+     "why": "This multiplies instead of dividing."
+    },
+    {
+     "t": "6 × 10^{23}",
+     "why": "This would need 96500 C."
+    }
+   ],
+   "trick": "Q = It, then divide by the charge of one electron."
+  },
+  {
+   "id": "che-u09-b11",
+   "kind": "book",
+   "topic": "Conductance",
+   "bookBack": 11,
+   "exams": [],
+   "q": "A salt solution is diluted ten times. What happens to its specific conductance?",
+   "options": [
+    {
+     "t": "It falls, as there are fewer ions per cm^3",
+     "why": "κ is for one unit cube of solution. So the most dilute solution has the least κ."
+    },
+    {
+     "t": "It rises, as ions move faster",
+     "why": "Ions do move more freely, but each cube holds far fewer."
+    },
+    {
+     "t": "It stays the same, as the salt is the same",
+     "why": "κ depends on concentration."
+    },
+    {
+     "t": "It becomes zero at once",
+     "why": "Some ions remain."
+    }
+   ],
+   "trick": "Dilute: κ goes down, Λ_m goes up."
+  },
+  {
+   "id": "che-u09-b12",
+   "kind": "book",
+   "topic": "Batteries",
+   "bookBack": 12,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "When a car battery is charged, PbSO_4 at the lead plate gains electrons. What does it turn into?",
+   "options": [
+    {
+     "t": "Lead",
+     "why": "PbSO_4 + 2e^- → Pb + SO_4^{2−}. At the other plate PbSO_4 is oxidised to PbO_2."
+    },
+    {
+     "t": "Lead dioxide",
+     "why": "This forms at the other plate, where electrons are lost."
+    },
+    {
+     "t": "Lead sulphide",
+     "why": "Sulphate is not reduced here."
+    },
+    {
+     "t": "Lead hydroxide",
+     "why": "The electrolyte is acid, so no hydroxide forms."
+    }
+   ],
+   "trick": "Charging = undo everything: one plate back to Pb, the other back to PbO_2.",
+   "note": "The book calls the lead plate the anode in both directions, so its key is “PbSO_4 on anode is reduced to Pb”. In strict usage the plate where reduction happens is the cathode."
+  },
+  {
+   "id": "che-u09-b13",
+   "kind": "book",
+   "topic": "Batteries",
+   "bookBack": 13,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "Which pair of cells must be thrown away after use, because the reaction cannot be reversed by charging?",
+   "options": [
+    {
+     "t": "Leclanché cell and mercury button cell",
+     "why": "Both are primary cells."
+    },
+    {
+     "t": "Lead storage battery and Ni–Cd cell",
+     "why": "Both can be recharged."
+    },
+    {
+     "t": "Leclanché cell and lithium-ion battery",
+     "why": "Lithium-ion can be recharged."
+    },
+    {
+     "t": "Mercury button cell and lead storage battery",
+     "why": "Lead storage can be recharged."
+    }
+   ],
+   "trick": "PriMary = Mercury and Leclanché = used once."
+  },
+  {
+   "id": "che-u09-b14",
+   "kind": "book",
+   "topic": "Corrosion",
+   "bookBack": 14,
+   "exams": [],
+   "q": "Zinc coats iron well and also protects it at a scratch. What makes this possible?",
+   "options": [
+    {
+     "t": "Zinc is oxidised more easily than iron",
+     "why": "E° is −0.76 V for zinc and −0.44 V for iron. Zinc is the sacrificial metal."
+    },
+    {
+     "t": "Zinc is lighter than iron",
+     "why": "Density is not involved."
+    },
+    {
+     "t": "Zinc melts at a lower temperature",
+     "why": "This helps in dipping, but does not give protection."
+    },
+    {
+     "t": "Zinc cannot be oxidised",
+     "why": "Zinc is oxidised first. That is how it protects."
+    }
+   ],
+   "trick": "More negative E° = sacrifices itself."
+  },
+  {
+   "id": "che-u09-b15",
+   "kind": "book",
+   "topic": "Corrosion",
+   "bookBack": 15,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Clean iron nails are kept in four tubes. In which tube will they rust?",
+   "options": [
+    {
+     "t": "Tap water open to air",
+     "why": "Rusting needs both water and oxygen. The product is hydrated iron(III) oxide, Fe_2O_3·xH_2O."
+    },
+    {
+     "t": "Dry air over calcium chloride",
+     "why": "There is no moisture."
+    },
+    {
+     "t": "Boiled water under a layer of oil",
+     "why": "There is no oxygen."
+    },
+    {
+     "t": "Dry oxygen in a sealed tube",
+     "why": "There is no moisture."
+    }
+   ],
+   "trick": "Rust = iron + oxygen + water. Its formula is Fe_2O_3·xH_2O, not Fe_3O_4."
+  },
+  {
+   "id": "che-u09-b16",
+   "kind": "book",
+   "topic": "Fuel cells",
+   "bookBack": 16,
+   "exams": [],
+   "q": "In a hydrogen–oxygen fuel cell with KOH, what takes place at the cathode?",
+   "options": [
+    {
+     "t": "Oxygen gains electrons and forms OH^-",
+     "why": "O_2 + 2H_2O + 4e^- → 4OH^-."
+    },
+    {
+     "t": "Hydrogen loses electrons and forms water",
+     "why": "This is the anode reaction."
+    },
+    {
+     "t": "Hydrogen burns in oxygen with a flame",
+     "why": "The gases never mix or burn in the cell."
+    },
+    {
+     "t": "Water splits into hydrogen and oxygen",
+     "why": "This is electrolysis, the reverse."
+    }
+   ],
+   "trick": "Oxygen at the cathode, hydrogen at the anode: “OC, HA”."
+  },
+  {
+   "id": "che-u09-b17",
+   "kind": "book",
+   "topic": "Ostwald's law",
+   "bookBack": 17,
+   "exams": [],
+   "q": "A 0.01 M weak acid has equivalent conductance 8, and at infinite dilution 400, in the same units. What is K_a?",
+   "options": [
+    {
+     "t": "4 × 10^{−6}",
+     "why": "α = 8/400 = 0.02. K_a = α^2C = 4 × 10^{−4} × 0.01."
+    },
+    {
+     "t": "2 × 10^{−4}",
+     "why": "This forgets to square α."
+    },
+    {
+     "t": "4 × 10^{−4}",
+     "why": "This leaves out C."
+    },
+    {
+     "t": "2 × 10^{−2}",
+     "why": "This is α itself."
+    }
+   ],
+   "trick": "α = Λ/Λ°. Then K = α^2C."
+  },
+  {
+   "id": "che-u09-b18",
+   "kind": "book",
+   "topic": "Cell constant",
+   "bookBack": 18,
+   "exams": [],
+   "q": "A cell filled with a solution of κ = 0.002 S cm^{−1} has a resistance of 250 ohm. What is the cell constant?",
+   "options": [
+    {
+     "t": "0.5 cm^{−1}",
+     "why": "Cell constant = κ × R = 0.002 × 250."
+    },
+    {
+     "t": "125000 cm^{−1}",
+     "why": "This divides R by κ."
+    },
+    {
+     "t": "8 × 10^{−6} cm^{−1}",
+     "why": "This divides κ by R."
+    },
+    {
+     "t": "2 cm^{−1}",
+     "why": "This is the inverse."
+    }
+   ],
+   "trick": "Constant = Kappa × Resistance."
+  },
+  {
+   "id": "che-u09-b19",
+   "kind": "book",
+   "topic": "Conductance and solubility",
+   "bookBack": 19,
+   "exams": [],
+   "q": "κ of a saturated solution of a slightly soluble salt AB is known, and so is Λ°. What is the route to K_{sp}?",
+   "options": [
+    {
+     "t": "Find s from κ/Λ°, change to mol L^{−1}, then square it",
+     "why": "In SI units κ/Λ° gives mol m^{−3}. Divide by 1000, then K_{sp} = s^2."
+    },
+    {
+     "t": "Find s from Λ°/κ and cube it",
+     "why": "The ratio is upside down, and cubing is for other salt types."
+    },
+    {
+     "t": "Multiply κ and Λ°",
+     "why": "The units do not give a concentration."
+    },
+    {
+     "t": "Take the square root of κ",
+     "why": "This has no basis."
+    }
+   ],
+   "trick": "s = κ/Λ°. mol m^{−3} ÷ 1000 = mol L^{−1}."
+  },
+  {
+   "id": "che-u09-b20",
+   "kind": "book",
+   "topic": "Nernst equation",
+   "bookBack": 20,
+   "exams": [],
+   "q": "In a Daniell cell the voltage is raised without changing the metals. Which change does this?",
+   "options": [
+    {
+     "t": "Make Zn^{2+} more dilute and Cu^{2+} more concentrated",
+     "why": "E = E° − (0.0591/2) log([Zn^{2+}]/[Cu^{2+}]). A smaller ratio gives a larger E."
+    },
+    {
+     "t": "Make Zn^{2+} more concentrated and Cu^{2+} more dilute",
+     "why": "This lowers E."
+    },
+    {
+     "t": "Make both ten times more dilute",
+     "why": "The ratio, and so E, stays the same."
+    },
+    {
+     "t": "Use larger electrodes",
+     "why": "Size does not change the voltage."
+    }
+   ],
+   "trick": "More reactant ion (Cu^{2+}), less product ion (Zn^{2+}) = more push."
+  },
+  {
+   "id": "che-u09-b21",
+   "kind": "book",
+   "topic": "Disproportionation",
+   "bookBack": 21,
+   "exams": [],
+   "q": "A species is oxidised and reduced at the same time when the potential on its right is higher than on its left. In A —1.0 V→ B —1.6 V→ C, what does B do?",
+   "options": [
+    {
+     "t": "It disproportionates into A and C",
+     "why": "E° = 1.6 − 1.0 = +0.6 V, which is positive."
+    },
+    {
+     "t": "It stays stable",
+     "why": "This would need the right value to be smaller."
+    },
+    {
+     "t": "It only turns into A",
+     "why": "Something must be reduced at the same time."
+    },
+    {
+     "t": "It cannot react because it is in the middle",
+     "why": "Only middle species can disproportionate."
+    }
+   ],
+   "trick": "Latimer diagram: Right > left → unstable middle."
+  },
+  {
+   "id": "che-u09-b22",
+   "kind": "book",
+   "topic": "Gibbs energy",
+   "bookBack": 22,
+   "exams": [],
+   "q": "A cell reaction transfers 2 electrons with E° = +0.50 V. What is ΔG°?",
+   "options": [
+    {
+     "t": "−96.5 kJ mol^{−1}",
+     "why": "ΔG° = −nFE° = −2 × 96500 × 0.50 J."
+    },
+    {
+     "t": "+96.5 kJ mol^{−1}",
+     "why": "A positive E° needs a negative ΔG°."
+    },
+    {
+     "t": "−48.25 kJ mol^{−1}",
+     "why": "This uses only one electron."
+    },
+    {
+     "t": "−193 kJ mol^{−1}",
+     "why": "This uses four electrons."
+    }
+   ],
+   "trick": "ΔG = −nFE. The signs of ΔG and E are opposite."
+  },
+  {
+   "id": "che-u09-b23",
+   "kind": "book",
+   "topic": "Faraday's second law",
+   "bookBack": 23,
+   "exams": [],
+   "q": "The same charge passes through acid and through AgNO_3 solution. The acid gives 0.02 g of H_2. How much silver (108 g mol^{−1}) forms?",
+   "options": [
+    {
+     "t": "2.16 g",
+     "why": "0.02 g of hydrogen is 0.02 equivalent. Silver: 0.02 × 108."
+    },
+    {
+     "t": "1.08 g",
+     "why": "This uses 0.01, the moles of H_2, instead of equivalents."
+    },
+    {
+     "t": "4.32 g",
+     "why": "This doubles the equivalents."
+    },
+    {
+     "t": "0.02 g",
+     "why": "Equal charge gives equal equivalents, not equal masses."
+    }
+   ],
+   "trick": "Mass ÷ equivalent mass is the same in every cell. H = 1, Ag = 108, Cu = 31.75."
+  },
+  {
+   "id": "che-u09-b24",
+   "kind": "book",
+   "topic": "Electrochemical series",
+   "bookBack": 24,
+   "exams": [],
+   "q": "Reduction potentials follow the order P > Q > R. All three behave like halogens. Q is added to a solution of P^- and R^- ions. What can Q do?",
+   "options": [
+    {
+     "t": "Oxidise R^- but not P^-",
+     "why": "Q takes electrons from ions of elements with lower reduction potential."
+    },
+    {
+     "t": "Oxidise P^- but not R^-",
+     "why": "P holds electrons more strongly than Q."
+    },
+    {
+     "t": "Oxidise both",
+     "why": "P^- is safe from Q."
+    },
+    {
+     "t": "Oxidise neither",
+     "why": "R^- gives its electrons to Q."
+    }
+   ],
+   "trick": "Higher steals from lower, like Cl_2 taking electrons from Br^-."
+  },
+  {
+   "id": "che-u09-b25",
+   "kind": "book",
+   "topic": "Equilibrium constant",
+   "bookBack": 25,
+   "exams": [],
+   "q": "At 298 K a two-electron cell reaction has log K = 20. What is its E°, using 0.0591 V?",
+   "options": [
+    {
+     "t": "About +0.59 V",
+     "why": "E° = (0.0591/n) log K = 0.0591 × 20/2."
+    },
+    {
+     "t": "About +1.18 V",
+     "why": "This forgets to divide by n = 2."
+    },
+    {
+     "t": "About −0.59 V",
+     "why": "A large K needs a positive E°."
+    },
+    {
+     "t": "About +0.03 V",
+     "why": "This leaves out log K."
+    }
+   ],
+   "trick": "E° = 0.0591 × log K ÷ n. Once E° is known, find an unknown electrode from cathode − anode.",
+   "note": "The printed equation for this book-back item does not balance the charges properly, so check the working with your teacher."
+  },
+  {
+   "id": "che-u09-x01",
+   "kind": "exam",
+   "topic": "Batteries",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "A phone and a laptop both need a light battery that can be charged hundreds of times. Which type do they use?",
+   "options": [
+    {
+     "t": "Lithium-ion",
+     "why": "Li^+ ions move between the electrodes on charging and discharging. Lithium is very light."
+    },
+    {
+     "t": "Lead storage",
+     "why": "It is rechargeable, but far too heavy. It is used in vehicles."
+    },
+    {
+     "t": "Mercury button",
+     "why": "It cannot be recharged. It is used in watches."
+    },
+    {
+     "t": "Leclanché",
+     "why": "It cannot be recharged. It is used in torches and clocks."
+    }
+   ],
+   "trick": "LAptop = LIght = LIthium."
+  },
+  {
+   "id": "che-u09-x02",
+   "kind": "exam",
+   "topic": "Standard hydrogen electrode",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "To measure electrode potentials, one electrode is given a fixed value by agreement. Which electrode and value?",
+   "options": [
+    {
+     "t": "The hydrogen electrode, 0 V",
+     "why": "H_2 at 1 atm, 1 M H^+ and platinum at 298 K are assigned zero volts."
+    },
+    {
+     "t": "The hydrogen electrode, +1.0 V",
+     "why": "The agreed value is zero."
+    },
+    {
+     "t": "The copper electrode, 0 V",
+     "why": "Copper is +0.34 V against hydrogen."
+    },
+    {
+     "t": "The Daniell cell, 1.1 V",
+     "why": "This is a full cell, not a reference electrode."
+    }
+   ],
+   "trick": "SHE is the zero mark on the ruler."
+  },
+  {
+   "id": "che-u09-p01",
+   "kind": "practice",
+   "topic": "Kohlrausch's law",
+   "bookBack": null,
+   "exams": [],
+   "q": "Λ_m of KCl rises only a little on dilution, but Λ_m of acetic acid rises steeply near zero concentration. Why?",
+   "options": [
+    {
+     "t": "Acetic acid ionises more as it is diluted",
+     "why": "KCl is already fully ionised, so only the ions' freedom changes."
+    },
+    {
+     "t": "Acetic acid is fully ionised at all dilutions",
+     "why": "This is true for KCl."
+    },
+    {
+     "t": "KCl becomes less ionised on dilution",
+     "why": "Strong electrolytes stay ionised."
+    },
+    {
+     "t": "Water makes new acetic acid",
+     "why": "The amount of acid is fixed."
+    }
+   ],
+   "trick": "Strong: gentle line. Weak: sudden climb."
+  },
+  {
+   "id": "che-u09-p02",
+   "kind": "practice",
+   "topic": "Salt bridge",
+   "bookBack": null,
+   "exams": [],
+   "q": "What happens if the salt bridge is taken out of a working cell?",
+   "options": [
+    {
+     "t": "The current stops",
+     "why": "Charge builds up in both solutions, because ions can no longer move to balance it."
+    },
+    {
+     "t": "The voltage doubles",
+     "why": "The circuit is broken."
+    },
+    {
+     "t": "The current keeps flowing through the wire",
+     "why": "Electrons cannot flow without ions moving in the solution."
+    },
+    {
+     "t": "The electrodes swap roles",
+     "why": "No such change takes place."
+    }
+   ],
+   "trick": "No bridge, no traffic."
+  },
+  {
+   "id": "che-u09-p03",
+   "kind": "practice",
+   "topic": "Electrolysis",
+   "bookBack": null,
+   "exams": [],
+   "q": "Dilute sulphuric acid is electrolysed with platinum electrodes. What volumes of gases collect?",
+   "options": [
+    {
+     "t": "Hydrogen and oxygen in the ratio 2 : 1",
+     "why": "2H_2O → 2H_2 + O_2."
+    },
+    {
+     "t": "Hydrogen and oxygen in the ratio 1 : 2",
+     "why": "This is reversed."
+    },
+    {
+     "t": "Hydrogen and SO_2 in the ratio 1 : 1",
+     "why": "Sulphate is not discharged in dilute solution."
+    },
+    {
+     "t": "Oxygen only",
+     "why": "Hydrogen forms at the cathode."
+    }
+   ],
+   "trick": "H_2O: two H, one O."
+  },
+  {
+   "id": "che-u09-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: The voltage of a mercury button cell stays nearly constant. Reason: No ion in solution changes concentration in the overall reaction.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Zn + HgO → ZnO + Hg involves only solids and a liquid."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "By the Nernst equation, constant concentrations mean constant E."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The electrolyte is not used up overall."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both are correct."
+    }
+   ],
+   "trick": "No ions change → no voltage change."
+  }
+ ]
+}

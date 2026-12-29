@@ -1,0 +1,847 @@
+{
+ "subject": "chemistry",
+ "unit": 12,
+ "title": "Carbonyl Compounds and Carboxylic Acids",
+ "bookBackCount": 24,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u12-b01",
+   "kind": "book",
+   "topic": "Selective reduction",
+   "bookBack": 1,
+   "exams": [],
+   "q": "CH_3CH=CHCOCH_3 has a C=C and a C=O. Hydrogen with a palladium catalyst at ordinary pressure is used. What is the main product?",
+   "options": [
+    {
+     "t": "Pentan-2-one",
+     "why": "H_2/Pd adds to the C=C first under mild conditions and leaves the ketone."
+    },
+    {
+     "t": "Pent-3-en-2-ol",
+     "why": "This comes from NaBH_4, which reduces C=O and leaves C=C."
+    },
+    {
+     "t": "Pentan-2-ol",
+     "why": "Both groups would have to be reduced."
+    },
+    {
+     "t": "Pentane",
+     "why": "This needs a Clemmensen type reduction as well."
+    }
+   ],
+   "trick": "Pd/H_2 loves C=C. NaBH_4 loves C=O."
+  },
+  {
+   "id": "che-u12-b02",
+   "kind": "book",
+   "topic": "Nucleophilic addition",
+   "bookBack": 2,
+   "exams": [
+    "May 2022",
+    "Mar 2024",
+    "Jun 2026"
+   ],
+   "q": "HCN adds to ethanal. Which species attacks first, and where?",
+   "options": [
+    {
+     "t": "CN^- attacks the carbonyl carbon",
+     "why": "The carbon is slightly positive, so a nucleophile adds to it. This is nucleophilic addition."
+    },
+    {
+     "t": "H^+ attacks the carbonyl carbon",
+     "why": "H^+ goes to the oxygen."
+    },
+    {
+     "t": "CN^- attacks the oxygen",
+     "why": "Oxygen is slightly negative and repels it."
+    },
+    {
+     "t": "CN^- replaces the CH_3 group",
+     "why": "Nothing leaves, so it is not substitution."
+    }
+   ],
+   "trick": "C=O carbon is δ+, so it calls NUcleophiles. C=C calls electrophiles."
+  },
+  {
+   "id": "che-u12-b03",
+   "kind": "book",
+   "topic": "Addition and elimination",
+   "bookBack": 3,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Propanone is mixed with several reagents. With which one does the C=O finally become C=N, with loss of water?",
+   "options": [
+    {
+     "t": "Hydroxylamine",
+     "why": "NH_2OH adds and then loses water, giving an oxime. Hydrazine and semicarbazide behave in the same way."
+    },
+    {
+     "t": "Hydrogen cyanide",
+     "why": "This adds but loses nothing."
+    },
+    {
+     "t": "Methylmagnesium bromide",
+     "why": "This adds and gives an alcohol after acid."
+    },
+    {
+     "t": "Sodium bisulphite",
+     "why": "This gives an addition compound only."
+    }
+   ],
+   "trick": "Reagents with NH_2: add, then throw out water → C=N."
+  },
+  {
+   "id": "che-u12-b04",
+   "kind": "book",
+   "topic": "Hydration of alkynes",
+   "bookBack": 4,
+   "exams": [
+    "Aug 2021",
+    "Jun 2023"
+   ],
+   "q": "Ethyne is passed into dilute H_2SO_4 with HgSO_4. The product is tested in four ways. Which test fails?",
+   "options": [
+    {
+     "t": "Victor Meyer test",
+     "why": "The product is ethanal. Victor Meyer's test is for alcohols."
+    },
+    {
+     "t": "Iodoform test",
+     "why": "It passes, because ethanal has CH_3CO–."
+    },
+    {
+     "t": "Silver mirror test",
+     "why": "It passes, because ethanal is an aldehyde."
+    },
+    {
+     "t": "Red precipitate with Fehling's solution",
+     "why": "It passes, because ethanal is an aliphatic aldehyde."
+    }
+   ],
+   "trick": "Ethyne + water = ethanal. ViCtor Meyer = alCohols only."
+  },
+  {
+   "id": "che-u12-b05",
+   "kind": "book",
+   "topic": "Reaction with ammonia",
+   "bookBack": 5,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Formaldehyde and ammonia combine in the ratio 6 : 4 to form urotropine, a medicine for urinary infection. What is its chemical name?",
+   "options": [
+    {
+     "t": "Hexamethylenetetramine",
+     "why": "6HCHO + 4NH_3 → (CH_2)_6N_4 + 6H_2O. Ethene gives formaldehyde on ozonolysis, so it can be the starting point."
+    },
+    {
+     "t": "Acetaldehyde ammonia",
+     "why": "This comes from ethanal."
+    },
+    {
+     "t": "Diacetone amine",
+     "why": "This comes from acetone."
+    },
+    {
+     "t": "Formaldoxime",
+     "why": "This comes from hydroxylamine."
+    }
+   ],
+   "trick": "6 methylene (hexa) + 4 N (tetr-amine)."
+  },
+  {
+   "id": "che-u12-b06",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 6,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Propanoic acid → (PCl_5) → A → (benzene, AlCl_3) → B → (CH_3MgBr, then acid) → C. What is C?",
+   "options": [
+    {
+     "t": "2-Phenylbutan-2-ol",
+     "why": "A is propanoyl chloride, B is phenyl ethyl ketone, and C is a tertiary alcohol."
+    },
+    {
+     "t": "1-Phenylpropan-1-ol",
+     "why": "This comes from reducing B, not from a Grignard reagent."
+    },
+    {
+     "t": "2-Phenylpropan-2-ol",
+     "why": "This is the product when you start with ethanoic acid."
+    },
+    {
+     "t": "Butanoic acid",
+     "why": "The acid group is used up in the first step."
+    }
+   ],
+   "trick": "Acid → acid chloride → ketone → 3° alcohol."
+  },
+  {
+   "id": "che-u12-b07",
+   "kind": "book",
+   "topic": "HVZ reaction",
+   "bookBack": 7,
+   "exams": [],
+   "q": "Bromine and red phosphorus put Br on the carbon next to COOH. Which acid cannot react in this way?",
+   "options": [
+    {
+     "t": "(CH_3)_3C–COOH",
+     "why": "The alpha carbon has no hydrogen to replace."
+    },
+    {
+     "t": "CH_3COOH",
+     "why": "It has three alpha hydrogens."
+    },
+    {
+     "t": "CH_3CH_2COOH",
+     "why": "It has two alpha hydrogens."
+    },
+    {
+     "t": "(CH_3)_2CHCOOH",
+     "why": "It has one alpha hydrogen."
+    }
+   ],
+   "trick": "No alpha H, no HVZ."
+  },
+  {
+   "id": "che-u12-b08",
+   "kind": "book",
+   "topic": "Acidity",
+   "bookBack": 8,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "Chlorine is placed at different distances from COOH in butanoic acid. Which acid is the strongest?",
+   "options": [
+    {
+     "t": "2-Chlorobutanoic acid",
+     "why": "The pull of chlorine is strongest when it is closest. With different halogens at the same place, F > Cl > Br > I."
+    },
+    {
+     "t": "3-Chlorobutanoic acid",
+     "why": "Chlorine is one carbon further away."
+    },
+    {
+     "t": "4-Chlorobutanoic acid",
+     "why": "Chlorine is furthest away here."
+    },
+    {
+     "t": "Butanoic acid",
+     "why": "It has no electron-withdrawing group."
+    }
+   ],
+   "trick": "Closer and greedier halogen = stronger acid."
+  },
+  {
+   "id": "che-u12-b09",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Benzamide is treated with bromine and alkali, and the product with NaNO_2 and HCl at 0–5 °C. What is the final compound?",
+   "options": [
+    {
+     "t": "Benzenediazonium chloride",
+     "why": "Hofmann degradation gives aniline, and cold nitrous acid changes it to the diazonium salt."
+    },
+    {
+     "t": "Benzoic acid",
+     "why": "The carbon of the amide is lost as carbonate."
+    },
+    {
+     "t": "Benzylamine",
+     "why": "This has one carbon more than aniline."
+    },
+    {
+     "t": "Nitrobenzene",
+     "why": "No nitration takes place."
+    }
+   ],
+   "trick": "Amide –(Br_2/OH^-)→ amine with one C less –(NaNO_2/HCl, cold)→ diazonium."
+  },
+  {
+   "id": "che-u12-b10",
+   "kind": "book",
+   "topic": "HVZ reaction",
+   "bookBack": 10,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Propanoic acid with chlorine and a little red phosphorus gives 2-chloropropanoic acid. Which named reaction is this?",
+   "options": [
+    {
+     "t": "Hell–Volhard–Zelinsky",
+     "why": "It puts a halogen on the alpha carbon of an acid."
+    },
+    {
+     "t": "Finkelstein",
+     "why": "This swaps Cl or Br for I using NaI in acetone."
+    },
+    {
+     "t": "Haloform",
+     "why": "This breaks up methyl ketones with halogen and alkali."
+    },
+    {
+     "t": "Sandmeyer",
+     "why": "This uses diazonium salts and copper(I) salts."
+    }
+   ],
+   "trick": "HVZ: Halogen, Very near the acid."
+  },
+  {
+   "id": "che-u12-b11",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 11,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "C_2H_5Br → (KCN) → A → (H_3O^+) → B → (PCl_5) → C. What is C?",
+   "options": [
+    {
+     "t": "Propanoyl chloride",
+     "why": "A is propanenitrile, B is propanoic acid, and PCl_5 changes COOH to COCl."
+    },
+    {
+     "t": "Ethanoyl chloride",
+     "why": "This is the product when you start with CH_3Br."
+    },
+    {
+     "t": "2-Chloropropanoic acid",
+     "why": "PCl_5 attacks the OH of COOH, not the alpha carbon."
+    },
+    {
+     "t": "Chloroethane",
+     "why": "KCN has already replaced the halogen."
+    }
+   ],
+   "trick": "KCN adds one carbon. Hydrolysis: CN → COOH. PCl_5: COOH → COCl."
+  },
+  {
+   "id": "che-u12-b12",
+   "kind": "book",
+   "topic": "Formic acid",
+   "bookBack": 12,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "Among the simple acids, only HCOOH forms a silver mirror. Which feature of its structure explains this?",
+   "options": [
+    {
+     "t": "It has an H attached to C=O, like an aldehyde",
+     "why": "So it is oxidised to CO_2 by Tollens' reagent."
+    },
+    {
+     "t": "It has the longest carbon chain",
+     "why": "It has only one carbon."
+    },
+    {
+     "t": "It is the weakest acid of all",
+     "why": "It is stronger than acetic acid."
+    },
+    {
+     "t": "It has an alpha hydrogen",
+     "why": "It has no alpha carbon."
+    }
+   ],
+   "trick": "FORMic wears two faces: acid (COOH) and aldehyde (H–C=O)."
+  },
+  {
+   "id": "che-u12-b13",
+   "kind": "book",
+   "topic": "Preparation of acids",
+   "bookBack": 13,
+   "exams": [],
+   "q": "A dry ether solution of a Grignard reagent RMgBr is poured on dry ice, and then acid is added. What forms?",
+   "options": [
+    {
+     "t": "RCOOH, with one more carbon than RBr",
+     "why": "RMgBr adds to CO_2, and acid releases the carboxylic acid. Rings such as cyclopropyl stay intact."
+    },
+    {
+     "t": "RH, with the same number of carbons",
+     "why": "This forms if water is present."
+    },
+    {
+     "t": "R–R, with twice the carbons",
+     "why": "This is a Wurtz type coupling."
+    },
+    {
+     "t": "RCHO, with one more carbon",
+     "why": "This needs a formate ester or HCN derivative."
+    }
+   ],
+   "trick": "Grignard + dry ice = acid + 1 C."
+  },
+  {
+   "id": "che-u12-b14",
+   "kind": "book",
+   "topic": "Nomenclature",
+   "bookBack": 14,
+   "exams": [],
+   "q": "What is the IUPAC name of CH_3–CH=CH–CH_2–COOH?",
+   "options": [
+    {
+     "t": "Pent-3-enoic acid",
+     "why": "COOH carbon is number 1, so the double bond starts at carbon 3."
+    },
+    {
+     "t": "Pent-2-enoic acid",
+     "why": "The double bond would then be next to the alpha carbon."
+    },
+    {
+     "t": "Pent-2-en-5-oic acid",
+     "why": "The acid carbon must be number 1."
+    },
+    {
+     "t": "But-3-enoic acid",
+     "why": "The chain has five carbons."
+    }
+   ],
+   "trick": "COOH is always carbon 1."
+  },
+  {
+   "id": "che-u12-b15",
+   "kind": "book",
+   "topic": "Reduction",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Propiophenone, C_6H_5COC_2H_5, is heated with hydrazine and sodium ethoxide. What happens to the C=O?",
+   "options": [
+    {
+     "t": "It becomes CH_2, giving propylbenzene",
+     "why": "This is the Wolff–Kishner reduction."
+    },
+    {
+     "t": "It becomes CHOH, giving an alcohol",
+     "why": "This is done by NaBH_4."
+    },
+    {
+     "t": "It becomes COOH, giving benzoic acid",
+     "why": "This is oxidation."
+    },
+    {
+     "t": "It becomes C=NNH_2, and stops there",
+     "why": "The hydrazone forms, but strong base and heat remove N_2."
+    }
+   ],
+   "trick": "Wolff–Kishner: C=O → CH_2, N_2 flies away."
+  },
+  {
+   "id": "che-u12-b16",
+   "kind": "book",
+   "topic": "Chirality",
+   "bookBack": 16,
+   "exams": [],
+   "q": "HCN adds to a carbonyl compound. When does the new product have no chiral carbon?",
+   "options": [
+    {
+     "t": "When both groups on the C=O are the same, as in propanone or cyclopentanone",
+     "why": "The carbon then has two like groups, so it is not chiral."
+    },
+    {
+     "t": "When the two groups are different, as in butanone",
+     "why": "Then four different groups are present."
+    },
+    {
+     "t": "When it is an aldehyde such as ethanal",
+     "why": "H, CH_3, OH and CN are all different."
+    },
+    {
+     "t": "Always, because HCN is a small molecule",
+     "why": "The size of HCN does not matter."
+    }
+   ],
+   "trick": "Same on both sides → not chiral. Look for symmetry."
+  },
+  {
+   "id": "che-u12-b17",
+   "kind": "book",
+   "topic": "Assertion and reason",
+   "bookBack": 17,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Which pair of statements about benzaldehyde and its derivatives is best described as “both true, but one does not explain the other”?",
+   "options": [
+    {
+     "t": "p-(Dimethylamino)benzaldehyde can take part in benzoin condensation. The CHO group is meta directing.",
+     "why": "This matches the official answer in March 2020. Directing effect is about ring substitution, not about condensation."
+    },
+    {
+     "t": "Benzaldehyde gives the Cannizzaro reaction. It has no alpha hydrogen.",
+     "why": "Here the second statement does explain the first."
+    },
+    {
+     "t": "Benzaldehyde gives aldol condensation with itself. It has no alpha hydrogen.",
+     "why": "The first statement is false."
+    },
+    {
+     "t": "Benzaldehyde has a CHO group. The CHO group is ortho and para directing.",
+     "why": "The second statement is false."
+    }
+   ],
+   "trick": "Two facts about different things = not an explanation."
+  },
+  {
+   "id": "che-u12-b18",
+   "kind": "book",
+   "topic": "Disproportionation",
+   "bookBack": 18,
+   "exams": [],
+   "q": "In one reaction, half the aldehyde molecules are oxidised and the other half are reduced. Which reaction is it?",
+   "options": [
+    {
+     "t": "Cannizzaro reaction",
+     "why": "One molecule becomes an acid salt and another becomes an alcohol. The aldehyde must have no alpha hydrogen."
+    },
+    {
+     "t": "Aldol condensation",
+     "why": "Two molecules join, and none is oxidised."
+    },
+    {
+     "t": "Benzoin condensation",
+     "why": "Two molecules join to form a hydroxy ketone."
+    },
+    {
+     "t": "Clemmensen reduction",
+     "why": "Every molecule is reduced."
+    }
+   ],
+   "trick": "CANnizzaro: one CAN gain, one CAN lose."
+  },
+  {
+   "id": "che-u12-b19",
+   "kind": "book",
+   "topic": "Cannizzaro reaction",
+   "bookBack": 19,
+   "exams": [],
+   "q": "Concentrated NaOH is added to four aldehydes. Which one gives an alcohol and an acid salt?",
+   "options": [
+    {
+     "t": "Methanal",
+     "why": "It has no alpha carbon, so it gives methanol and sodium formate. Benzaldehyde (phenylmethanal) behaves in the same way."
+    },
+    {
+     "t": "Ethanal",
+     "why": "It has alpha hydrogens and gives aldol."
+    },
+    {
+     "t": "Propanal",
+     "why": "It has alpha hydrogens and gives aldol."
+    },
+    {
+     "t": "Phenylethanal",
+     "why": "Its CH_2 group has alpha hydrogens."
+    }
+   ],
+   "trick": "No alpha H → Cannizzaro. Alpha H → aldol."
+  },
+  {
+   "id": "che-u12-b20",
+   "kind": "book",
+   "topic": "Distinguishing tests",
+   "bookBack": 20,
+   "exams": [],
+   "q": "Bottle 1 has propanal and bottle 2 has benzaldehyde. Which test gives a clear difference?",
+   "options": [
+    {
+     "t": "Fehling's solution",
+     "why": "Aliphatic aldehydes give a red precipitate, but aromatic ones do not."
+    },
+    {
+     "t": "Tollens' reagent",
+     "why": "Both give a silver mirror."
+    },
+    {
+     "t": "2,4-Dinitrophenylhydrazine",
+     "why": "Both give coloured solids."
+    },
+    {
+     "t": "Semicarbazide",
+     "why": "Both react."
+    }
+   ],
+   "trick": "FEhling FAils with aromatic aldehydes."
+  },
+  {
+   "id": "che-u12-b21",
+   "kind": "book",
+   "topic": "Cannizzaro reaction",
+   "bookBack": 21,
+   "exams": [],
+   "q": "Benzaldehyde is shaken with concentrated KOH. The layer soluble in ether is separated and gives H_2 with sodium. What is in the ether and what stays in the water?",
+   "options": [
+    {
+     "t": "Benzyl alcohol in ether, potassium benzoate in water",
+     "why": "The alcohol has an O–H that reacts with sodium. The salt is ionic and stays in water."
+    },
+    {
+     "t": "Potassium benzoate in ether, benzyl alcohol in water",
+     "why": "Salts do not dissolve in ether."
+    },
+    {
+     "t": "Phenol in ether, potassium benzoate in water",
+     "why": "Phenol is not formed here."
+    },
+    {
+     "t": "Benzoic acid in ether, benzyl alcohol in water",
+     "why": "In alkali the acid is present as its salt."
+    }
+   ],
+   "trick": "Gives H_2 with Na → it is the alcohol."
+  },
+  {
+   "id": "che-u12-b22",
+   "kind": "book",
+   "topic": "Carbon–carbon bonds",
+   "bookBack": 22,
+   "exams": [],
+   "q": "You need to lengthen a carbon chain. Which reaction is of no use?",
+   "options": [
+    {
+     "t": "Clemmensen reduction",
+     "why": "It only changes C=O to CH_2, as Wolff–Kishner does. No C–C bond forms."
+    },
+    {
+     "t": "Aldol condensation",
+     "why": "Two carbonyl molecules join through carbon."
+    },
+    {
+     "t": "Friedel–Crafts acylation",
+     "why": "The ring carbon joins an acyl carbon."
+    },
+    {
+     "t": "Kolbe's electrolysis",
+     "why": "Two alkyl radicals join."
+    }
+   ],
+   "trick": "Reduction = removes O. It does not join carbons."
+  },
+  {
+   "id": "che-u12-b23",
+   "kind": "book",
+   "topic": "Ozonolysis",
+   "bookBack": 23,
+   "exams": [],
+   "q": "An alkene gives only propanone on ozonolysis. HCl is then added to a fresh sample of it. What is the product?",
+   "options": [
+    {
+     "t": "2-Chloro-2,3-dimethylbutane",
+     "why": "Two propanone units mean the alkene is 2,3-dimethylbut-2-ene. HCl adds across it."
+    },
+    {
+     "t": "1-Chloro-2,3-dimethylbutane",
+     "why": "Chlorine goes to the double-bond carbon, not to the end."
+    },
+    {
+     "t": "2-Chloropropane",
+     "why": "This comes from propene."
+    },
+    {
+     "t": "2,2-Dichloropropane",
+     "why": "Only one HCl adds."
+    }
+   ],
+   "trick": "Remove the two O atoms and join the carbons with =. Then Markovnikov."
+  },
+  {
+   "id": "che-u12-b24",
+   "kind": "book",
+   "topic": "Boiling point",
+   "bookBack": 24,
+   "exams": [],
+   "q": "Molecules of acetic acid pair up even in the vapour. What holds the two together?",
+   "options": [
+    {
+     "t": "Two hydrogen bonds between the COOH groups",
+     "why": "This dimer needs extra heat to separate, so acids boil higher than alcohols of like mass."
+    },
+    {
+     "t": "A covalent C–C bond",
+     "why": "The pair separates easily, so no covalent bond exists."
+    },
+    {
+     "t": "Ionic attraction between H^+ and COO^-",
+     "why": "Pure acetic acid is mostly un-ionised."
+    },
+    {
+     "t": "Hydrogen bonds within one molecule",
+     "why": "They must act between molecules to raise the boiling point."
+    }
+   ],
+   "trick": "Acids hold hands with BOTH hands: dimer."
+  },
+  {
+   "id": "che-u12-x01",
+   "kind": "exam",
+   "topic": "Preparation of acids",
+   "bookBack": null,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "Acetic acid is made in industry by joining CO to a one-carbon alcohol with a rhodium or iridium catalyst. Which alcohol is used?",
+   "options": [
+    {
+     "t": "Methanol",
+     "why": "CH_3OH + CO → CH_3COOH. This is methanol carbonylation."
+    },
+    {
+     "t": "Ethanol",
+     "why": "This would give propanoic acid."
+    },
+    {
+     "t": "Phenol",
+     "why": "This is aromatic and has six carbons."
+    },
+    {
+     "t": "Glycerol",
+     "why": "This has three carbons."
+    }
+   ],
+   "trick": "CH_3OH + CO = CH_3COOH: just slip CO in.",
+   "note": "The August 2021 paper printed CH_3CHO in place of CH_3OH, but the official answer was still acetic acid."
+  },
+  {
+   "id": "che-u12-x02",
+   "kind": "exam",
+   "topic": "Selective reduction",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "A nitrile that also has a C=C must become an aldehyde, with the C=C untouched. Which reagent followed by water does this?",
+   "options": [
+    {
+     "t": "DIBAL-H",
+     "why": "Diisobutylaluminium hydride reduces C≡N to an imine, and water changes it to CHO. The C=C remains."
+    },
+    {
+     "t": "LiAlH_4 in excess",
+     "why": "It takes the nitrile down to an amine."
+    },
+    {
+     "t": "H_2 with nickel",
+     "why": "It reduces both groups."
+    },
+    {
+     "t": "KMnO_4",
+     "why": "It is an oxidising agent and attacks C=C."
+    }
+   ],
+   "trick": "DIBAL: “DIsciplined”, it stops at the ALdehyde."
+  },
+  {
+   "id": "che-u12-p01",
+   "kind": "practice",
+   "topic": "Rosenmund reduction",
+   "bookBack": null,
+   "exams": [],
+   "q": "An acid chloride is reduced with H_2 over Pd on BaSO_4. Why is BaSO_4 used?",
+   "options": [
+    {
+     "t": "It weakens the catalyst, so the reaction stops at the aldehyde",
+     "why": "BaSO_4 acts as a catalyst poison. Without it an alcohol would form."
+    },
+    {
+     "t": "It makes the catalyst more active",
+     "why": "This would carry the reduction too far."
+    },
+    {
+     "t": "It supplies hydrogen",
+     "why": "Hydrogen gas is supplied separately."
+    },
+    {
+     "t": "It removes water",
+     "why": "No water is formed."
+    }
+   ],
+   "trick": "ROSEnmund: stop and smell the aldehyde."
+  },
+  {
+   "id": "che-u12-p02",
+   "kind": "practice",
+   "topic": "Aldol condensation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Two molecules of ethanal join in dilute NaOH and then lose water on warming. What is the final product?",
+   "options": [
+    {
+     "t": "But-2-enal",
+     "why": "Aldol first gives 3-hydroxybutanal, which loses water to give crotonaldehyde."
+    },
+    {
+     "t": "Butanoic acid",
+     "why": "No oxidation takes place."
+    },
+    {
+     "t": "Ethyl ethanoate",
+     "why": "This is the Tishchenko type product."
+    },
+    {
+     "t": "Butan-2-one",
+     "why": "The chain has an aldehyde end, not a ketone."
+    }
+   ],
+   "trick": "ALDol = ALDehyde + alcohOL. Lose water → C=C next to CHO."
+  },
+  {
+   "id": "che-u12-p03",
+   "kind": "practice",
+   "topic": "Esterification",
+   "bookBack": null,
+   "exams": [],
+   "q": "An alcohol and an acid are heated with a few drops of concentrated H_2SO_4. What is the best way to get more ester?",
+   "options": [
+    {
+     "t": "Remove water as it forms",
+     "why": "The reaction is reversible, so removing a product pulls it forward. Extra alcohol also helps."
+    },
+    {
+     "t": "Add plenty of water",
+     "why": "This pushes the reaction back."
+    },
+    {
+     "t": "Use more catalyst only",
+     "why": "A catalyst does not shift equilibrium."
+    },
+    {
+     "t": "Add sodium hydroxide",
+     "why": "This breaks the ester."
+    }
+   ],
+   "trick": "Take water out, ester comes out."
+  },
+  {
+   "id": "che-u12-p04",
+   "kind": "practice",
+   "topic": "Acid derivatives",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which acid derivative reacts fastest with water?",
+   "options": [
+    {
+     "t": "Acid chloride",
+     "why": "Cl^- is a good leaving group and gives little resonance help. The order is chloride > anhydride > ester > amide."
+    },
+    {
+     "t": "Amide",
+     "why": "It is the slowest, as NH_2^- is a poor leaving group."
+    },
+    {
+     "t": "Ester",
+     "why": "It needs acid or alkali."
+    },
+    {
+     "t": "Anhydride",
+     "why": "It is fast, but slower than the chloride."
+    }
+   ],
+   "trick": "“CAEA”: Chloride, Anhydride, Ester, Amide."
+  }
+ ]
+}

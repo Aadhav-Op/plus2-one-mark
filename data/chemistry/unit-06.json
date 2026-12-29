@@ -1,0 +1,871 @@
+{
+ "subject": "chemistry",
+ "unit": 6,
+ "title": "Solid State",
+ "bookBackCount": 23,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u06-b01",
+   "kind": "book",
+   "topic": "Types of crystals",
+   "bookBack": 1,
+   "exams": [
+    "Jul 2022",
+    "Jun 2023"
+   ],
+   "q": "Diamond, graphite and quartz all have very high melting points. What holds each of them together throughout the crystal?",
+   "options": [
+    {
+     "t": "A network of covalent bonds",
+     "why": "Melting would mean breaking strong covalent bonds, so all of these are covalent crystals."
+    },
+    {
+     "t": "Attraction between separate molecules",
+     "why": "Molecular crystals such as iodine melt or sublime easily."
+    },
+    {
+     "t": "Attraction between ions of opposite charge",
+     "why": "These substances have no ions."
+    },
+    {
+     "t": "A sea of electrons around metal ions",
+     "why": "This is metallic bonding."
+    }
+   ],
+   "trick": "Carbon crystals = covalent crystals, both of them. Graphite is not an exception."
+  },
+  {
+   "id": "che-u06-b02",
+   "kind": "book",
+   "topic": "Unit cell counting",
+   "bookBack": 2,
+   "exams": [],
+   "q": "In a cubic crystal, P atoms are at the corners and Q atoms at the centre of every face. What is the simplest formula?",
+   "options": [
+    {
+     "t": "PQ_3",
+     "why": "P = 8 × 1/8 = 1. Q = 6 × 1/2 = 3."
+    },
+    {
+     "t": "P_3Q",
+     "why": "The two counts are swapped."
+    },
+    {
+     "t": "PQ",
+     "why": "This would need one Q, for example at the body centre."
+    },
+    {
+     "t": "P_4Q_3",
+     "why": "Corners give one atom, not four."
+    }
+   ],
+   "trick": "Corner 1/8, edge 1/4, face 1/2, body 1."
+  },
+  {
+   "id": "che-u06-b03",
+   "kind": "book",
+   "topic": "Voids",
+   "bookBack": 3,
+   "exams": [],
+   "q": "A close-packed layer structure has 50 atoms. How many tetrahedral and octahedral voids does it have?",
+   "options": [
+    {
+     "t": "100 tetrahedral and 50 octahedral",
+     "why": "For N atoms there are 2N tetrahedral and N octahedral voids."
+    },
+    {
+     "t": "50 tetrahedral and 100 octahedral",
+     "why": "The two are swapped."
+    },
+    {
+     "t": "50 tetrahedral and 50 octahedral",
+     "why": "Tetrahedral voids are twice as many."
+    },
+    {
+     "t": "100 tetrahedral and 100 octahedral",
+     "why": "Octahedral voids equal the number of atoms."
+    }
+   ],
+   "trick": "TeTrahedral = Twice. Octahedral = One each."
+  },
+  {
+   "id": "che-u06-b04",
+   "kind": "book",
+   "topic": "Types of crystals",
+   "bookBack": 4,
+   "exams": [],
+   "q": "Dry ice turns to gas at −78 °C without melting. What does this say about the crystal?",
+   "options": [
+    {
+     "t": "It is a molecular solid with weak forces between CO_2 molecules",
+     "why": "Only van der Waals forces must be overcome, not the C=O bonds."
+    },
+    {
+     "t": "It is a covalent network like quartz",
+     "why": "SiO_2 is a network, but CO_2 is made of separate molecules."
+    },
+    {
+     "t": "It is an ionic solid",
+     "why": "Ionic solids have high melting points."
+    },
+    {
+     "t": "It is a metallic solid",
+     "why": "CO_2 is a compound of non-metals."
+    }
+   ],
+   "trick": "SiO_2 = network (sand). CO_2 = molecules (dry ice)."
+  },
+  {
+   "id": "che-u06-b05",
+   "kind": "book",
+   "topic": "Crystal systems",
+   "bookBack": 5,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "A crystal has three unequal edges. Two of its angles are 90° and the third is not. Which system is it?",
+   "options": [
+    {
+     "t": "Monoclinic",
+     "why": "Here a ≠ b ≠ c, α = γ = 90° and β ≠ 90°. Monoclinic sulphur is an example."
+    },
+    {
+     "t": "Orthorhombic",
+     "why": "Edges are unequal, but all three angles are 90°."
+    },
+    {
+     "t": "Triclinic",
+     "why": "No angle is 90°."
+    },
+    {
+     "t": "Tetragonal",
+     "why": "Two edges are equal and all angles are 90°."
+    }
+   ],
+   "trick": "MONOclinic = ONE slanting angle."
+  },
+  {
+   "id": "che-u06-b06",
+   "kind": "book",
+   "topic": "Fluorite structure",
+   "bookBack": 6,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "In CaF_2 each Ca^{2+} has 8 fluoride neighbours. There are twice as many F^- as Ca^{2+}. How many Ca^{2+} neighbours does each F^- have?",
+   "options": [
+    {
+     "t": "4",
+     "why": "Neighbour links must match: 1 × 8 = 2 × 4. The coordination is 8 : 4."
+    },
+    {
+     "t": "8",
+     "why": "This would need equal numbers of ions, as in CsCl."
+    },
+    {
+     "t": "6",
+     "why": "This is the rock salt pattern."
+    },
+    {
+     "t": "2",
+     "why": "The links would not balance."
+    }
+   ],
+   "trick": "Ratio of ions 1 : 2 → coordination 8 : 4."
+  },
+  {
+   "id": "che-u06-b07",
+   "kind": "book",
+   "topic": "Unit cell counting",
+   "bookBack": 7,
+   "exams": [],
+   "q": "An element of atomic mass 50 has a bcc lattice. How many unit cells are in 10 g of it?",
+   "options": [
+    {
+     "t": "0.1 N_A",
+     "why": "10/50 = 0.2 mol of atoms. Each bcc cell has 2 atoms, so cells = 0.2 N_A ÷ 2."
+    },
+    {
+     "t": "0.2 N_A",
+     "why": "This is the number of atoms."
+    },
+    {
+     "t": "0.4 N_A",
+     "why": "This multiplies by 2 instead of dividing."
+    },
+    {
+     "t": "0.05 N_A",
+     "why": "This divides by 4, which is for fcc."
+    }
+   ],
+   "trick": "Atoms ÷ (atoms per cell). sc 1, bcc 2, fcc 4."
+  },
+  {
+   "id": "che-u06-b08",
+   "kind": "book",
+   "topic": "Voids",
+   "bookBack": 8,
+   "exams": [],
+   "q": "Atoms of X form a ccp lattice, and atoms of Y fill half of the tetrahedral voids. What is the formula?",
+   "options": [
+    {
+     "t": "XY",
+     "why": "For N atoms of X there are 2N tetrahedral voids. Half of 2N is N."
+    },
+    {
+     "t": "XY_2",
+     "why": "This is when all tetrahedral voids are filled."
+    },
+    {
+     "t": "X_2Y",
+     "why": "This is when a quarter of the tetrahedral voids are filled."
+    },
+    {
+     "t": "X_3Y_2",
+     "why": "This is when one third of them are filled."
+    }
+   ],
+   "trick": "Y per X = fraction × 2."
+  },
+  {
+   "id": "che-u06-b09",
+   "kind": "book",
+   "topic": "Radius ratio",
+   "bookBack": 9,
+   "exams": [],
+   "q": "A cation of radius 95 pm meets an anion of radius 181 pm. What coordination number does the radius ratio suggest?",
+   "options": [
+    {
+     "t": "6",
+     "why": "95/181 = 0.52, which lies between 0.414 and 0.732."
+    },
+    {
+     "t": "4",
+     "why": "This is for 0.225 to 0.414."
+    },
+    {
+     "t": "8",
+     "why": "This is for 0.732 to 1."
+    },
+    {
+     "t": "3",
+     "why": "This is for 0.155 to 0.225."
+    }
+   ],
+   "trick": "0.225 – 0.414 – 0.732 – 1 → 4, 6, 8."
+  },
+  {
+   "id": "che-u06-b10",
+   "kind": "book",
+   "topic": "Caesium chloride",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A CsCl type cube has edge 412 pm, with one ion at the corner and the other at the centre. What is the distance between the two ions?",
+   "options": [
+    {
+     "t": "(√3/2) × 412 pm",
+     "why": "The body diagonal is √3 a, and the ions are half of it apart."
+    },
+    {
+     "t": "√3 × 412 pm",
+     "why": "This is the whole body diagonal."
+    },
+    {
+     "t": "412/2 pm",
+     "why": "This is the distance in the NaCl type along an edge."
+    },
+    {
+     "t": "(√2/2) × 412 pm",
+     "why": "This is half a face diagonal."
+    }
+   ],
+   "trick": "Corner to centre = half the body diagonal = √3a/2."
+  },
+  {
+   "id": "che-u06-b11",
+   "kind": "book",
+   "topic": "Radius ratio",
+   "bookBack": 11,
+   "exams": [],
+   "q": "In an ideal NaCl type solid r^+/r^- is 0.414. If the anion radius is 200 pm, what is the cation radius?",
+   "options": [
+    {
+     "t": "82.8 pm",
+     "why": "r^+ = 0.414 × 200. If the cation were given, you would divide by 0.414."
+    },
+    {
+     "t": "483 pm",
+     "why": "This divides when it should multiply."
+    },
+    {
+     "t": "146.4 pm",
+     "why": "This uses 0.732, the limit for eightfold coordination."
+    },
+    {
+     "t": "45 pm",
+     "why": "This uses 0.225, the tetrahedral limit."
+    }
+   ],
+   "trick": "The cation is the small one: multiply to get it, divide to get the anion."
+  },
+  {
+   "id": "che-u06-b12",
+   "kind": "book",
+   "topic": "Packing efficiency",
+   "bookBack": 12,
+   "exams": [
+    "Mar 2020",
+    "Jun 2024"
+   ],
+   "q": "Atoms fill 68% of a body-centred cube. How much of a 50 cm^3 crystal of this type is empty space?",
+   "options": [
+    {
+     "t": "16 cm^3",
+     "why": "Empty space is 100 − 68 = 32%, and 32% of 50 is 16."
+    },
+    {
+     "t": "34 cm^3",
+     "why": "This is the filled part."
+    },
+    {
+     "t": "13 cm^3",
+     "why": "This uses 26%, the fcc value."
+    },
+    {
+     "t": "24 cm^3",
+     "why": "This uses about 48%, the simple cubic value."
+    }
+   ],
+   "trick": "Empty: sc 48, bcc 32, fcc 26."
+  },
+  {
+   "id": "che-u06-b13",
+   "kind": "book",
+   "topic": "Edge length and radius",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Copper atoms of radius 128 pm form an fcc lattice. Which working gives the edge of the unit cell?",
+   "options": [
+    {
+     "t": "a = 2√2 × 128 = 362 pm",
+     "why": "Atoms touch along the face diagonal: √2 a = 4r."
+    },
+    {
+     "t": "a = 2 × 128 = 256 pm",
+     "why": "This is for simple cubic."
+    },
+    {
+     "t": "a = 4 × 128/√3 = 296 pm",
+     "why": "This is for bcc."
+    },
+    {
+     "t": "a = 4 × 128 = 512 pm",
+     "why": "This is the face diagonal itself."
+    }
+   ],
+   "trick": "sc: 2r. bcc: 4r/√3. fcc: 2√2 r."
+  },
+  {
+   "id": "che-u06-b14",
+   "kind": "book",
+   "topic": "Packing efficiency",
+   "bookBack": 14,
+   "exams": [],
+   "q": "In a simple cubic cell one whole atom of radius a/2 sits in a cube of volume a^3. What fraction is filled?",
+   "options": [
+    {
+     "t": "π/6",
+     "why": "(4/3)π(a/2)^3 ÷ a^3 = π/6, about 0.52."
+    },
+    {
+     "t": "√3π/8",
+     "why": "This is 0.68, for bcc."
+    },
+    {
+     "t": "√2π/6",
+     "why": "This is 0.74, for fcc."
+    },
+    {
+     "t": "π/3",
+     "why": "This is more than 1, which is impossible."
+    }
+   ],
+   "trick": "Simple cube → simple fraction: π/6."
+  },
+  {
+   "id": "che-u06-b15",
+   "kind": "book",
+   "topic": "Point defects",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Common salt heated in sodium vapour turns yellow. What is trapped in the empty anion sites?",
+   "options": [
+    {
+     "t": "Electrons, which form F centres",
+     "why": "Extra sodium gives up electrons that settle in Cl^- vacancies and absorb visible light."
+    },
+    {
+     "t": "Extra chloride ions",
+     "why": "They would leave no vacancy and give no colour."
+    },
+    {
+     "t": "Zinc ions",
+     "why": "No zinc is present."
+    },
+    {
+     "t": "Neutral chlorine molecules",
+     "why": "Chloride ions leave the site, and electrons take their place."
+    }
+   ],
+   "trick": "F = Farbe, German for colour."
+  },
+  {
+   "id": "che-u06-b16",
+   "kind": "book",
+   "topic": "Edge length and radius",
+   "bookBack": 16,
+   "exams": [],
+   "q": "For the same edge length a, which type of cubic lattice must have the smallest atoms?",
+   "options": [
+    {
+     "t": "Fcc, with r = a/(2√2)",
+     "why": "r is 0.354a here, compared with 0.433a for bcc and 0.5a for simple cubic."
+    },
+    {
+     "t": "Simple cubic, with r = a/2",
+     "why": "This is the largest of the three."
+    },
+    {
+     "t": "Bcc, with r = √3a/4",
+     "why": "This is in the middle."
+    },
+    {
+     "t": "All three have equal atoms",
+     "why": "The touching direction differs, so the radius differs."
+    }
+   ],
+   "trick": "More atoms in the same box means smaller atoms: 1/2 : √3/4 : 1/(2√2)."
+  },
+  {
+   "id": "che-u06-b17",
+   "kind": "book",
+   "topic": "Geometry of the cube",
+   "bookBack": 17,
+   "exams": [],
+   "q": "In a bcc metal with edge 300 pm, how far is the centre atom from a corner atom?",
+   "options": [
+    {
+     "t": "About 260 pm",
+     "why": "Half the body diagonal is √3 × 300/2 = 259.8 pm."
+    },
+    {
+     "t": "About 520 pm",
+     "why": "This is the full body diagonal."
+    },
+    {
+     "t": "About 212 pm",
+     "why": "This is half a face diagonal."
+    },
+    {
+     "t": "150 pm",
+     "why": "This is half an edge."
+    }
+   ],
+   "trick": "Edge a, face √2a, body √3a. Then halve."
+  },
+  {
+   "id": "che-u06-b18",
+   "kind": "book",
+   "topic": "Density",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Which expression gives the density of a cubic crystal with n atoms per cell, molar mass M and edge a?",
+   "options": [
+    {
+     "t": "nM/(a^3N_A)",
+     "why": "Mass of the cell is nM/N_A and its volume is a^3."
+    },
+    {
+     "t": "nN_A/(a^3M)",
+     "why": "M and N_A are swapped."
+    },
+    {
+     "t": "a^3M/(nN_A)",
+     "why": "This has volume on top."
+    },
+    {
+     "t": "nMa^3/N_A",
+     "why": "Volume must be in the denominator."
+    }
+   ],
+   "trick": "“No Money, A cubed Nation”: nM over a^3N_A.",
+   "note": "For bcc problems that give the nearest distance d, first find a = 2d/√3."
+  },
+  {
+   "id": "che-u06-b19",
+   "kind": "book",
+   "topic": "Point defects",
+   "bookBack": 19,
+   "exams": [],
+   "q": "A salt crystal has lost some cations and an equal number of anions. What happens to its density and charge?",
+   "options": [
+    {
+     "t": "Density falls and it stays neutral",
+     "why": "This is the Schottky defect, common when the ions are similar in size."
+    },
+    {
+     "t": "Density stays the same and it stays neutral",
+     "why": "This is the Frenkel defect, where ions only move."
+    },
+    {
+     "t": "Density falls and it becomes negative",
+     "why": "Equal numbers are missing, so there is no net charge."
+    },
+    {
+     "t": "Density rises and it stays neutral",
+     "why": "Missing ions cannot add mass."
+    }
+   ],
+   "trick": "SchOTTky: ions got OUT, so it is lighter."
+  },
+  {
+   "id": "che-u06-b20",
+   "kind": "book",
+   "topic": "Point defects",
+   "bookBack": 20,
+   "exams": [],
+   "q": "In AgBr a small silver ion slips from its place into a gap between other ions. What is this defect called?",
+   "options": [
+    {
+     "t": "Frenkel defect",
+     "why": "The ion stays inside the crystal in an interstitial position. It is common when ion sizes differ a lot."
+    },
+    {
+     "t": "Schottky defect",
+     "why": "Here ions leave the crystal in pairs."
+    },
+    {
+     "t": "Metal excess defect",
+     "why": "Here extra metal is present."
+    },
+    {
+     "t": "Impurity defect",
+     "why": "Here foreign ions enter the lattice."
+    }
+   ],
+   "trick": "FrENKEl = the ion sneaks in between."
+  },
+  {
+   "id": "che-u06-b21",
+   "kind": "book",
+   "topic": "Assertion and reason",
+   "bookBack": 21,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Assertion: A Frenkel defect leaves the density unchanged. Reason: The displaced ion moves to a gap inside the same crystal.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "No mass is lost. Exam versions often say that density falls and ions leave, which makes both statements false."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The ion staying inside is why the density is unchanged."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is the definition of the defect."
+    },
+    {
+     "t": "Both are false",
+     "why": "They would be false only if the ions left the crystal."
+    }
+   ],
+   "trick": "Frenkel: moved, not missing."
+  },
+  {
+   "id": "che-u06-b22",
+   "kind": "book",
+   "topic": "Point defects",
+   "bookBack": 22,
+   "exams": [
+    "Aug 2021",
+    "May 2022"
+   ],
+   "q": "One of these oxides is often found with slightly less metal than its formula shows, because some ions are +3 instead of +2. Which one?",
+   "options": [
+    {
+     "t": "Iron(II) oxide",
+     "why": "Some Fe^{3+} ions make up the charge of missing Fe^{2+}, so its real formula is about Fe_{0.95}O."
+    },
+    {
+     "t": "Zinc oxide",
+     "why": "When heated it has excess metal, not a shortage."
+    },
+    {
+     "t": "Sodium chloride",
+     "why": "This can have metal excess through F centres."
+    },
+    {
+     "t": "Potassium chloride",
+     "why": "Potassium has only the +1 state, so this cannot happen."
+    }
+   ],
+   "trick": "Needs a metal with two charges: Fe^{2+} and Fe^{3+}."
+  },
+  {
+   "id": "che-u06-b23",
+   "kind": "book",
+   "topic": "Repeating patterns",
+   "bookBack": 23,
+   "exams": [],
+   "q": "In a flat pattern, the repeating square has one A at its centre and B at every corner and every edge midpoint. What is the formula?",
+   "options": [
+    {
+     "t": "AB_3",
+     "why": "Corners of a flat square count 1/4 each: 4 × 1/4 = 1. Edge midpoints count 1/2 each: 4 × 1/2 = 2. So B = 3."
+    },
+    {
+     "t": "AB_8",
+     "why": "This counts all eight B positions as whole."
+    },
+    {
+     "t": "AB_2",
+     "why": "This leaves out the corners."
+    },
+    {
+     "t": "AB",
+     "why": "This leaves out the edges."
+    }
+   ],
+   "trick": "In 2D: corner 1/4, edge 1/2, inside 1.",
+   "note": "The book-back pattern gives XY_8, because its smallest repeating unit fully contains one X and eight Y squares."
+  },
+  {
+   "id": "che-u06-x01",
+   "kind": "exam",
+   "topic": "Packing efficiency",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Iron at room temperature is body-centred cubic. What percentage of the volume do the atoms fill?",
+   "options": [
+    {
+     "t": "68%",
+     "why": "For bcc, √3π/8 = 0.68."
+    },
+    {
+     "t": "52.4%",
+     "why": "This is for simple cubic."
+    },
+    {
+     "t": "74%",
+     "why": "This is for fcc and hcp."
+    },
+    {
+     "t": "32%",
+     "why": "This is the empty space in bcc."
+    }
+   ],
+   "trick": "Filled: 52, 68, 74 for sc, bcc, fcc."
+  },
+  {
+   "id": "che-u06-x02",
+   "kind": "exam",
+   "topic": "Packing efficiency",
+   "bookBack": null,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Gold has the closest possible packing of equal spheres, in an fcc lattice. What percentage of the volume is still empty?",
+   "options": [
+    {
+     "t": "26%",
+     "why": "Atoms fill 74% in fcc and hcp."
+    },
+    {
+     "t": "32%",
+     "why": "This is the empty space in bcc."
+    },
+    {
+     "t": "47.6%",
+     "why": "This is the empty space in simple cubic."
+    },
+    {
+     "t": "74%",
+     "why": "This is the filled part. Read “vacant” carefully."
+    }
+   ],
+   "trick": "FCC filled 74, vacant 26. They add to 100."
+  },
+  {
+   "id": "che-u06-x03",
+   "kind": "exam",
+   "topic": "Point defects",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Which solid can show a metal excess defect through anion vacancies when heated in the vapour of its own metal?",
+   "options": [
+    {
+     "t": "Sodium chloride",
+     "why": "Heated in sodium vapour it becomes yellow, with electrons in the Cl^- vacancies."
+    },
+    {
+     "t": "Iron(II) oxide",
+     "why": "It shows metal deficiency."
+    },
+    {
+     "t": "Silver bromide",
+     "why": "It is best known for Frenkel and Schottky defects."
+    },
+    {
+     "t": "Silver chloride",
+     "why": "It is best known for the Frenkel defect."
+    }
+   ],
+   "trick": "NaCl + Na vapour = extra Na = yellow."
+  },
+  {
+   "id": "che-u06-x04",
+   "kind": "exam",
+   "topic": "Types of crystals",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "Four solids are compared. Which one is a giant network held only by covalent bonds?",
+   "options": [
+    {
+     "t": "Silicon dioxide",
+     "why": "Each Si is joined to four O atoms throughout the crystal."
+    },
+    {
+     "t": "Potassium chloride",
+     "why": "It is ionic."
+    },
+    {
+     "t": "Magnesium",
+     "why": "It is metallic."
+    },
+    {
+     "t": "Naphthalene",
+     "why": "It is molecular."
+    }
+   ],
+   "trick": "Covalent crystals to remember: diamond, SiO_2, SiC."
+  },
+  {
+   "id": "che-u06-p01",
+   "kind": "practice",
+   "topic": "Types of solids",
+   "bookBack": null,
+   "exams": [],
+   "q": "Glass softens slowly over a range of temperature, while salt melts sharply. Why?",
+   "options": [
+    {
+     "t": "Glass is amorphous, with only short-range order",
+     "why": "Its bonds have different strengths, so they give way at different temperatures."
+    },
+    {
+     "t": "Glass is ionic, with long-range order",
+     "why": "Long-range order gives a sharp melting point."
+    },
+    {
+     "t": "Glass is a pure metal",
+     "why": "Pure metals melt sharply too."
+    },
+    {
+     "t": "Glass has weaker gravity between atoms",
+     "why": "Gravity plays no part."
+    }
+   ],
+   "trick": "AMorphous = A Mess = no sharp melting point."
+  },
+  {
+   "id": "che-u06-p02",
+   "kind": "practice",
+   "topic": "Bragg equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "X-rays of wavelength λ reflect from planes that are d apart. For first-order reflection, which relation holds?",
+   "options": [
+    {
+     "t": "λ = 2d sinθ",
+     "why": "In nλ = 2d sinθ, first order means n = 1."
+    },
+    {
+     "t": "λ = d sinθ",
+     "why": "The factor 2 is missing."
+    },
+    {
+     "t": "λ = 2d cosθ",
+     "why": "The equation uses sine."
+    },
+    {
+     "t": "λ = d/(2 sinθ)",
+     "why": "The arrangement is wrong."
+    }
+   ],
+   "trick": "“Two Dogs Sing”: 2d sinθ."
+  },
+  {
+   "id": "che-u06-p03",
+   "kind": "practice",
+   "topic": "Isotropy",
+   "bookBack": null,
+   "exams": [],
+   "q": "A crystal's refractive index changes with direction, but that of rubber does not. What are the two behaviours called, in that order?",
+   "options": [
+    {
+     "t": "Anisotropic and isotropic",
+     "why": "Crystals differ along different directions. Amorphous solids look the same in all directions."
+    },
+    {
+     "t": "Isotropic and anisotropic",
+     "why": "These are swapped."
+    },
+    {
+     "t": "Allotropic and isotopic",
+     "why": "These words are about forms and atoms of an element."
+    },
+    {
+     "t": "Isomorphous and polymorphous",
+     "why": "These words are about crystal shapes."
+    }
+   ],
+   "trick": "ISO = same in all directions = glass, rubber."
+  },
+  {
+   "id": "che-u06-p04",
+   "kind": "practice",
+   "topic": "Unit cell counting",
+   "bookBack": null,
+   "exams": [],
+   "q": "In a cube, sodium ions are at all edge centres and at the body centre. How many sodium ions belong to the cell?",
+   "options": [
+    {
+     "t": "4",
+     "why": "12 × 1/4 + 1 = 4, as in NaCl."
+    },
+    {
+     "t": "13",
+     "why": "This counts shared ions as whole."
+    },
+    {
+     "t": "3",
+     "why": "This leaves out the body centre."
+    },
+    {
+     "t": "7",
+     "why": "This counts edges as 1/2."
+    }
+   ],
+   "trick": "NaCl cell: 4 Na^+ and 4 Cl^-."
+  }
+ ]
+}

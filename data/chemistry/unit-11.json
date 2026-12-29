@@ -1,0 +1,845 @@
+{
+ "subject": "chemistry",
+ "unit": 11,
+ "title": "Hydroxy Compounds and Ethers",
+ "bookBackCount": 22,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u11-b01",
+   "kind": "book",
+   "topic": "Alcohols and sodium",
+   "bookBack": 1,
+   "exams": [],
+   "q": "3.0 g of an alcohol with one OH group gives 0.025 mol of H_2 with sodium. It turns blue in the Victor Meyer test. Which alcohol is it?",
+   "options": [
+    {
+     "t": "Propan-2-ol",
+     "why": "2ROH → H_2, so there is 0.05 mol of alcohol and M = 60. Blue means secondary."
+    },
+    {
+     "t": "Propan-1-ol",
+     "why": "The mass fits, but a primary alcohol gives red."
+    },
+    {
+     "t": "Butan-2-ol",
+     "why": "It gives blue, but M is 74."
+    },
+    {
+     "t": "2-Methylpropan-2-ol",
+     "why": "M is 74, and a tertiary alcohol gives no colour."
+    }
+   ],
+   "trick": "Moles of alcohol = 2 × moles of H_2. Victor Meyer: Red 1°, Blue 2°, Colourless 3° (RBC)."
+  },
+  {
+   "id": "che-u11-b02",
+   "kind": "book",
+   "topic": "Grignard reagents",
+   "bookBack": 2,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Excess CH_3MgBr is added to four compounds, and each mixture is then treated with acid. Which one gives a tertiary alcohol?",
+   "options": [
+    {
+     "t": "Ethyl ethanoate",
+     "why": "An ester takes up two Grignard molecules: first a ketone forms, then a tertiary alcohol, 2-methylpropan-2-ol."
+    },
+    {
+     "t": "Methanal",
+     "why": "This gives a primary alcohol."
+    },
+    {
+     "t": "Propanal",
+     "why": "This gives a secondary alcohol."
+    },
+    {
+     "t": "Ethanoic acid",
+     "why": "The acidic H destroys the reagent and gives methane."
+    }
+   ],
+   "trick": "HCHO → 1°, aldehyde → 2°, ketone or ester → 3°."
+  },
+  {
+   "id": "che-u11-b03",
+   "kind": "book",
+   "topic": "Hydroboration",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Hex-1-ene is treated with BH_3 and then with alkaline H_2O_2. Where does the OH group end up?",
+   "options": [
+    {
+     "t": "On carbon 1",
+     "why": "Boron adds to the less crowded end carbon and OH replaces it, giving hexan-1-ol. This is anti-Markovnikov."
+    },
+    {
+     "t": "On carbon 2",
+     "why": "This is the result of acid-catalysed hydration."
+    },
+    {
+     "t": "On both carbons 1 and 2",
+     "why": "This needs cold alkaline KMnO_4."
+    },
+    {
+     "t": "On carbon 6",
+     "why": "The other end of the chain does not react."
+    }
+   ],
+   "trick": "Boron is Backwards: OH goes to the END."
+  },
+  {
+   "id": "che-u11-b04",
+   "kind": "book",
+   "topic": "Preparation of diols",
+   "bookBack": 4,
+   "exams": [],
+   "q": "Ethene is shaken with chlorine water, and the product is warmed with sodium bicarbonate solution. What is the route to the final product?",
+   "options": [
+    {
+     "t": "Ethene → 2-chloroethanol → ethane-1,2-diol",
+     "why": "HOCl adds across the double bond, then OH replaces Cl."
+    },
+    {
+     "t": "Ethene → chloroethane → ethanol",
+     "why": "This would need HCl, not HOCl."
+    },
+    {
+     "t": "Ethene → ethanol → ethanal",
+     "why": "No oxidation of an alcohol takes place here."
+    },
+    {
+     "t": "Ethene → 1,2-dichloroethane → ethyne",
+     "why": "This would need chlorine in a dry solvent and strong alcoholic alkali."
+    }
+   ],
+   "trick": "HOCl adds HO and Cl. Mild base swaps Cl for the second OH."
+  },
+  {
+   "id": "che-u11-b05",
+   "kind": "book",
+   "topic": "Acidity of phenols",
+   "bookBack": 5,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Which change makes phenol a stronger acid by the largest amount?",
+   "options": [
+    {
+     "t": "Putting NO_2 at the para position",
+     "why": "It withdraws electrons by resonance and stabilises the phenoxide. The ortho form is slightly weaker because of internal hydrogen bonding."
+    },
+    {
+     "t": "Putting NO_2 at the meta position",
+     "why": "It withdraws only by the inductive effect."
+    },
+    {
+     "t": "Putting Cl at the para position",
+     "why": "Chlorine is a weaker withdrawing group than NO_2."
+    },
+    {
+     "t": "Putting CH_3 at the para position",
+     "why": "This releases electrons and weakens the acid."
+    }
+   ],
+   "trick": "p-NITRO wins: p > o > m for NO_2."
+  },
+  {
+   "id": "che-u11-b06",
+   "kind": "book",
+   "topic": "Dehydration",
+   "bookBack": 6,
+   "exams": [],
+   "q": "2-Methylbutan-1-ol is heated with concentrated H_2SO_4. The first carbocation becomes more stable by a hydride shift. Which alkene is the main product?",
+   "options": [
+    {
+     "t": "2-Methylbut-2-ene",
+     "why": "The primary cation changes to a tertiary one. Saytzeff's rule then gives the alkene with more alkyl groups on the double bond."
+    },
+    {
+     "t": "2-Methylbut-1-ene",
+     "why": "This forms too, but it has fewer alkyl groups on the double bond, so it is minor."
+    },
+    {
+     "t": "Pent-1-ene",
+     "why": "The branched skeleton does not become straight."
+    },
+    {
+     "t": "3-Methylbut-1-ene",
+     "why": "This would need the double bond in the least substituted place."
+    }
+   ],
+   "trick": "Cations move to a better seat first. Then the most crowded alkene forms."
+  },
+  {
+   "id": "che-u11-b07",
+   "kind": "book",
+   "topic": "Phenol",
+   "bookBack": 7,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "Lister used “carbolic acid” to clean wounds. Which compound was in his bottle?",
+   "options": [
+    {
+     "t": "C_6H_5OH",
+     "why": "Carbolic acid is the old name for phenol. It is a weak acid, but not a carboxylic acid."
+    },
+    {
+     "t": "C_6H_5COOH",
+     "why": "This is benzoic acid."
+    },
+    {
+     "t": "C_6H_2(NO_2)_3OH",
+     "why": "This is picric acid."
+    },
+    {
+     "t": "C_6H_5CH_2COOH",
+     "why": "This is phenylacetic acid."
+    }
+   ],
+   "trick": "Carbolic = phenol. Picric = trinitrophenol."
+  },
+  {
+   "id": "che-u11-b08",
+   "kind": "book",
+   "topic": "Reimer–Tiemann reaction",
+   "bookBack": 8,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "Phenol is warmed with NaOH and a sweet-smelling liquid. After acid is added, a CHO group is found next to the OH. Which liquid was used?",
+   "options": [
+    {
+     "t": "Chloroform",
+     "why": "This is the Reimer–Tiemann reaction. It gives salicylaldehyde through dichlorocarbene."
+    },
+    {
+     "t": "Carbon tetrachloride",
+     "why": "This gives salicylic acid."
+    },
+    {
+     "t": "Ethyl alcohol",
+     "why": "This does not attack the ring."
+    },
+    {
+     "t": "Methyl iodide",
+     "why": "This gives anisole."
+    }
+   ],
+   "trick": "CHCl_3 → CHO. CCl_4 → COOH. CO_2 (Kolbe) → COOH."
+  },
+  {
+   "id": "che-u11-b09",
+   "kind": "book",
+   "topic": "Dehydration",
+   "bookBack": 9,
+   "exams": [],
+   "q": "In acid, 3,3-dimethylbutan-2-ol loses water. The main alkene has a different carbon skeleton. What happened on the way?",
+   "options": [
+    {
+     "t": "A methyl group moved to form a tertiary carbocation",
+     "why": "The secondary cation next to a quaternary carbon rearranges, and then 2,3-dimethylbut-2-ene forms."
+    },
+    {
+     "t": "The carbon chain broke in two",
+     "why": "No C–C chain break takes place."
+    },
+    {
+     "t": "A hydroxyl group moved to another carbon",
+     "why": "The OH leaves as water."
+    },
+    {
+     "t": "Two alcohol molecules joined",
+     "why": "This would give an ether."
+    }
+   ],
+   "trick": "Quaternary carbon next door? Expect a methyl shift."
+  },
+  {
+   "id": "che-u11-b10",
+   "kind": "book",
+   "topic": "Nomenclature",
+   "bookBack": 10,
+   "exams": [],
+   "q": "Number the chain CH_3–CHBr–CH_2–CH(CH_3)–CH_2OH. What is the correct name?",
+   "options": [
+    {
+     "t": "4-Bromo-2-methylpentan-1-ol",
+     "why": "The OH group gets the lowest number, so counting starts at CH_2OH. Names are in alphabetical order."
+    },
+    {
+     "t": "2-Bromo-4-methylpentan-5-ol",
+     "why": "The numbering starts at the wrong end."
+    },
+    {
+     "t": "2-Methyl-4-bromopentan-1-ol",
+     "why": "Bromo comes before methyl in the alphabet."
+    },
+    {
+     "t": "4-Bromo-2,4-dimethylbutan-1-ol",
+     "why": "The longest chain has five carbons."
+    }
+   ],
+   "trick": "OH is the boss: number from its side. Then A to Z."
+  },
+  {
+   "id": "che-u11-b11",
+   "kind": "book",
+   "topic": "Acidity of phenols",
+   "bookBack": 11,
+   "exams": [],
+   "q": "Phenol dissolves in NaOH solution but cyclohexanol does not. Which reason is correct?",
+   "options": [
+    {
+     "t": "The phenoxide ion spreads its negative charge over the ring",
+     "why": "Resonance makes the ion stable, so phenol loses H^+ more easily. Alkoxide ions have no such help."
+    },
+    {
+     "t": "Phenol has more carbon atoms",
+     "why": "Both have six carbons."
+    },
+    {
+     "t": "Cyclohexanol has no OH group",
+     "why": "It has one."
+    },
+    {
+     "t": "The phenol ring gives electrons to the O–H bond",
+     "why": "The ring pulls electron density from oxygen."
+    }
+   ],
+   "trick": "Stable ion = stronger acid. Phenoxide has resonance."
+  },
+  {
+   "id": "che-u11-b12",
+   "kind": "book",
+   "topic": "Reaction sequences",
+   "bookBack": 12,
+   "exams": [],
+   "q": "Propan-1-ol is treated with PCl_5, and the product with alcoholic KOH. Then cold H_2SO_4 and water are used. What is the final product?",
+   "options": [
+    {
+     "t": "Propan-2-ol",
+     "why": "Propan-1-ol → 1-chloropropane → propene → propan-2-ol by Markovnikov addition. With ethanol the same steps lead back to ethanol."
+    },
+    {
+     "t": "Propan-1-ol",
+     "why": "Acid hydration puts OH on the middle carbon."
+    },
+    {
+     "t": "Propane",
+     "why": "No reduction takes place."
+    },
+    {
+     "t": "1-Ethoxypropane",
+     "why": "No ether step is used here."
+    }
+   ],
+   "trick": "PCl_5: OH → Cl. Alcoholic KOH: removes HCl. Acid + water: adds OH by Markovnikov."
+  },
+  {
+   "id": "che-u11-b13",
+   "kind": "book",
+   "topic": "Williamson synthesis",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Cyclohexanol is treated with sodium hydride and then with ethyl iodide. What type of reaction is the second step?",
+   "options": [
+    {
+     "t": "Williamson ether synthesis",
+     "why": "The alkoxide replaces iodide and gives ethoxycyclohexane."
+    },
+    {
+     "t": "Dehydration",
+     "why": "No water is lost."
+    },
+    {
+     "t": "Oxidation of an alcohol",
+     "why": "The carbon keeps its oxidation level."
+    },
+    {
+     "t": "Esterification",
+     "why": "This needs an acid or acid chloride."
+    }
+   ],
+   "trick": "AlkOxide + alkyl halide = R–O–R'. Williamson."
+  },
+  {
+   "id": "che-u11-b14",
+   "kind": "book",
+   "topic": "Cumene process",
+   "bookBack": 14,
+   "exams": [],
+   "q": "Cumene is oxidised by air, and the hydroperoxide is split with dilute acid. Which two useful products come out?",
+   "options": [
+    {
+     "t": "Phenol and propanone",
+     "why": "This is the main industrial route to phenol."
+    },
+    {
+     "t": "Benzoic acid and methanol",
+     "why": "Strong oxidation of the side chain gives benzoic acid, but not this route."
+    },
+    {
+     "t": "Benzaldehyde and ethanol",
+     "why": "These are not formed here."
+    },
+    {
+     "t": "Benzene and propan-2-ol",
+     "why": "The ring keeps an oxygen atom."
+    }
+   ],
+   "trick": "Cumene gives a couple: PhenOL + acetONE."
+  },
+  {
+   "id": "che-u11-b15",
+   "kind": "book",
+   "topic": "Reactivity of phenol",
+   "bookBack": 15,
+   "exams": [],
+   "q": "Phenol reacts with bromine water at once, without a catalyst, but benzene needs FeBr_3. Why?",
+   "options": [
+    {
+     "t": "The OH group feeds electrons to the ring and steadies the intermediate cation",
+     "why": "The arenium ion from phenol is better stabilised by resonance."
+    },
+    {
+     "t": "Phenol is a gas and mixes faster",
+     "why": "Phenol is a solid at room temperature."
+    },
+    {
+     "t": "Benzene has no hydrogen atoms to replace",
+     "why": "It has six."
+    },
+    {
+     "t": "The OH group withdraws electrons from the ortho and para positions",
+     "why": "It donates electrons to them."
+    }
+   ],
+   "trick": "OH = ON switch for the ring (ortho, para)."
+  },
+  {
+   "id": "che-u11-b16",
+   "kind": "book",
+   "topic": "Reactions of diols",
+   "bookBack": 16,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "Periodic acid cuts the bond between two carbons that each carry an OH group. What does ethylene glycol give?",
+   "options": [
+    {
+     "t": "Two molecules of formaldehyde",
+     "why": "Each half, –CH_2OH, becomes HCHO."
+    },
+    {
+     "t": "One molecule of glyoxal",
+     "why": "The C–C bond would remain, but HIO_4 breaks it."
+    },
+    {
+     "t": "One molecule of oxalic acid",
+     "why": "This comes from strong oxidation."
+    },
+    {
+     "t": "Two molecules of CO_2",
+     "why": "The oxidation does not go that far."
+    }
+   ],
+   "trick": "HIO_4 = scissors between two OH carbons."
+  },
+  {
+   "id": "che-u11-b17",
+   "kind": "book",
+   "topic": "Uses",
+   "bookBack": 17,
+   "exams": [
+    "Jul 2022",
+    "Mar 2023"
+   ],
+   "q": "Water in a car radiator may freeze in the hills. Which liquid is mixed in because it has two OH groups and lowers the freezing point?",
+   "options": [
+    {
+     "t": "Ethylene glycol",
+     "why": "Its IUPAC name is ethane-1,2-diol."
+    },
+    {
+     "t": "Glycerol",
+     "why": "It has three OH groups and is used in cosmetics and explosives."
+    },
+    {
+     "t": "Methylated spirit",
+     "why": "It boils off too easily."
+    },
+    {
+     "t": "Diethyl ether",
+     "why": "It is highly flammable and does not mix well with water."
+    }
+   ],
+   "trick": "GlyCOL keeps it COOL without freezing."
+  },
+  {
+   "id": "che-u11-b18",
+   "kind": "book",
+   "topic": "Williamson synthesis",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Catechol, which has two neighbouring OH groups, is treated with NaOH and then CH_2I_2 to close a new ring. What is the reaction type?",
+   "options": [
+    {
+     "t": "Two Williamson reactions on one molecule",
+     "why": "Each phenoxide replaces one iodide and forms an –O–CH_2–O– bridge."
+    },
+    {
+     "t": "A Wurtz reaction",
+     "why": "This joins two alkyl halides with sodium metal."
+    },
+    {
+     "t": "A Kolbe reaction",
+     "why": "This uses CO_2 on a phenoxide."
+    },
+    {
+     "t": "A Friedel–Crafts reaction",
+     "why": "This puts carbon on the ring itself."
+    }
+   ],
+   "trick": "O^- + C–X → ether, even when a ring closes."
+  },
+  {
+   "id": "che-u11-b19",
+   "kind": "book",
+   "topic": "Cleavage of ethers",
+   "bookBack": 19,
+   "exams": [],
+   "q": "An ether C_3H_8O is heated with excess HI. One of the two iodides gives, with alkali, an alcohol that answers the iodoform test. Which ether is it?",
+   "options": [
+    {
+     "t": "Methoxyethane",
+     "why": "It gives CH_3I and C_2H_5I. Ethyl iodide gives ethanol, which answers the iodoform test."
+    },
+    {
+     "t": "Ethoxyethane",
+     "why": "Its formula is C_4H_{10}O."
+    },
+    {
+     "t": "Methoxymethane",
+     "why": "Its formula is C_2H_6O."
+    },
+    {
+     "t": "1-Methoxypropane",
+     "why": "Its formula is C_4H_{10}O."
+    }
+   ],
+   "trick": "C_3H_8O can be only one ether: CH_3–O–C_2H_5."
+  },
+  {
+   "id": "che-u11-b20",
+   "kind": "book",
+   "topic": "Cleavage of ethers",
+   "bookBack": 20,
+   "exams": [],
+   "q": "One mole of HI cleaves tert-butyl ethyl ether. The reaction goes through a carbocation. Which pair forms?",
+   "options": [
+    {
+     "t": "tert-Butyl iodide and ethanol",
+     "why": "The tertiary carbon forms a stable cation, so it takes the iodide (S_N1). The other side leaves as an alcohol."
+    },
+    {
+     "t": "tert-Butyl alcohol and ethyl iodide",
+     "why": "This is the S_N2 result, which applies when both groups are primary or secondary."
+    },
+    {
+     "t": "Isobutene and ethane",
+     "why": "No reduction takes place."
+    },
+    {
+     "t": "Ethyl iodide and tert-butyl iodide",
+     "why": "This needs more than one mole of HI."
+    }
+   ],
+   "trick": "Tertiary takes the Iodide (T-I). Otherwise the smaller group takes it."
+  },
+  {
+   "id": "che-u11-b21",
+   "kind": "book",
+   "topic": "Williamson synthesis",
+   "bookBack": 21,
+   "exams": [
+    "Mar 2020",
+    "Sep 2020"
+   ],
+   "q": "Sodium methoxide reacts with methyl iodide in one step, attacking from the back as iodide leaves. How is this classified?",
+   "options": [
+    {
+     "t": "S_N2",
+     "why": "Nucleophile in and leaving group out at the same time. Primary halides are preferred."
+    },
+    {
+     "t": "S_N1",
+     "why": "This goes through a carbocation, which methyl cannot form easily."
+    },
+    {
+     "t": "E2",
+     "why": "This gives an alkene, but methyl iodide has only one carbon."
+    },
+    {
+     "t": "Electrophilic substitution",
+     "why": "The attacking species is a nucleophile."
+    }
+   ],
+   "trick": "WilliamSoN two: best with 1° halides. 3° halides give alkenes."
+  },
+  {
+   "id": "che-u11-b22",
+   "kind": "book",
+   "topic": "Tests for phenol",
+   "bookBack": 22,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "Two bottles hold cyclohexanol and phenol. Neutral FeCl_3 is added to each. What is seen?",
+   "options": [
+    {
+     "t": "Phenol turns violet and cyclohexanol does not",
+     "why": "Phenol forms a coloured iron complex. Alcohols do not."
+    },
+    {
+     "t": "Phenol turns red and cyclohexanol turns green",
+     "why": "Neither colour is seen."
+    },
+    {
+     "t": "Both turn violet",
+     "why": "Only the phenolic OH group gives it."
+    },
+    {
+     "t": "Neither changes",
+     "why": "Phenol gives a clear colour."
+    }
+   ],
+   "trick": "Ferric + phenol = violet. “FeVer”."
+  },
+  {
+   "id": "che-u11-x01",
+   "kind": "exam",
+   "topic": "Sulphonation of phenol",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Phenol is treated with concentrated H_2SO_4 at two temperatures, 7 °C and 100 °C. What is the main product at each?",
+   "options": [
+    {
+     "t": "Ortho at 7 °C and para at 100 °C",
+     "why": "The ortho product forms faster in the cold. The para product is more stable and wins when hot."
+    },
+    {
+     "t": "Para at 7 °C and ortho at 100 °C",
+     "why": "These are swapped."
+    },
+    {
+     "t": "Meta at both temperatures",
+     "why": "OH directs to ortho and para."
+    },
+    {
+     "t": "Picric acid at both temperatures",
+     "why": "This needs nitric acid."
+    }
+   ],
+   "trick": "cOld → Ortho. hot like a Pan → Para. (7 °C = 280 K)"
+  },
+  {
+   "id": "che-u11-x02",
+   "kind": "exam",
+   "topic": "Oxidation of alcohols",
+   "bookBack": null,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "A student wants butanal from butan-1-ol, with no butanoic acid. Which reagent should be chosen?",
+   "options": [
+    {
+     "t": "Pyridinium chlorochromate",
+     "why": "PCC in dichloromethane is mild and stops at the aldehyde."
+    },
+    {
+     "t": "Acidified KMnO_4",
+     "why": "It goes on to the acid."
+    },
+    {
+     "t": "Acidified K_2Cr_2O_7",
+     "why": "It also goes on to the acid unless the aldehyde is distilled off."
+    },
+    {
+     "t": "Hot concentrated HNO_3",
+     "why": "It oxidises strongly."
+    }
+   ],
+   "trick": "PCC = Please Cease at Carbonyl."
+  },
+  {
+   "id": "che-u11-x03",
+   "kind": "exam",
+   "topic": "Coupling reaction",
+   "bookBack": null,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "Phenol in cold alkali is mixed with benzenediazonium chloride. An orange dye forms. Where does the azo group join?",
+   "options": [
+    {
+     "t": "Para to the OH group",
+     "why": "The product is p-hydroxyazobenzene. Coupling is electrophilic and takes the open para position."
+    },
+    {
+     "t": "Meta to the OH group",
+     "why": "OH does not direct to meta."
+    },
+    {
+     "t": "On the oxygen atom",
+     "why": "The new bond is on the ring carbon."
+    },
+    {
+     "t": "Only ortho to the OH group",
+     "why": "Ortho is used mainly when para is blocked."
+    }
+   ],
+   "trick": "Coupling: Phenol → Para → Paint (orange dye)."
+  },
+  {
+   "id": "che-u11-x04",
+   "kind": "exam",
+   "topic": "Lucas reagent",
+   "bookBack": null,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Butan-2-ol is shaken with concentrated HCl and anhydrous ZnCl_2. After some minutes the liquid turns cloudy. What has formed?",
+   "options": [
+    {
+     "t": "2-Chlorobutane",
+     "why": "OH is replaced by Cl on the same carbon. The chloride does not dissolve, so turbidity appears."
+    },
+    {
+     "t": "1-Chlorobutane",
+     "why": "The chlorine does not move to the end carbon."
+    },
+    {
+     "t": "But-2-ene only",
+     "why": "Elimination is not the main change here."
+    },
+    {
+     "t": "2,2-Dichlorobutane",
+     "why": "Only one OH is replaced."
+    }
+   ],
+   "trick": "Lucas: 3° at once, 2° in 5–10 min, 1° only on heating."
+  },
+  {
+   "id": "che-u11-p01",
+   "kind": "practice",
+   "topic": "Tests",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which test tells ethanol from methanol most easily?",
+   "options": [
+    {
+     "t": "Warming with iodine and alkali",
+     "why": "Ethanol gives yellow iodoform. Methanol does not."
+    },
+    {
+     "t": "Adding sodium metal",
+     "why": "Both give hydrogen."
+    },
+    {
+     "t": "Adding litmus",
+     "why": "Both are neutral."
+    },
+    {
+     "t": "Adding water",
+     "why": "Both mix with water."
+    }
+   ],
+   "trick": "Iodoform needs CH_3CH(OH)– or CH_3CO–."
+  },
+  {
+   "id": "che-u11-p02",
+   "kind": "practice",
+   "topic": "Phenol",
+   "bookBack": null,
+   "exams": [],
+   "q": "Phenol is heated with zinc dust. What is left?",
+   "options": [
+    {
+     "t": "Benzene",
+     "why": "Zinc removes oxygen as ZnO: C_6H_5OH + Zn → C_6H_6 + ZnO."
+    },
+    {
+     "t": "Cyclohexanol",
+     "why": "This needs hydrogen and nickel."
+    },
+    {
+     "t": "Aniline",
+     "why": "This needs ammonia with ZnCl_2."
+    },
+    {
+     "t": "Anisole",
+     "why": "This needs a methyl halide and base."
+    }
+   ],
+   "trick": "Zn dust steals O."
+  },
+  {
+   "id": "che-u11-p03",
+   "kind": "practice",
+   "topic": "Glycerol",
+   "bookBack": null,
+   "exams": [],
+   "q": "Glycerol is heated with KHSO_4 and gives a sharp irritating smell. What is formed?",
+   "options": [
+    {
+     "t": "Acrolein",
+     "why": "Loss of two water molecules gives CH_2=CH–CHO, the smell of burnt fat."
+    },
+    {
+     "t": "Acetone",
+     "why": "It is not formed in this way."
+    },
+    {
+     "t": "Nitroglycerine",
+     "why": "This needs nitric and sulphuric acids."
+    },
+    {
+     "t": "Glyoxal",
+     "why": "This has two carbons."
+    }
+   ],
+   "trick": "Burnt oil smell = ACROlein (acrid)."
+  },
+  {
+   "id": "che-u11-p04",
+   "kind": "practice",
+   "topic": "Boiling point",
+   "bookBack": null,
+   "exams": [],
+   "q": "Ethanol and methoxymethane have the same formula, C_2H_6O. Why does ethanol boil about 100 °C higher?",
+   "options": [
+    {
+     "t": "Its molecules form hydrogen bonds with each other",
+     "why": "The O–H group allows it. An ether has no H on oxygen."
+    },
+    {
+     "t": "It has a larger molar mass",
+     "why": "The masses are equal."
+    },
+    {
+     "t": "It has a C=O group",
+     "why": "It has none."
+    },
+    {
+     "t": "It is an ionic compound",
+     "why": "It is covalent."
+    }
+   ],
+   "trick": "O–H means hydrogen bonds. Ethers have no O–H."
+  }
+ ]
+}

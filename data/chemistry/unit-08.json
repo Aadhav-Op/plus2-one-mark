@@ -1,0 +1,870 @@
+{
+ "subject": "chemistry",
+ "unit": 8,
+ "title": "Ionic Equilibrium",
+ "bookBackCount": 23,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u08-b01",
+   "kind": "book",
+   "topic": "Solubility product",
+   "bookBack": 1,
+   "exams": [],
+   "q": "A saturated solution of a salt M_2X has [M^+] = 2 × 10^{−4} M. What is its K_{sp}?",
+   "options": [
+    {
+     "t": "4 × 10^{−12}",
+     "why": "[X^{2−}] is half of [M^+], 1 × 10^{−4}. K_{sp} = (2 × 10^{−4})^2(1 × 10^{−4})."
+    },
+    {
+     "t": "8 × 10^{−12}",
+     "why": "This takes the two ions as equal."
+    },
+    {
+     "t": "2 × 10^{−8}",
+     "why": "This forgets to square [M^+]."
+    },
+    {
+     "t": "3.2 × 10^{−11}",
+     "why": "This doubles the M^+ value again, though it is already measured."
+    }
+   ],
+   "trick": "M_2X: X is half of M. Square M, then multiply."
+  },
+  {
+   "id": "che-u08-b02",
+   "kind": "book",
+   "topic": "pH of mixtures",
+   "bookBack": 2,
+   "exams": [],
+   "q": "60 mL of 0.2 M HCl is mixed with 40 mL of 0.05 M NaOH. What is the pH?",
+   "options": [
+    {
+     "t": "1",
+     "why": "Acid 12 mmol − base 2 mmol = 10 mmol in 100 mL, so [H^+] = 0.1 M."
+    },
+    {
+     "t": "7",
+     "why": "The amounts are not equal."
+    },
+    {
+     "t": "2",
+     "why": "This would need 1 mmol left in 100 mL."
+    },
+    {
+     "t": "0.7",
+     "why": "This is the pH of the acid before mixing."
+    }
+   ],
+   "trick": "Work in mmol: acid − base, then divide by the total volume."
+  },
+  {
+   "id": "che-u08-b03",
+   "kind": "book",
+   "topic": "Solubility product",
+   "bookBack": 3,
+   "exams": [],
+   "q": "The solubility of a 1 : 1 salt of molar mass 200 g mol^{−1} is 0.004 g L^{−1}. What is its K_{sp}?",
+   "options": [
+    {
+     "t": "4 × 10^{−10}",
+     "why": "0.004 ÷ 200 = 2 × 10^{−5} M. Squaring gives 4 × 10^{−10}."
+    },
+    {
+     "t": "1.6 × 10^{−5}",
+     "why": "This squares grams per litre without converting to moles."
+    },
+    {
+     "t": "2 × 10^{−5}",
+     "why": "This is the solubility, not K_{sp}."
+    },
+    {
+     "t": "8 × 10^{−10}",
+     "why": "This adds instead of multiplying."
+    }
+   ],
+   "trick": "g L^{−1} ÷ molar mass first. Then square for a 1 : 1 salt."
+  },
+  {
+   "id": "che-u08-b04",
+   "kind": "book",
+   "topic": "Solubility product",
+   "bookBack": 4,
+   "exams": [],
+   "q": "A saturated solution of a base M(OH)_2 has pH 10. What is its K_{sp}?",
+   "options": [
+    {
+     "t": "5 × 10^{−13}",
+     "why": "pOH = 4, so [OH^-] = 10^{−4} and [M^{2+}] = 0.5 × 10^{−4}. K_{sp} = 0.5 × 10^{−4} × 10^{−8}."
+    },
+    {
+     "t": "1 × 10^{−12}",
+     "why": "This forgets that M^{2+} is half of OH^-."
+    },
+    {
+     "t": "4 × 10^{−12}",
+     "why": "This uses 4s^3 with s equal to [OH^-]."
+    },
+    {
+     "t": "5 × 10^{−31}",
+     "why": "This uses [H^+] instead of [OH^-]."
+    }
+   ],
+   "trick": "pH → pOH → [OH^-] → half it for M → M × OH^2."
+  },
+  {
+   "id": "che-u08-b05",
+   "kind": "book",
+   "topic": "Conjugate pairs",
+   "bookBack": 5,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Ammonia and hydrogen sulphide each lose one proton. What are left behind?",
+   "options": [
+    {
+     "t": "NH_2^- and HS^-",
+     "why": "A conjugate base is the acid minus one H^+."
+    },
+    {
+     "t": "NH_4^+ and H_3S^+",
+     "why": "These are conjugate acids, formed by gaining H^+."
+    },
+    {
+     "t": "NH_2^- and S^{2−}",
+     "why": "H_2S has lost two protons here."
+    },
+    {
+     "t": "N^{3−} and HS^-",
+     "why": "NH_3 has lost three protons here."
+    }
+   ],
+   "trick": "BASE = acid minus one H^+. Remove one H, lower the charge by one."
+  },
+  {
+   "id": "che-u08-b06",
+   "kind": "book",
+   "topic": "Buffers",
+   "bookBack": 6,
+   "exams": [],
+   "q": "You have 0.1 M NH_4OH and 0.1 M HCl. Which mixture resists a change in pH on the basic side?",
+   "options": [
+    {
+     "t": "100 mL of the base with 50 mL of the acid",
+     "why": "Half of the base becomes NH_4Cl. Weak base with its salt is a basic buffer."
+    },
+    {
+     "t": "50 mL of the base with 50 mL of the acid",
+     "why": "Only NH_4Cl is left, so there is no free base."
+    },
+    {
+     "t": "50 mL of the base with 100 mL of the acid",
+     "why": "Strong acid is left over."
+    },
+    {
+     "t": "100 mL of the base alone",
+     "why": "There is almost no salt present."
+    }
+   ],
+   "trick": "Weak one must be in excess. Then you have weak + salt."
+  },
+  {
+   "id": "che-u08-b07",
+   "kind": "book",
+   "topic": "Lewis bases",
+   "bookBack": 7,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "Which molecule can share a lone pair from its central atom with an empty orbital of a metal?",
+   "options": [
+    {
+     "t": "PF_3",
+     "why": "Phosphorus has a lone pair, so PF_3 can act as a Lewis base."
+    },
+    {
+     "t": "BF_3",
+     "why": "Boron has only six electrons, so it accepts pairs."
+    },
+    {
+     "t": "CF_4",
+     "why": "Carbon has no lone pair."
+    },
+    {
+     "t": "SiF_4",
+     "why": "Silicon has no lone pair and can accept fluoride."
+    }
+   ],
+   "trick": "Group 15 centre = one lone pair = Lewis base."
+  },
+  {
+   "id": "che-u08-b08",
+   "kind": "book",
+   "topic": "Lewis acids",
+   "bookBack": 8,
+   "exams": [
+    "Jul 2022",
+    "Jun 2024",
+    "Jun 2025",
+    "Jun 2026"
+   ],
+   "q": "Three of these species are electron pair donors. Which one has an incomplete octet and accepts a pair instead?",
+   "options": [
+    {
+     "t": "AlCl_3",
+     "why": "Aluminium has six electrons around it, like boron in BF_3. Both are Lewis acids."
+    },
+    {
+     "t": "NH_3",
+     "why": "Nitrogen has a lone pair to give."
+    },
+    {
+     "t": "CO",
+     "why": "Carbon donates its lone pair to metals."
+    },
+    {
+     "t": "Cl^-",
+     "why": "It has four lone pairs."
+    }
+   ],
+   "trick": "B and Al compounds are hungry: Lewis Acid = Accepts."
+  },
+  {
+   "id": "che-u08-b09",
+   "kind": "book",
+   "topic": "Hydrolysis of salts",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Solutions of CH_3COONa, NH_4Cl and KNO_3 are tested with litmus. What are they, in this order?",
+   "options": [
+    {
+     "t": "Basic, acidic, neutral",
+     "why": "Weak acid + strong base gives basic. Strong acid + weak base gives acidic. Strong + strong gives neutral."
+    },
+    {
+     "t": "Acidic, basic, neutral",
+     "why": "The first two are swapped."
+    },
+    {
+     "t": "Neutral, neutral, neutral",
+     "why": "Ions of weak acids and bases react with water."
+    },
+    {
+     "t": "Basic, basic, neutral",
+     "why": "NH_4^+ releases H^+ in water."
+    }
+   ],
+   "trick": "The strong parent wins. Two strong parents: a draw."
+  },
+  {
+   "id": "che-u08-b10",
+   "kind": "book",
+   "topic": "Ostwald's dilution law",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A weak base has K_b = 1 × 10^{−9}. What percentage of it is ionised in a 0.1 M solution?",
+   "options": [
+    {
+     "t": "0.01%",
+     "why": "α = √(K_b/C) = √(10^{−8}) = 10^{−4}, which is 0.01%."
+    },
+    {
+     "t": "0.0001%",
+     "why": "This forgets that percentage means multiplying by 100."
+    },
+    {
+     "t": "1%",
+     "why": "This would need α = 0.01."
+    },
+    {
+     "t": "0.1%",
+     "why": "This would need α = 0.001."
+    }
+   ],
+   "trick": "α = √(K/C). Then × 100 for percent."
+  },
+  {
+   "id": "che-u08-b11",
+   "kind": "book",
+   "topic": "pH of mixtures",
+   "bookBack": 11,
+   "exams": [],
+   "q": "Equal volumes of two strong acid solutions of pH 2 and pH 4 are mixed. What is [H^+] in the mixture?",
+   "options": [
+    {
+     "t": "About 5.05 × 10^{−3} M",
+     "why": "Average the concentrations: (10^{−2} + 10^{−4})/2."
+    },
+    {
+     "t": "10^{−3} M",
+     "why": "This averages the pH values, which is not allowed."
+    },
+    {
+     "t": "1.01 × 10^{−2} M",
+     "why": "This adds but forgets that the volume has doubled."
+    },
+    {
+     "t": "10^{−6} M",
+     "why": "This adds the pH values."
+    }
+   ],
+   "trick": "Never average pH. Average [H^+]."
+  },
+  {
+   "id": "che-u08-b12",
+   "kind": "book",
+   "topic": "Common ion effect",
+   "bookBack": 12,
+   "exams": [],
+   "q": "AgBr has K_{sp} = 5 × 10^{−13}. What is its solubility in 0.01 M KBr?",
+   "options": [
+    {
+     "t": "5 × 10^{−11} M",
+     "why": "[Br^-] is about 0.01, so s = K_{sp}/0.01."
+    },
+    {
+     "t": "7.1 × 10^{−7} M",
+     "why": "This is √K_{sp}, the solubility in pure water."
+    },
+    {
+     "t": "5 × 10^{−15} M",
+     "why": "This multiplies instead of dividing."
+    },
+    {
+     "t": "0.01 M",
+     "why": "This is the concentration of KBr."
+    }
+   ],
+   "trick": "With a common ion: s = K_{sp} ÷ common ion."
+  },
+  {
+   "id": "che-u08-b13",
+   "kind": "book",
+   "topic": "Solubility product",
+   "bookBack": 13,
+   "exams": [],
+   "q": "CaF_2 has K_{sp} = 3.2 × 10^{−11}. What is its molar solubility?",
+   "options": [
+    {
+     "t": "2 × 10^{−4} M",
+     "why": "K_{sp} = 4s^3, so s^3 = 8 × 10^{−12}."
+    },
+    {
+     "t": "5.7 × 10^{−6} M",
+     "why": "This takes the square root, as for a 1 : 1 salt."
+    },
+    {
+     "t": "3.2 × 10^{−4} M",
+     "why": "This takes the cube root without dividing by 4."
+    },
+    {
+     "t": "8 × 10^{−12} M",
+     "why": "This is s^3, not s."
+    }
+   ],
+   "trick": "AB_2 or A_2B: 4s^3. AB: s^2. AB_3: 27s^4."
+  },
+  {
+   "id": "che-u08-b14",
+   "kind": "book",
+   "topic": "Solubility product",
+   "bookBack": 14,
+   "exams": [],
+   "q": "Salts AB and AC_3 have the same tiny K_{sp}. Which dissolves more in moles per litre?",
+   "options": [
+    {
+     "t": "AC_3",
+     "why": "For AB, s = K^{1/2}. For AC_3, s = (K/27)^{1/4}. The fourth root of a tiny number is larger."
+    },
+    {
+     "t": "AB",
+     "why": "The square root of a tiny number is smaller than its fourth root."
+    },
+    {
+     "t": "Both equally, as K_{sp} is equal",
+     "why": "K_{sp} can be compared directly only for the same type of salt."
+    },
+    {
+     "t": "Neither dissolves at all",
+     "why": "Every salt dissolves slightly."
+    }
+   ],
+   "trick": "More ions, higher root, larger s (for the same tiny K)."
+  },
+  {
+   "id": "che-u08-b15",
+   "kind": "book",
+   "topic": "pH of mixtures",
+   "bookBack": 15,
+   "exams": [],
+   "q": "100 mL of 0.02 M KOH is mixed with 100 mL of 0.01 M HNO_3. What is the pH?",
+   "options": [
+    {
+     "t": "11.7",
+     "why": "Base left = 2 − 1 = 1 mmol in 200 mL, so [OH^-] = 0.005 M and pOH = 2.3."
+    },
+    {
+     "t": "2.3",
+     "why": "This is the pOH."
+    },
+    {
+     "t": "12",
+     "why": "This forgets that the volume has doubled."
+    },
+    {
+     "t": "7",
+     "why": "The amounts are not equal."
+    }
+   ],
+   "trick": "Leftover base → pOH → 14 − pOH."
+  },
+  {
+   "id": "che-u08-b16",
+   "kind": "book",
+   "topic": "Buffers",
+   "bookBack": 16,
+   "exams": [],
+   "q": "A weak acid has K_a = 1 × 10^{−5}. What [salt]/[acid] ratio gives a buffer of pH 6?",
+   "options": [
+    {
+     "t": "10 : 1",
+     "why": "pH = pK_a + log(salt/acid), so 6 = 5 + 1 and log = 1."
+    },
+    {
+     "t": "1 : 10",
+     "why": "This gives pH 4."
+    },
+    {
+     "t": "1 : 1",
+     "why": "This gives pH 5, equal to pK_a."
+    },
+    {
+     "t": "6 : 5",
+     "why": "The ratio of pH to pK_a has no meaning here."
+    }
+   ],
+   "trick": "pH higher than pK_a → more salt. One unit = 10 times.",
+   "note": "Watch the order in the question: [acid]/[salt] is the upside-down ratio."
+  },
+  {
+   "id": "che-u08-b17",
+   "kind": "book",
+   "topic": "pH of bases",
+   "bookBack": 17,
+   "exams": [],
+   "q": "What is the pH of 10^{−4} M NaOH at 25 °C?",
+   "options": [
+    {
+     "t": "10",
+     "why": "pOH = 4 and pH = 14 − 4."
+    },
+    {
+     "t": "4",
+     "why": "This is the pOH. A base cannot have pH 4."
+    },
+    {
+     "t": "8",
+     "why": "This doubles the 4 for no reason."
+    },
+    {
+     "t": "14",
+     "why": "This is for 1 M NaOH."
+    }
+   ],
+   "trick": "Base? Your pH must be above 7. If not, subtract from 14."
+  },
+  {
+   "id": "che-u08-b18",
+   "kind": "book",
+   "topic": "Conjugate pairs",
+   "bookBack": 18,
+   "exams": [],
+   "q": "HCO_3^- is what remains when one species gives away a proton. Which species is it?",
+   "options": [
+    {
+     "t": "H_2CO_3",
+     "why": "H_2CO_3 → H^+ + HCO_3^-. So HCO_3^- is its conjugate base."
+    },
+    {
+     "t": "CO_3^{2−}",
+     "why": "This forms when HCO_3^- itself loses a proton."
+    },
+    {
+     "t": "CO_2",
+     "why": "It has no hydrogen to give away."
+    },
+    {
+     "t": "OH^-",
+     "why": "This is the conjugate base of water."
+    }
+   ],
+   "trick": "“Conjugate base OF” → add one H^+ to find the parent."
+  },
+  {
+   "id": "che-u08-b19",
+   "kind": "book",
+   "topic": "Amphoteric species",
+   "bookBack": 19,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "Which ion can either donate or accept a proton?",
+   "options": [
+    {
+     "t": "HCO_3^-",
+     "why": "It has a hydrogen to give and a negative charge that attracts H^+. HPO_4^{2−} behaves in the same way."
+    },
+    {
+     "t": "CO_3^{2−}",
+     "why": "It has no hydrogen to give."
+    },
+    {
+     "t": "NO_3^-",
+     "why": "It has no hydrogen and hardly accepts any."
+    },
+    {
+     "t": "NH_4^+",
+     "why": "It can give H^+ but has no lone pair to accept one."
+    }
+   ],
+   "trick": "Look for H and a minus charge in the same ion."
+  },
+  {
+   "id": "che-u08-b20",
+   "kind": "book",
+   "topic": "pH scale",
+   "bookBack": 20,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "A 1 M solution of HCl is measured. What does its pH tell you?",
+   "options": [
+    {
+     "t": "pH is 0 and it is strongly acidic",
+     "why": "−log 1 = 0. Zero is a real value of pH, far below 7."
+    },
+    {
+     "t": "pH is 0, so it is neutral",
+     "why": "Neutral is 7 at 25 °C."
+    },
+    {
+     "t": "pH is 1 and it is slightly acidic",
+     "why": "pH 1 is for 0.1 M."
+    },
+    {
+     "t": "pH is 14 and it is basic",
+     "why": "This is for 1 M NaOH."
+    }
+   ],
+   "trick": "pH 0 is not “nothing”. It is a full 1 M of H^+."
+  },
+  {
+   "id": "che-u08-b21",
+   "kind": "book",
+   "topic": "Henderson equation",
+   "bookBack": 21,
+   "exams": [],
+   "q": "In an acetic acid and sodium acetate buffer, how does [H^+] depend on the two concentrations?",
+   "options": [
+    {
+     "t": "[H^+] = K_a × [acid]/[salt]",
+     "why": "More acid raises [H^+], more salt lowers it."
+    },
+    {
+     "t": "[H^+] = K_a × [salt]/[acid]",
+     "why": "Then adding salt would make it more acidic."
+    },
+    {
+     "t": "[H^+] = K_a × [acid] × [salt]",
+     "why": "The two act against each other, so they divide."
+    },
+    {
+     "t": "[H^+] = K_a + [acid] − [salt]",
+     "why": "The law of mass action does not add like this."
+    }
+   ],
+   "trick": "Acid goes on top with H^+. In the pH form, salt goes on top."
+  },
+  {
+   "id": "che-u08-b22",
+   "kind": "book",
+   "topic": "Hydrolysis of salts",
+   "bookBack": 22,
+   "exams": [],
+   "q": "Ammonium acetate comes from a weak acid and a weak base. What does its degree of hydrolysis depend on?",
+   "options": [
+    {
+     "t": "K_a, K_b and K_w, but not on concentration",
+     "why": "h = √(K_h) = √(K_w/(K_aK_b))."
+    },
+    {
+     "t": "Concentration only",
+     "why": "Concentration cancels out for this type of salt."
+    },
+    {
+     "t": "K_a only",
+     "why": "Both ions are hydrolysed, so K_b matters too."
+    },
+    {
+     "t": "K_w and concentration only",
+     "why": "This leaves out the weak acid and base."
+    }
+   ],
+   "trick": "Weak + weak: C disappears. h = √(K_w/K_aK_b)."
+  },
+  {
+   "id": "che-u08-b23",
+   "kind": "book",
+   "topic": "Hydrolysis of salts",
+   "bookBack": 23,
+   "exams": [],
+   "q": "A weak base has K_b = 2 × 10^{−5}. What is the hydrolysis constant of its chloride?",
+   "options": [
+    {
+     "t": "5 × 10^{−10}",
+     "why": "K_h = K_w/K_b = 10^{−14}/(2 × 10^{−5})."
+    },
+    {
+     "t": "2 × 10^{−19}",
+     "why": "This multiplies K_w and K_b."
+    },
+    {
+     "t": "2 × 10^{9}",
+     "why": "This is upside down."
+    },
+    {
+     "t": "5 × 10^{−5}",
+     "why": "The powers of ten have been handled wrongly."
+    }
+   ],
+   "trick": "K_h = K_w ÷ K of the weak parent."
+  },
+  {
+   "id": "che-u08-x01",
+   "kind": "exam",
+   "topic": "Common ion effect",
+   "bookBack": null,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Which addition would push back the ionisation of formic acid, HCOOH ⇌ HCOO^- + H^+?",
+   "options": [
+    {
+     "t": "A little sulphuric acid",
+     "why": "It supplies H^+, a common ion, so equilibrium shifts left. Sodium formate would also do this."
+    },
+    {
+     "t": "Silver chloride",
+     "why": "It is almost insoluble and shares no ion."
+    },
+    {
+     "t": "Methyl chloride",
+     "why": "It is a covalent compound and gives no ions."
+    },
+    {
+     "t": "Potassium nitrate",
+     "why": "It gives ions, but none in common."
+    }
+   ],
+   "trick": "Common ion = an ion already in the equation."
+  },
+  {
+   "id": "che-u08-x02",
+   "kind": "exam",
+   "topic": "Hydrolysis of salts",
+   "bookBack": null,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "Which salt leaves the pH of pure water unchanged?",
+   "options": [
+    {
+     "t": "Potassium sulphate",
+     "why": "It comes from a strong acid and a strong base, so neither ion is hydrolysed. Sodium chloride is the same type."
+    },
+    {
+     "t": "Sodium formate",
+     "why": "The formate ion takes H^+ from water."
+    },
+    {
+     "t": "Ammonium nitrate",
+     "why": "The ammonium ion is hydrolysed."
+    },
+    {
+     "t": "Ammonium formate",
+     "why": "Both ions are hydrolysed."
+    }
+   ],
+   "trick": "No weak parent = no hydrolysis."
+  },
+  {
+   "id": "che-u08-x03",
+   "kind": "exam",
+   "topic": "Ionic product of water",
+   "bookBack": null,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "The ionisation of water absorbs heat. How does K_w at 50 °C compare with 1.0 × 10^{−14} at 25 °C?",
+   "options": [
+    {
+     "t": "It is larger, about 5.5 × 10^{−14}",
+     "why": "Heating favours the endothermic direction, so more ions form. At 40 °C it is about 2.7 × 10^{−14}."
+    },
+    {
+     "t": "It is smaller, about 5 × 10^{−15}",
+     "why": "This would mean that ionisation releases heat."
+    },
+    {
+     "t": "It is exactly the same",
+     "why": "K_w changes with temperature."
+    },
+    {
+     "t": "It is zero, as water starts to evaporate",
+     "why": "Liquid water always has some ions."
+    }
+   ],
+   "trick": "Hotter water, higher K_w. Look for the only option above 1 × 10^{−14}."
+  },
+  {
+   "id": "che-u08-x04",
+   "kind": "exam",
+   "topic": "Hydrolysis of salts",
+   "bookBack": null,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Sodium acetate solution is basic. Which formula for its pH agrees with this and with K_a of the acid?",
+   "options": [
+    {
+     "t": "pH = 7 + ½pK_a + ½log C",
+     "why": "Salt of a weak acid and strong base. Both added terms keep the pH above 7 for ordinary concentrations."
+    },
+    {
+     "t": "pH = 7 − ½pK_a − ½log C",
+     "why": "This would give an acidic solution."
+    },
+    {
+     "t": "pH = 7 + ½pK_a − ½log C",
+     "why": "A stronger solution should be more basic, but here it would be less so."
+    },
+    {
+     "t": "pH = 7 + ½pK_a − ½pK_b",
+     "why": "This is for a weak acid and weak base."
+    }
+   ],
+   "trick": "Basic salt: plus, plus. Acidic salt: minus pK_b, minus log C."
+  },
+  {
+   "id": "che-u08-p01",
+   "kind": "practice",
+   "topic": "pH of very dilute acid",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the best estimate of the pH of 10^{−8} M HCl?",
+   "options": [
+    {
+     "t": "Slightly below 7",
+     "why": "Water's own H^+ (about 10^{−7} M) cannot be ignored. The total gives a pH of about 6.96."
+    },
+    {
+     "t": "8",
+     "why": "An acid cannot give a basic pH."
+    },
+    {
+     "t": "Exactly 7",
+     "why": "The acid adds a little H^+."
+    },
+    {
+     "t": "6",
+     "why": "This would need 10^{−6} M."
+    }
+   ],
+   "trick": "Very dilute acid: never above 7."
+  },
+  {
+   "id": "che-u08-p02",
+   "kind": "practice",
+   "topic": "Buffers",
+   "bookBack": null,
+   "exams": [],
+   "q": "What pair of species keeps the pH of blood close to 7.4?",
+   "options": [
+    {
+     "t": "H_2CO_3 and HCO_3^-",
+     "why": "Carbonic acid and bicarbonate remove added base and acid."
+    },
+    {
+     "t": "HCl and NaCl",
+     "why": "A strong acid with its salt is not a buffer."
+    },
+    {
+     "t": "NaOH and Na^+",
+     "why": "A strong base is not a buffer."
+    },
+    {
+     "t": "CH_3COOH and CH_3COO^-",
+     "why": "It is a buffer, but not the one in blood."
+    }
+   ],
+   "trick": "Blood buffer = breath buffer (CO_2)."
+  },
+  {
+   "id": "che-u08-p03",
+   "kind": "practice",
+   "topic": "Precipitation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Solutions are mixed and the ionic product is found to be greater than K_{sp}. What happens?",
+   "options": [
+    {
+     "t": "A precipitate forms",
+     "why": "The solution holds more than it can, so solid separates until the ionic product equals K_{sp}."
+    },
+    {
+     "t": "More solid dissolves",
+     "why": "This happens when the ionic product is less than K_{sp}."
+    },
+    {
+     "t": "Nothing, as the solution is just saturated",
+     "why": "That is when the two are equal."
+    },
+    {
+     "t": "K_{sp} rises to match",
+     "why": "K_{sp} is fixed at a given temperature."
+    }
+   ],
+   "trick": "Ionic product over the limit → solid falls out."
+  },
+  {
+   "id": "che-u08-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Diluting acetic acid increases its degree of ionisation. Reason: K_a of acetic acid becomes larger on dilution.",
+   "options": [
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "α = √(K_a/C) rises as C falls, while K_a stays the same at a fixed temperature."
+    },
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "K_a does not change on dilution."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The reason is wrong."
+    },
+    {
+     "t": "Both are false",
+     "why": "The assertion is Ostwald's law."
+    }
+   ],
+   "trick": "Dilute more, ionise more. K stays put."
+  }
+ ]
+}

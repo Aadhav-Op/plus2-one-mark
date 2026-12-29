@@ -1,0 +1,732 @@
+{
+ "subject": "chemistry",
+ "unit": 4,
+ "title": "Transition and Inner Transition Elements",
+ "bookBackCount": 19,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u04-b01",
+   "kind": "book",
+   "topic": "Transition elements",
+   "bookBack": 1,
+   "exams": [],
+   "q": "Zinc sits at the end of the 3d row, but it is not treated as a true transition metal, while scandium is. What is the test?",
+   "options": [
+    {
+     "t": "Whether the atom or its ion has a partly filled d subshell",
+     "why": "Sc is 3d^1 4s^2, so it passes. Zn is 3d^{10} and so is Zn^{2+}, so zinc fails."
+    },
+    {
+     "t": "Whether its ion is coloured",
+     "why": "Sc^{3+} is colourless too, yet scandium still counts."
+    },
+    {
+     "t": "Whether it shows many oxidation states",
+     "why": "Scandium shows only +3."
+    },
+    {
+     "t": "Whether its last electron enters the 4s orbital",
+     "why": "Filling order is not the test."
+    }
+   ],
+   "trick": "Transition = d is neither empty nor full."
+  },
+  {
+   "id": "che-u04-b02",
+   "kind": "book",
+   "topic": "Electronic configuration",
+   "bookBack": 2,
+   "exams": [],
+   "q": "The expected 3d^4 4s^2 changes to a more stable form in one element of the first row, giving six unpaired electrons. Which element is it?",
+   "options": [
+    {
+     "t": "Chromium",
+     "why": "It becomes 3d^5 4s^1, with both subshells half filled."
+    },
+    {
+     "t": "Copper",
+     "why": "It becomes 3d^{10} 4s^1, with a full d subshell."
+    },
+    {
+     "t": "Manganese",
+     "why": "It is 3d^5 4s^2, with a full 4s."
+    },
+    {
+     "t": "Iron",
+     "why": "It is 3d^6 4s^2."
+    }
+   ],
+   "trick": "Cr: half + half. Cu: full + half."
+  },
+  {
+   "id": "che-u04-b03",
+   "kind": "book",
+   "topic": "Electrode potential",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Compare E° for M^{2+}/M: Ti −1.63 V, Mn −1.18 V, Zn −0.76 V, Cu +0.34 V. Which metal loses electrons most readily?",
+   "options": [
+    {
+     "t": "Ti",
+     "why": "The most negative reduction potential means the greatest tendency to be oxidised."
+    },
+    {
+     "t": "Mn",
+     "why": "It is second in this list."
+    },
+    {
+     "t": "Zn",
+     "why": "It is less negative than Ti and Mn."
+    },
+    {
+     "t": "Cu",
+     "why": "Its value is positive, so it is the least willing to be oxidised."
+    }
+   ],
+   "trick": "Most negative E° = most eager to leave as an ion. Copper is the only positive one."
+  },
+  {
+   "id": "che-u04-b04",
+   "kind": "book",
+   "topic": "Unpaired electrons",
+   "bookBack": 4,
+   "exams": [],
+   "q": "V^{3+} is a d^2 ion. Which ion from the other end of the row also has exactly two unpaired electrons?",
+   "options": [
+    {
+     "t": "Ni^{2+}",
+     "why": "It is d^8. Eight electrons in five orbitals leave two unpaired."
+    },
+    {
+     "t": "Co^{2+}",
+     "why": "It is d^7, with three unpaired."
+    },
+    {
+     "t": "Cu^{2+}",
+     "why": "It is d^9, with one unpaired."
+    },
+    {
+     "t": "Fe^{3+}",
+     "why": "It is d^5, with five unpaired."
+    }
+   ],
+   "trick": "d^n and d^{10−n} have the same unpaired count: 2 and 8, 1 and 9, 3 and 7."
+  },
+  {
+   "id": "che-u04-b05",
+   "kind": "book",
+   "topic": "Magnetic moment",
+   "bookBack": 5,
+   "exams": [],
+   "q": "A 3d ion has a spin-only magnetic moment close to 5.9 BM. How many unpaired electrons does it have, and which ion fits?",
+   "options": [
+    {
+     "t": "Five, as in Mn^{2+}",
+     "why": "√(5 × 7) = √35 = 5.92 BM."
+    },
+    {
+     "t": "Four, as in Cr^{2+}",
+     "why": "√(4 × 6) = 4.90 BM."
+    },
+    {
+     "t": "Three, as in Cr^{3+}",
+     "why": "√(3 × 5) = 3.87 BM."
+    },
+    {
+     "t": "Two, as in Ni^{2+}",
+     "why": "√(2 × 4) = 2.83 BM."
+    }
+   ],
+   "trick": "The value is “n point something”: 1.7, 2.8, 3.9, 4.9, 5.9 for n = 1 to 5."
+  },
+  {
+   "id": "che-u04-b06",
+   "kind": "book",
+   "topic": "Catalysis",
+   "bookBack": 6,
+   "exams": [],
+   "q": "V_2O_5 helps to oxidise SO_2 by passing between V(+5) and V(+4). Which feature of transition metals does this show?",
+   "options": [
+    {
+     "t": "They can switch between oxidation states",
+     "why": "The metal takes electrons in one step and returns them in the next, giving an easier path."
+    },
+    {
+     "t": "They are attracted by a magnet",
+     "why": "Magnetism does not explain the path."
+    },
+    {
+     "t": "They have high densities",
+     "why": "Density has no role here."
+    },
+    {
+     "t": "They form only one stable ion",
+     "why": "Then switching would be impossible."
+    }
+   ],
+   "trick": "Catalyst = change and change back."
+  },
+  {
+   "id": "che-u04-b07",
+   "kind": "book",
+   "topic": "Oxidising power",
+   "bookBack": 7,
+   "exams": [],
+   "q": "For ions of neighbouring metals, oxidising power grows with oxidation number. Which list goes from weakest to strongest?",
+   "options": [
+    {
+     "t": "VO_2^+, Cr_2O_7^{2-}, MnO_4^-",
+     "why": "The metals are +5, +6 and +7."
+    },
+    {
+     "t": "MnO_4^-, Cr_2O_7^{2-}, VO_2^+",
+     "why": "This is the order from strongest to weakest."
+    },
+    {
+     "t": "Cr_2O_7^{2-}, VO_2^+, MnO_4^-",
+     "why": "Chromium +6 beats vanadium +5."
+    },
+    {
+     "t": "VO_2^+, MnO_4^-, Cr_2O_7^{2-}",
+     "why": "Manganese +7 beats chromium +6."
+    }
+   ],
+   "trick": "V-Cr-Mn: 5, 6, 7, going up."
+  },
+  {
+   "id": "che-u04-b08",
+   "kind": "book",
+   "topic": "Potassium permanganate",
+   "bookBack": 8,
+   "exams": [
+    "Jun 2023",
+    "Mar 2024",
+    "Jun 2025"
+   ],
+   "q": "Warm oxalic acid is titrated with acidified KMnO_4. Bubbles form as the purple colour fades. What gas is it?",
+   "options": [
+    {
+     "t": "CO_2",
+     "why": "5C_2O_4^{2-} + 2MnO_4^- + 16H^+ → 10CO_2 + 2Mn^{2+} + 8H_2O. Carbon goes from +3 to +4."
+    },
+    {
+     "t": "CO",
+     "why": "Carbon would be reduced to +2, but permanganate oxidises."
+    },
+    {
+     "t": "O_2",
+     "why": "No oxygen gas is released in this titration."
+    },
+    {
+     "t": "H_2",
+     "why": "The H^+ ions end up in water."
+    }
+   ],
+   "trick": "OXalic is OXidised to carbon diOXide."
+  },
+  {
+   "id": "che-u04-b09",
+   "kind": "book",
+   "topic": "Potassium dichromate",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Which statement about dichromates should a student cross out?",
+   "options": [
+    {
+     "t": "The sodium salt is the better primary standard",
+     "why": "The statement is false. Na_2Cr_2O_7 absorbs moisture, so K_2Cr_2O_7 is weighed out for standard solutions."
+    },
+    {
+     "t": "An acidic dichromate solution is orange",
+     "why": "This is true. Cr_2O_7^{2-} is orange."
+    },
+    {
+     "t": "Adding alkali turns it yellow",
+     "why": "This is true. Yellow chromate, CrO_4^{2-}, forms."
+    },
+    {
+     "t": "H_2S gives a milky liquid with it",
+     "why": "This is true. Sulphur separates as H_2S is oxidised."
+    }
+   ],
+   "trick": "K for weighing (K = Keeps dry). Na = Nasty, gets damp."
+  },
+  {
+   "id": "che-u04-b10",
+   "kind": "book",
+   "topic": "Potassium permanganate",
+   "bookBack": 10,
+   "exams": [],
+   "q": "The same purple solution gives a nearly colourless product in acid and a brown solid in neutral medium. What is the manganese species in acid?",
+   "options": [
+    {
+     "t": "Mn^{2+}",
+     "why": "In acid, MnO_4^- gains five electrons. In neutral medium it gains three and forms brown MnO_2."
+    },
+    {
+     "t": "MnO_2",
+     "why": "This is the brown solid of the neutral medium."
+    },
+    {
+     "t": "MnO_4^{2-}",
+     "why": "This green ion forms in strong alkali."
+    },
+    {
+     "t": "Mn^{3+}",
+     "why": "This is not the usual final product."
+    }
+   ],
+   "trick": "Acid 5, neutral 3, alkali 1 electron: Mn ends as +2, +4, +6."
+  },
+  {
+   "id": "che-u04-b11",
+   "kind": "book",
+   "topic": "Potassium dichromate",
+   "bookBack": 11,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Each Cr_2O_7^{2-} gains 6 electrons in acid, and each I_2 formed needs 2 electrons to be removed from iodide. How many moles of I_2 come from half a mole of dichromate?",
+   "options": [
+    {
+     "t": "1.5",
+     "why": "6 ÷ 2 = 3 mol of I_2 per mole of dichromate, so half a mole gives 1.5."
+    },
+    {
+     "t": "3",
+     "why": "This is for one full mole."
+    },
+    {
+     "t": "1",
+     "why": "This does not match the electron count."
+    },
+    {
+     "t": "6",
+     "why": "This is the number of electrons per mole of dichromate, not iodine."
+    }
+   ],
+   "trick": "Dichromate = 6 electrons = 3 iodines."
+  },
+  {
+   "id": "che-u04-b12",
+   "kind": "book",
+   "topic": "Potassium permanganate",
+   "bookBack": 12,
+   "exams": [],
+   "q": "In ferrous oxalate both parts are oxidised: Fe^{2+} loses 1 electron and oxalate loses 2. MnO_4^- gains 5 in acid. How many moles of KMnO_4 oxidise 5 moles of FeC_2O_4?",
+   "options": [
+    {
+     "t": "3",
+     "why": "Electrons lost = 5 × 3 = 15. Permanganate needed = 15 ÷ 5 = 3, or 0.6 per mole."
+    },
+    {
+     "t": "5",
+     "why": "This assumes a 1 : 1 reaction."
+    },
+    {
+     "t": "2",
+     "why": "This counts only the oxalate part."
+    },
+    {
+     "t": "1",
+     "why": "This counts only the iron part."
+    }
+   ],
+   "trick": "FeC_2O_4 loses 1 + 2 = 3. Ratio 3/5 = 0.6."
+  },
+  {
+   "id": "che-u04-b13",
+   "kind": "book",
+   "topic": "Lanthanoids",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Which claim about the lanthanoids is false?",
+   "options": [
+    {
+     "t": "Every one of them is far more reactive than aluminium",
+     "why": "The early members are quite reactive, but the later ones behave much like aluminium."
+    },
+    {
+     "t": "Eu can exist as Eu^{2+}",
+     "why": "This is true. It gives a stable 4f^7 arrangement."
+    },
+    {
+     "t": "Their hydroxides become less basic from La to Lu",
+     "why": "This is true, because the ions shrink."
+    },
+    {
+     "t": "Ce^{4+} is a useful oxidising agent",
+     "why": "This is true. It readily returns to Ce^{3+}."
+    }
+   ],
+   "trick": "Early = like calcium, late = like aluminium."
+  },
+  {
+   "id": "che-u04-b14",
+   "kind": "book",
+   "topic": "Lanthanoids",
+   "bookBack": 14,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "An ion with every electron paired is pushed out weakly by a magnet. Ytterbium is 4f^{14} 6s^2. Which ytterbium ion behaves this way?",
+   "options": [
+    {
+     "t": "Yb^{2+}",
+     "why": "It loses the two 6s electrons and keeps a full 4f^{14}, so it is diamagnetic."
+    },
+    {
+     "t": "Yb^{3+}",
+     "why": "It is 4f^{13}, with one unpaired electron."
+    },
+    {
+     "t": "Neither ion, because all f elements are paramagnetic",
+     "why": "A full 4f shell has no unpaired electrons."
+    },
+    {
+     "t": "Both ions equally",
+     "why": "Only the 4f^{14} ion has all electrons paired."
+    }
+   ],
+   "trick": "Full f^{14} or empty f^0 = diamagnetic. Yb^{2+} and Lu^{3+} are full."
+  },
+  {
+   "id": "che-u04-b15",
+   "kind": "book",
+   "topic": "Lanthanoids",
+   "bookBack": 15,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "Cerium salts may be +4 and europium salts +2, but one oxidation state is shared by every lanthanoid. Which one?",
+   "options": [
+    {
+     "t": "+3",
+     "why": "It is the typical state. The +2 and +4 states appear when they give an empty, half-filled or full 4f level."
+    },
+    {
+     "t": "+2",
+     "why": "Only a few, such as Eu and Yb, show it."
+    },
+    {
+     "t": "+4",
+     "why": "Only a few, such as Ce, show it."
+    },
+    {
+     "t": "+6",
+     "why": "This belongs to actinoids such as uranium."
+    }
+   ],
+   "trick": "LanTHREEnoids."
+  },
+  {
+   "id": "che-u04-b16",
+   "kind": "book",
+   "topic": "Lanthanoids",
+   "bookBack": 16,
+   "exams": [],
+   "q": "Yellow Ce(IV) sulphate loses its colour as it oxidises Fe^{2+} in a titration. What drives the change?",
+   "options": [
+    {
+     "t": "Cerium prefers its common +3 state",
+     "why": "Ce^{4+} gains an electron to become Ce^{3+}, so it acts as an oxidising agent."
+    },
+    {
+     "t": "Cerium prefers to reach +5",
+     "why": "Cerium has only four valence electrons to lose."
+    },
+    {
+     "t": "Iron takes electrons from cerium",
+     "why": "Fe^{2+} gives an electron away here."
+    },
+    {
+     "t": "The sulphate ion is the oxidising agent",
+     "why": "Sulphate remains unchanged."
+    }
+   ],
+   "trick": "Ce^{4+} wants to come home to +3."
+  },
+  {
+   "id": "che-u04-b17",
+   "kind": "book",
+   "topic": "Actinoids",
+   "bookBack": 17,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Uranium can reach +6 and neptunium +7, but the family still has one usual state. Which one?",
+   "options": [
+    {
+     "t": "+3",
+     "why": "Like the lanthanoids, actinoids commonly show +3, although early members show many higher states."
+    },
+    {
+     "t": "+2",
+     "why": "This is uncommon."
+    },
+    {
+     "t": "+5",
+     "why": "This appears for a few early members only."
+    },
+    {
+     "t": "+7",
+     "why": "This is the maximum, reached by very few."
+    }
+   ],
+   "trick": "Both f-block families: usual state +3."
+  },
+  {
+   "id": "che-u04-b18",
+   "kind": "book",
+   "topic": "Actinoids",
+   "bookBack": 18,
+   "exams": [
+    "Jul 2022",
+    "Jun 2024"
+   ],
+   "q": "Oxidation numbers in the actinoid row climb to a peak and then fall. At which three elements in a row is the peak of +7 reached?",
+   "options": [
+    {
+     "t": "Neptunium, plutonium and americium",
+     "why": "These three show +7. Uranium just before them stops at +6."
+    },
+    {
+     "t": "Thorium, protactinium and uranium",
+     "why": "Their highest values are +4, +5 and +6."
+    },
+    {
+     "t": "Einsteinium, fermium and mendelevium",
+     "why": "These late members stay near +3 and +2."
+    },
+    {
+     "t": "Curium, berkelium and californium",
+     "why": "They reach about +4."
+    }
+   ],
+   "trick": "NPA: “Np, Pu, Am hit seven AM”."
+  },
+  {
+   "id": "che-u04-b19",
+   "kind": "book",
+   "topic": "Lanthanoid contraction",
+   "bookBack": 19,
+   "exams": [],
+   "q": "Ln^{3+} ions shrink steadily from La to Lu. How does this affect their hydroxides?",
+   "options": [
+    {
+     "t": "La(OH)_3 is the most basic and Lu(OH)_3 the least",
+     "why": "A smaller ion holds OH^- more tightly, so basic strength falls."
+    },
+    {
+     "t": "Lu(OH)_3 is the most basic and La(OH)_3 the least",
+     "why": "This is the reverse."
+    },
+    {
+     "t": "All are equally basic, as all are +3",
+     "why": "Charge is equal, but size is not."
+    },
+    {
+     "t": "Basic strength first falls and then rises",
+     "why": "The change is steady."
+    }
+   ],
+   "trick": "Smaller ion, tighter grip, weaker base. La = Largest = most basic."
+  },
+  {
+   "id": "che-u04-x01",
+   "kind": "exam",
+   "topic": "Oxidation states",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "One 3d element loses all three of its outer electrons at once and never stops at +2 in its ordinary compounds. Which one is it?",
+   "options": [
+    {
+     "t": "Scandium",
+     "why": "It is 3d^1 4s^2. Losing three electrons gives the stable argon arrangement, so only +3 is seen."
+    },
+    {
+     "t": "Titanium",
+     "why": "It shows +2, +3 and +4."
+    },
+    {
+     "t": "Iron",
+     "why": "It shows +2 and +3."
+    },
+    {
+     "t": "Manganese",
+     "why": "It shows every state from +2 to +7."
+    }
+   ],
+   "trick": "Sc: Single Charge, +3 only."
+  },
+  {
+   "id": "che-u04-x02",
+   "kind": "exam",
+   "topic": "Lanthanoids",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "The lanthanoids are drawn below the main table to save space. Where do they really belong?",
+   "options": [
+    {
+     "t": "Group 3, period 6",
+     "why": "They follow lanthanum in the sixth period, all in the place of group 3."
+    },
+    {
+     "t": "Group 3, period 7",
+     "why": "This is the place of the actinoids."
+    },
+    {
+     "t": "Group 4, period 6",
+     "why": "Hafnium is there."
+    },
+    {
+     "t": "Group 6, period 3",
+     "why": "The two numbers are swapped, a common slip."
+    }
+   ],
+   "trick": "4f elements: n = 6 outside, so period 6. Group 3, like Sc and Y."
+  },
+  {
+   "id": "che-u04-x03",
+   "kind": "exam",
+   "topic": "Mixed facts",
+   "bookBack": null,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "A metal has a large negative standard reduction potential. What does this tell you?",
+   "options": [
+    {
+     "t": "It is a powerful reducing agent",
+     "why": "It gives up electrons easily and is itself oxidised."
+    },
+    {
+     "t": "It is a powerful oxidising agent",
+     "why": "That needs a large positive value. This is a favourite false statement."
+    },
+    {
+     "t": "It will be deposited first at a cathode",
+     "why": "Metals with higher potentials deposit first."
+    },
+    {
+     "t": "It cannot react with acids",
+     "why": "Metals with negative values usually release hydrogen from dilute acids."
+    }
+   ],
+   "trick": "Negative = gives electrons = reducing agent."
+  },
+  {
+   "id": "che-u04-p01",
+   "kind": "practice",
+   "topic": "Alloys",
+   "bookBack": null,
+   "exams": [],
+   "q": "Substitutional alloys form when atoms of one metal can replace another in the crystal. According to Hume-Rothery, how close must their sizes be?",
+   "options": [
+    {
+     "t": "Within about 15%",
+     "why": "A larger difference would strain the lattice too much."
+    },
+    {
+     "t": "Within about 50%",
+     "why": "Such atoms would not fit."
+    },
+    {
+     "t": "Exactly equal",
+     "why": "A small difference is allowed."
+    },
+    {
+     "t": "Size does not matter at all",
+     "why": "Size is one of the main conditions."
+    }
+   ],
+   "trick": "15% rule: swap only if nearly the same size."
+  },
+  {
+   "id": "che-u04-p02",
+   "kind": "practice",
+   "topic": "Colour",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why is an aqueous solution of Zn^{2+} colourless while Cu^{2+} is blue?",
+   "options": [
+    {
+     "t": "Zn^{2+} has a full d subshell, so no d–d jump is possible",
+     "why": "Cu^{2+} is d^9, so an electron can jump by absorbing visible light."
+    },
+    {
+     "t": "Zn^{2+} has no electrons at all",
+     "why": "It has 28 electrons."
+    },
+    {
+     "t": "Zn^{2+} is much larger than Cu^{2+}",
+     "why": "Size does not cause the colour."
+    },
+    {
+     "t": "Cu^{2+} has no unpaired electrons",
+     "why": "It has one unpaired electron."
+    }
+   ],
+   "trick": "d^0 and d^{10} = no colour."
+  },
+  {
+   "id": "che-u04-p03",
+   "kind": "practice",
+   "topic": "Interstitial compounds",
+   "bookBack": null,
+   "exams": [],
+   "q": "Small atoms such as C or N slip into gaps in a metal lattice. How does the metal change?",
+   "options": [
+    {
+     "t": "It becomes harder, but still conducts electricity",
+     "why": "The trapped atoms stop layers from sliding, while the metallic bonding remains."
+    },
+    {
+     "t": "It becomes softer and stops conducting",
+     "why": "The opposite happens to hardness, and conduction stays."
+    },
+    {
+     "t": "It turns into an ionic salt",
+     "why": "No salt forms. The compounds are usually non-stoichiometric."
+    },
+    {
+     "t": "It melts at a much lower temperature",
+     "why": "The melting point is higher."
+    }
+   ],
+   "trick": "Pebbles in the gaps lock the layers."
+  },
+  {
+   "id": "che-u04-p04",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Zr and Hf are very hard to separate. Reason: Lanthanoid contraction makes their atomic radii almost equal.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Similar size gives similar chemistry."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "Similar size is exactly the cause."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is a standard result of the contraction."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both are correct."
+    }
+   ],
+   "trick": "Zr and Hf are chemical twins."
+  }
+ ]
+}
