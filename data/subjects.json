@@ -1,0 +1,95 @@
+{
+ "subjects": [
+  {
+   "id": "chemistry",
+   "title": "Chemistry",
+   "units": [
+    {
+     "n": 1,
+     "title": "Metallurgy",
+     "file": "data/chemistry/unit-01.json"
+    },
+    {
+     "n": 2,
+     "title": "p-Block Elements I",
+     "file": null
+    },
+    {
+     "n": 3,
+     "title": "p-Block Elements II",
+     "file": null
+    },
+    {
+     "n": 4,
+     "title": "Transition and Inner Transition Elements",
+     "file": null
+    },
+    {
+     "n": 5,
+     "title": "Coordination Chemistry",
+     "file": null
+    },
+    {
+     "n": 6,
+     "title": "Solid State",
+     "file": null
+    },
+    {
+     "n": 7,
+     "title": "Chemical Kinetics",
+     "file": null
+    },
+    {
+     "n": 8,
+     "title": "Ionic Equilibrium",
+     "file": null
+    },
+    {
+     "n": 9,
+     "title": "Electrochemistry",
+     "file": null
+    },
+    {
+     "n": 10,
+     "title": "Surface Chemistry",
+     "file": null
+    },
+    {
+     "n": 11,
+     "title": "Hydroxy Compounds and Ethers",
+     "file": null
+    },
+    {
+     "n": 12,
+     "title": "Carbonyl Compounds and Carboxylic Acids",
+     "file": null
+    },
+    {
+     "n": 13,
+     "title": "Organic Nitrogen Compounds",
+     "file": null
+    },
+    {
+     "n": 14,
+     "title": "Biomolecules",
+     "file": null
+    },
+    {
+     "n": 15,
+     "title": "Chemistry in Everyday Life",
+     "file": null
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "title": "Physics",
+   "units": []
+  },
+  {
+   "id": "maths",
+   "title": "Maths",
+   "units": []
+  }
+ ]
+}

@@ -1,0 +1,981 @@
+{
+ "subject": "chemistry",
+ "unit": 1,
+ "title": "Metallurgy",
+ "bookBackCount": 24,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "che-u01-b01",
+   "kind": "book",
+   "topic": "Ores",
+   "bookBack": 1,
+   "exams": [
+    "May 2022",
+    "Jun 2026"
+   ],
+   "q": "Two mines send bauxite samples that hold different amounts of combined water. How does the formula of bauxite allow for this?",
+   "options": [
+    {
+     "t": "It is written Al_2O_3·nH_2O, and n can vary",
+     "why": "Bauxite is hydrated alumina. The letter n shows that the water content is not fixed."
+    },
+    {
+     "t": "It is written Al_2O_3, because water is never part of it",
+     "why": "That is pure alumina, which you get only after the ore is purified and heated."
+    },
+    {
+     "t": "It is written Fe_2O_3·nH_2O, because the ore is mostly iron",
+     "why": "That describes a hydrated iron oxide. Iron oxide is only an impurity in bauxite."
+    },
+    {
+     "t": "It is written Al(OH)_3·NaOH, because soda is present",
+     "why": "Sodium hydroxide is added later, during leaching. It is not part of the ore."
+    }
+   ],
+   "trick": "Bauxite = alumina + “n” waters. No n, no bauxite."
+  },
+  {
+   "id": "che-u01-b02",
+   "kind": "book",
+   "topic": "Roasting",
+   "bookBack": 2,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "The gas leaving a roaster fed with copper pyrites turns acidified dichromate paper green. It is piped to a sulphuric acid plant. Which gas is it?",
+   "options": [
+    {
+     "t": "SO_2",
+     "why": "Sulphur in the ore burns to SO_2. It is a reducing agent, so it turns orange dichromate green, and it dissolves in water to give an acid."
+    },
+    {
+     "t": "CO_2",
+     "why": "Carbonate ores give CO_2 on calcination. It cannot reduce dichromate."
+    },
+    {
+     "t": "SO_3",
+     "why": "This forms later in the acid plant, when SO_2 is oxidised over a catalyst."
+    },
+    {
+     "t": "H_2S",
+     "why": "Plenty of air is blown in, so sulphur is oxidised and does not leave as H_2S."
+    }
+   ],
+   "trick": "Sulphide + roast = SO_2. Carbonate + calcine = CO_2."
+  },
+  {
+   "id": "che-u01-b03",
+   "kind": "book",
+   "topic": "Roasting",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Batch P is a carbonate ore heated strongly with hardly any air. Batch Q is a sulphide ore heated in a blast of air. Name the two operations.",
+   "options": [
+    {
+     "t": "P is calcination, Q is roasting",
+     "why": "Calcination drives off CO_2 or water without needing air. Roasting uses oxygen from the air to turn a sulphide into an oxide."
+    },
+    {
+     "t": "P is roasting, Q is calcination",
+     "why": "These are swapped. The batch that needs a blast of air is the one being roasted."
+    },
+    {
+     "t": "Both are roasting",
+     "why": "Batch P only decomposes. It takes in no oxygen."
+    },
+    {
+     "t": "P is smelting, Q is leaching",
+     "why": "Smelting needs a reducing agent and gives molten metal. Leaching uses a solution."
+    }
+   ],
+   "trick": "CAlcination = CArbonate, no air. ROasting = needs O_2."
+  },
+  {
+   "id": "che-u01-b04",
+   "kind": "book",
+   "topic": "Reduction",
+   "bookBack": 4,
+   "exams": [],
+   "q": "A company wants to make four metals from their oxides using only cheap coke. For which one will the plan fail, so that it must use electrolysis?",
+   "options": [
+    {
+     "t": "Aluminium",
+     "why": "Al_2O_3 is far too stable. Carbon could reduce it only at impractically high temperatures, so it is electrolysed."
+    },
+    {
+     "t": "Zinc",
+     "why": "ZnO is reduced by coke at high temperature, giving zinc and CO."
+    },
+    {
+     "t": "Iron",
+     "why": "Iron oxides are reduced in the blast furnace, which runs on coke."
+    },
+    {
+     "t": "Lead",
+     "why": "PbO is easily reduced by carbon."
+    }
+   ],
+   "trick": "Coke beats Zn, Fe, Pb. Al is too strongly held, so use current."
+  },
+  {
+   "id": "che-u01-b05",
+   "kind": "book",
+   "topic": "Electrolysis",
+   "bookBack": 5,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "In a certain cell, a carbon-lined tank is the cathode and the graphite blocks at the anode slowly burn away as CO_2. Which molten metal is drawn off from the bottom?",
+   "options": [
+    {
+     "t": "Aluminium",
+     "why": "This is the Hall–Héroult cell. Oxygen released at the anode attacks the graphite, so the blocks must be replaced."
+    },
+    {
+     "t": "Sodium",
+     "why": "Molten sodium chloride gives chlorine at the anode, so CO_2 would not form."
+    },
+    {
+     "t": "Copper",
+     "why": "Copper is refined in a watery solution of copper sulphate, not in a molten bath."
+    },
+    {
+     "t": "Magnesium",
+     "why": "Molten magnesium chloride also gives chlorine at the anode."
+    }
+   ],
+   "trick": "H-AL-L–Héroult: AL is hiding inside HALL."
+  },
+  {
+   "id": "che-u01-b06",
+   "kind": "book",
+   "topic": "Roasting",
+   "bookBack": 6,
+   "exams": [],
+   "q": "Why is a sulphide ore first turned into its oxide, instead of being heated directly with carbon or hydrogen?",
+   "options": [
+    {
+     "t": "CS_2 and H_2S are not stable enough to pull sulphur away from the metal",
+     "why": "Direct reduction would have to form CS_2 or H_2S. Their formation releases too little free energy, so carbon and hydrogen are poor reducing agents for sulphides."
+    },
+    {
+     "t": "Sulphides cannot be melted at any temperature",
+     "why": "Many sulphides do melt. Melting is not the obstacle."
+    },
+    {
+     "t": "Carbon always explodes when it touches a sulphide",
+     "why": "There is no such reaction. The difficulty is thermodynamic."
+    },
+    {
+     "t": "The oxide contains more metal atoms than the ore did",
+     "why": "Roasting swaps sulphur for oxygen. It does not create metal atoms."
+    }
+   ],
+   "trick": "C and H_2 love oxygen, not sulphur. So: sulphide → oxide → metal."
+  },
+  {
+   "id": "che-u01-b07",
+   "kind": "book",
+   "topic": "Mixed processes",
+   "bookBack": 7,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "A trainee makes four process-and-purpose cards. Which card must be thrown away?",
+   "options": [
+    {
+     "t": "Zone refining: getting aluminium out of alumina",
+     "why": "This card is wrong. Zone refining makes already-extracted elements such as germanium ultra-pure."
+    },
+    {
+     "t": "Cyanide leaching: bringing gold into solution",
+     "why": "This card is right. Gold dissolves as [Au(CN)_2]^-."
+    },
+    {
+     "t": "Froth flotation: enriching zinc blende",
+     "why": "This card is right. ZnS is a sulphide, so oil wets it and it rises with the froth."
+    },
+    {
+     "t": "Electrolytic reduction: making aluminium metal",
+     "why": "This card is right. It is the Hall–Héroult process."
+    }
+   ],
+   "trick": "Zone → Ge, Cyanide → Au, Froth → ZnS, Electro → Al."
+  },
+  {
+   "id": "che-u01-b08",
+   "kind": "book",
+   "topic": "Concentration",
+   "bookBack": 8,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "Crushed tin stone still contains grains of wolframite, which are magnetic. The powder rides on a belt over a roller. What should the roller be?",
+   "options": [
+    {
+     "t": "An electromagnet",
+     "why": "Wolframite is pulled towards the roller and falls close to it. Non-magnetic tin stone is thrown further away."
+    },
+    {
+     "t": "A red-hot furnace roller",
+     "why": "Heating would not sort the two kinds of grain."
+    },
+    {
+     "t": "A roller wetted with pine oil",
+     "why": "Pine oil helps to float sulphide ores. Neither of these minerals is a sulphide."
+    },
+    {
+     "t": "A roller coated with sodium cyanide",
+     "why": "Cyanide dissolves gold and silver. It does nothing useful here."
+    }
+   ],
+   "trick": "Wolframite = the magnetic “wolf” hiding in the tin."
+  },
+  {
+   "id": "che-u01-b09",
+   "kind": "book",
+   "topic": "Electrode potential",
+   "bookBack": 9,
+   "exams": [],
+   "q": "E° values in volts are: Mg −2.37, Zn −0.76, Fe −0.44, Cu +0.34, Ag +0.80. Copper strips are dipped into four solutions. Which strip gets a coat of another metal?",
+   "options": [
+    {
+     "t": "The one in AgNO_3",
+     "why": "Silver has a higher E° than copper, so Ag^+ takes electrons from copper and deposits."
+    },
+    {
+     "t": "The one in ZnSO_4",
+     "why": "Copper cannot push out zinc, because zinc has the lower E°."
+    },
+    {
+     "t": "The one in FeSO_4",
+     "why": "Iron also has a lower E° than copper, so nothing happens."
+    },
+    {
+     "t": "The one in MgSO_4",
+     "why": "Magnesium has the lowest E° of all and stays in solution."
+    }
+   ],
+   "trick": "Lower E° metal goes in, higher E° metal comes out."
+  },
+  {
+   "id": "che-u01-b10",
+   "kind": "book",
+   "topic": "Electrolysis",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Sodium holds on to its electron loss so firmly that no cheap reducing agent can win it from its salt. How is the metal produced?",
+   "options": [
+    {
+     "t": "By passing current through its molten chloride",
+     "why": "For very reactive metals the cathode itself supplies the electrons. This is the electrochemical method."
+    },
+    {
+     "t": "By heating its chloride with coke",
+     "why": "Carbon cannot take chlorine away from sodium."
+    },
+    {
+     "t": "By dissolving the salt in cyanide and adding zinc",
+     "why": "That suits unreactive metals such as silver and gold."
+    },
+    {
+     "t": "By roasting the chloride in air",
+     "why": "Roasting is meant for sulphides and does not free sodium."
+    }
+   ],
+   "trick": "Top of the reactivity list → electricity. Middle → carbon. Bottom → cyanide."
+  },
+  {
+   "id": "che-u01-b11",
+   "kind": "book",
+   "topic": "Flux and slag",
+   "bookBack": 11,
+   "exams": [],
+   "q": "Iron ore brings sand into the furnace, and sand will not melt on its own there. Lime is present as well. What does the lime do?",
+   "options": [
+    {
+     "t": "It joins with the sand to form a slag that melts",
+     "why": "Basic CaO reacts with acidic SiO_2 to give CaSiO_3. The infusible impurity becomes a fusible one that can be run off."
+    },
+    {
+     "t": "It reduces the iron oxide to iron",
+     "why": "Carbon monoxide does that job."
+    },
+    {
+     "t": "It supplies oxygen to burn the coke",
+     "why": "The hot air blast supplies the oxygen."
+    },
+    {
+     "t": "It dissolves the iron to form an alloy",
+     "why": "Lime does not mix with molten iron. The slag floats on top."
+    }
+   ],
+   "trick": "FLux makes rubbish FLow. Flux + gangue = slag."
+  },
+  {
+   "id": "che-u01-b12",
+   "kind": "book",
+   "topic": "Concentration",
+   "bookBack": 12,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Four powdered ores are each stirred with water and pine oil while air is bubbled through. Which one rises with the froth?",
+   "options": [
+    {
+     "t": "Galena, PbS",
+     "why": "Sulphide grains are wetted by oil, not water, so the bubbles carry them up."
+    },
+    {
+     "t": "Bauxite, Al_2O_3·nH_2O",
+     "why": "This is an oxide ore. It is purified by leaching with alkali."
+    },
+    {
+     "t": "Magnetite, Fe_3O_4",
+     "why": "This is a magnetic oxide. Magnetic separation suits it."
+    },
+    {
+     "t": "Tin stone, SnO_2",
+     "why": "This is a heavy oxide. Gravity separation suits it."
+    }
+   ],
+   "trick": "Sulphide Swims. PbS, ZnS and CuFeS_2 all float."
+  },
+  {
+   "id": "che-u01-b13",
+   "kind": "book",
+   "topic": "Electrolysis",
+   "bookBack": 13,
+   "exams": [],
+   "q": "Alumina on its own melts above 2000 °C, yet the aluminium cell runs at only about half of that. What makes this possible?",
+   "options": [
+    {
+     "t": "The alumina is dissolved in molten cryolite",
+     "why": "Cryolite, Na_3AlF_6, gives a mixture that melts at a much lower temperature. It also helps the bath to conduct."
+    },
+    {
+     "t": "The alumina is mixed with pine oil",
+     "why": "Pine oil is a frothing agent used at the concentration stage."
+    },
+    {
+     "t": "The alumina is mixed with limestone",
+     "why": "Limestone is the source of flux in the iron furnace."
+    },
+    {
+     "t": "The alumina is dissolved in cold water",
+     "why": "Alumina is insoluble in water."
+    }
+   ],
+   "trick": "CRYolite: alumina “cries” and melts early."
+  },
+  {
+   "id": "che-u01-b14",
+   "kind": "book",
+   "topic": "Reduction",
+   "bookBack": 14,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "Zinc oxide and coke are heated together in a closed retort. Which gas leaves along with the zinc vapour?",
+   "options": [
+    {
+     "t": "CO",
+     "why": "Carbon is the reducing agent: ZnO + C → Zn + CO."
+    },
+    {
+     "t": "SO_2",
+     "why": "SO_2 comes off earlier, when zinc blende is roasted to the oxide."
+    },
+    {
+     "t": "O_2",
+     "why": "The oxygen of the oxide is taken up by carbon, so it does not escape as O_2."
+    },
+    {
+     "t": "Cl_2",
+     "why": "There is no chloride in the mixture."
+    }
+   ],
+   "trick": "Zinc path: ZnS → roast → ZnO → coke → Zn."
+  },
+  {
+   "id": "che-u01-b15",
+   "kind": "book",
+   "topic": "Cyanide process",
+   "bookBack": 15,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Silver has been leached into solution as [Ag(CN)_2]^-. Zinc powder is now stirred in. What happens?",
+   "options": [
+    {
+     "t": "Zinc goes into solution and silver metal drops out",
+     "why": "Zinc is more reactive, so it replaces silver: 2[Ag(CN)_2]^- + Zn → [Zn(CN)_4]^{2-} + 2Ag."
+    },
+    {
+     "t": "Silver boils off and is condensed",
+     "why": "No heating is involved, so this is not distillation."
+    },
+    {
+     "t": "Zinc oxidises silver to Ag^{2+}",
+     "why": "The reverse is true. Zinc gives electrons to silver."
+    },
+    {
+     "t": "The silver melts and drains away from the zinc",
+     "why": "That would be liquation, which depends on low melting points."
+    }
+   ],
+   "trick": "Zinc is the bouncer: it throws Ag and Au out of the cyanide club."
+  },
+  {
+   "id": "che-u01-b16",
+   "kind": "book",
+   "topic": "Ellingham diagram",
+   "bookBack": 16,
+   "exams": [],
+   "q": "On an Ellingham diagram at a working temperature, the MgO line is below the Al_2O_3 line. The lines for the oxides of iron, copper and zinc are above it. What can you conclude?",
+   "options": [
+    {
+     "t": "Magnesium can reduce alumina, but the other three metals cannot",
+     "why": "A metal can reduce any oxide whose line lies above its own. Only magnesium lies below alumina."
+    },
+    {
+     "t": "Iron can reduce alumina, but magnesium cannot",
+     "why": "This reads the diagram upside down. The lower line belongs to the stronger reducing agent."
+    },
+    {
+     "t": "All four metals can reduce alumina",
+     "why": "Fe, Cu and Zn lie above alumina, so their ΔG° for the reduction is positive."
+    },
+    {
+     "t": "None of the four metals can reduce alumina",
+     "why": "Magnesium lies lower, so ΔG° is negative for it."
+    }
+   ],
+   "trick": "Lower line wins: the metal below steals oxygen from the oxide above."
+  },
+  {
+   "id": "che-u01-b17",
+   "kind": "book",
+   "topic": "Refining",
+   "bookBack": 17,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "Warm iodine carries impure titanium off as a vapour, which then meets a white-hot tungsten filament. What builds up on the filament?",
+   "options": [
+    {
+     "t": "Pure titanium, because its iodide breaks up on the hot surface",
+     "why": "This is the van Arkel method, also used for zirconium. The iodine that is set free is used again."
+    },
+    {
+     "t": "Solid titanium iodide, because the vapour freezes there",
+     "why": "The filament is far too hot for the iodide to condense or survive."
+    },
+    {
+     "t": "Iodine crystals, because titanium flies off",
+     "why": "Iodine leaves as a gas and the metal stays."
+    },
+    {
+     "t": "Titanium carbonyl, as in the Mond process",
+     "why": "No carbon monoxide is used here. The Mond process is for nickel."
+    }
+   ],
+   "trick": "Van ArkeL = Iodide for Ti and Zr. MoNd = Nickel with CO."
+  },
+  {
+   "id": "che-u01-b18",
+   "kind": "book",
+   "topic": "Concentration",
+   "bookBack": 18,
+   "exams": [],
+   "q": "Which pair contains two methods that both remove gangue from an ore before the metal is extracted?",
+   "options": [
+    {
+     "t": "Leaching and froth flotation",
+     "why": "Leaching dissolves the useful part and flotation lifts it. Both concentrate the ore."
+    },
+    {
+     "t": "Roasting and smelting",
+     "why": "Roasting converts the ore to an oxide and smelting reduces it. Both come after concentration."
+    },
+    {
+     "t": "Calcination and electrolysis",
+     "why": "Calcination decomposes the ore. Electrolysis produces or refines metal."
+    },
+    {
+     "t": "Gravity separation and zone refining",
+     "why": "Only the first concentrates ore. Zone refining purifies the finished element."
+    }
+   ],
+   "trick": "Order: Concentrate → Convert → Reduce → Refine."
+  },
+  {
+   "id": "che-u01-b19",
+   "kind": "book",
+   "topic": "Cyanide process",
+   "bookBack": 19,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Finely crushed low-grade gold ore sits in a tank with air bubbling through it. Which dilute solution must be in the tank for the gold to dissolve?",
+   "options": [
+    {
+     "t": "NaCN",
+     "why": "With oxygen from the air, cyanide turns gold into the soluble complex [Au(CN)_2]^-."
+    },
+    {
+     "t": "NaCl",
+     "why": "Chloride at this strength does not dissolve gold. Swapping cyanide for chloride is a favourite trap."
+    },
+    {
+     "t": "NaOH",
+     "why": "This is the leaching liquid for bauxite."
+    },
+    {
+     "t": "Na_2CO_3",
+     "why": "This does not form a soluble complex with gold."
+    }
+   ],
+   "trick": "Gold needs CyaNide, not ChLoride. Watch for that one-word swap."
+  },
+  {
+   "id": "che-u01-b20",
+   "kind": "book",
+   "topic": "Refining",
+   "bookBack": 20,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "In a copper refinery, one electrode grows thinner each day. A mud rich in silver and gold collects beneath it. Which electrode is this?",
+   "options": [
+    {
+     "t": "The anode, made of impure copper",
+     "why": "Copper is oxidised here and goes into solution. Metals less reactive than copper fall as anode mud."
+    },
+    {
+     "t": "The cathode, made of pure copper",
+     "why": "The cathode grows thicker, because copper deposits on it."
+    },
+    {
+     "t": "The cathode, made of impure copper",
+     "why": "The cathode is a thin sheet of pure copper, and it gains mass."
+    },
+    {
+     "t": "The anode, made of graphite",
+     "why": "A graphite anode would not supply copper to the solution."
+    }
+   ],
+   "trick": "Impure = Anode (IA). Pure = Cathode (PC)."
+  },
+  {
+   "id": "che-u01-b21",
+   "kind": "book",
+   "topic": "Ellingham diagram",
+   "bookBack": 21,
+   "exams": [],
+   "q": "You are asked to draw an Ellingham line for the formation of an oxide. What goes on the two axes?",
+   "options": [
+    {
+     "t": "ΔG° upwards, temperature across",
+     "why": "The diagram shows how the standard free energy of formation changes with temperature."
+    },
+    {
+     "t": "ΔH° upwards, temperature across",
+     "why": "Enthalpy alone does not decide whether a reduction is feasible."
+    },
+    {
+     "t": "ΔG° upwards, 1/T across",
+     "why": "A 1/T axis belongs to rate-constant plots, not to this diagram."
+    },
+    {
+     "t": "ΔS° upwards, pressure across",
+     "why": "Entropy gives the slope of the line. It is not an axis."
+    }
+   ],
+   "trick": "ellinGham Tells: G against T."
+  },
+  {
+   "id": "che-u01-b22",
+   "kind": "book",
+   "topic": "Ellingham diagram",
+   "bookBack": 22,
+   "exams": [],
+   "q": "When carbon burns to CO, one mole of O_2 becomes two moles of gas. What does this do to the line on an Ellingham diagram?",
+   "options": [
+    {
+     "t": "It slopes down, because ΔS° is positive",
+     "why": "The slope equals −ΔS°. More gas means more entropy, so ΔG° becomes more negative on heating."
+    },
+    {
+     "t": "It slopes up, because ΔS° is positive",
+     "why": "The sign is wrong. A positive ΔS° gives a negative slope."
+    },
+    {
+     "t": "It slopes down, because ΔS° is negative",
+     "why": "The direction is right but the reason is wrong. The amount of gas increases here."
+    },
+    {
+     "t": "It stays level, because gas is neither gained nor lost",
+     "why": "The gas doubles from one mole to two."
+    }
+   ],
+   "trick": "CO goes DOwn. Slope = −ΔS°."
+  },
+  {
+   "id": "che-u01-b23",
+   "kind": "book",
+   "topic": "Reduction",
+   "bookBack": 23,
+   "exams": [],
+   "q": "In thermite welding, aluminium takes oxygen from iron oxide. Why can iron not take the oxygen back from the aluminium oxide formed?",
+   "options": [
+    {
+     "t": "Forming Al_2O_3 lowers free energy much more than forming Fe_2O_3",
+     "why": "The forward reaction has a large negative ΔG°, so the reverse has a large positive ΔG° and is not feasible."
+    },
+    {
+     "t": "Al_2O_3 escapes from the mixture as a gas",
+     "why": "It is a solid with a very high melting point."
+    },
+    {
+     "t": "Iron atoms are heavier than aluminium atoms",
+     "why": "Atomic mass does not decide feasibility."
+    },
+    {
+     "t": "Iron melts at a lower temperature than aluminium",
+     "why": "It is the other way round, and melting points do not settle the matter."
+    }
+   ],
+   "trick": "The stable oxide keeps its oxygen: Al_2O_3 beats Fe_2O_3 and Cr_2O_3."
+  },
+  {
+   "id": "che-u01-b24",
+   "kind": "book",
+   "topic": "Ellingham diagram",
+   "bookBack": 24,
+   "exams": [],
+   "q": "C + O_2 → CO_2 starts with one mole of gas and ends with one mole of gas. How does its Ellingham line look?",
+   "options": [
+    {
+     "t": "Almost parallel to the temperature axis",
+     "why": "ΔS° is close to zero, so ΔG° hardly changes on heating."
+    },
+    {
+     "t": "Almost parallel to the free energy axis",
+     "why": "That would be a vertical line. The trap is the name of the axis."
+    },
+    {
+     "t": "Steeply rising",
+     "why": "That happens when gas is used up, as for most metal oxides."
+    },
+    {
+     "t": "Steeply falling",
+     "why": "That happens when gas is produced, as for CO."
+    }
+   ],
+   "trick": "CO_2 is flat, CO falls, metal oxides rise."
+  },
+  {
+   "id": "che-u01-x01",
+   "kind": "exam",
+   "topic": "Uses of metals",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Which set of reasons best explains why kitchen foil for wrapping food is made of aluminium?",
+   "options": [
+    {
+     "t": "It rolls into thin sheets, is light, and is protected by an oxide film",
+     "why": "Aluminium is very malleable, and its thin oxide layer stops further attack. Foils and food packing are standard uses."
+    },
+    {
+     "t": "It is magnetic, so the wrapping holds together",
+     "why": "Aluminium is not attracted to an ordinary magnet."
+    },
+    {
+     "t": "It never reacts with any acid or alkali",
+     "why": "It reacts with both, so very sour food should not be stored in foil."
+    },
+    {
+     "t": "It is the least reactive metal known",
+     "why": "It is quite reactive. The oxide film is what protects it."
+    }
+   ],
+   "trick": "Foil = Al. Galvanising = Zn. Learn one use for each metal."
+  },
+  {
+   "id": "che-u01-p01",
+   "kind": "practice",
+   "topic": "Uses of metals",
+   "bookBack": null,
+   "exams": [],
+   "q": "An iron water tank is dipped in a molten metal so that it will not rust even if the coat is scratched. Which metal is used?",
+   "options": [
+    {
+     "t": "Zinc",
+     "why": "This is galvanising. Zinc is more reactive than iron, so it corrodes first and keeps protecting the iron."
+    },
+    {
+     "t": "Tin",
+     "why": "Tin also coats iron, but once scratched the iron rusts faster."
+    },
+    {
+     "t": "Copper",
+     "why": "Copper is less reactive than iron, so it gives no protection at a scratch."
+    },
+    {
+     "t": "Gold",
+     "why": "Gold is less reactive than iron and far too costly."
+    }
+   ],
+   "trick": "GalvaniZing = Zn."
+  },
+  {
+   "id": "che-u01-p02",
+   "kind": "practice",
+   "topic": "Concentration",
+   "bookBack": null,
+   "exams": [],
+   "q": "A galena ore contains some zinc blende. A pinch of NaCN is added to the flotation tank. What is it for?",
+   "options": [
+    {
+     "t": "It stops ZnS from rising, so only PbS comes with the froth",
+     "why": "Cyanide forms a layer of Na_2[Zn(CN)_4] on the ZnS grains. Here NaCN is a depressing agent."
+    },
+    {
+     "t": "It makes the froth more stable",
+     "why": "That is the job of the frothing agent, such as pine oil."
+    },
+    {
+     "t": "It dissolves the lead for later recovery",
+     "why": "Lead sulphide is not dissolved. It floats up."
+    },
+    {
+     "t": "It turns both sulphides into oxides",
+     "why": "That needs roasting in air."
+    }
+   ],
+   "trick": "NaCN has two jobs: depress ZnS, dissolve Au and Ag."
+  },
+  {
+   "id": "che-u01-p03",
+   "kind": "practice",
+   "topic": "Refining",
+   "bookBack": null,
+   "exams": [],
+   "q": "Impure nickel is warmed to about 350 K in a gas, and the vapour formed is then heated to about 460 K to leave pure nickel. Which gas is used?",
+   "options": [
+    {
+     "t": "Carbon monoxide",
+     "why": "It forms volatile Ni(CO)_4, which breaks up again on stronger heating. This is the Mond process."
+    },
+    {
+     "t": "Iodine vapour",
+     "why": "That is used for titanium and zirconium in the van Arkel method."
+    },
+    {
+     "t": "Chlorine",
+     "why": "Nickel chloride is not the volatile compound used here."
+    },
+    {
+     "t": "Oxygen",
+     "why": "This would only give nickel oxide."
+    }
+   ],
+   "trick": "MoNd: Ni + 4CO. Make it at 350 K, break it at 460 K."
+  },
+  {
+   "id": "che-u01-p04",
+   "kind": "practice",
+   "topic": "Concentration",
+   "bookBack": null,
+   "exams": [],
+   "q": "Powdered bauxite is heated with strong NaOH under pressure. Which substances stay behind as solids?",
+   "options": [
+    {
+     "t": "Oxides of iron and titanium",
+     "why": "Only the amphoteric alumina dissolves in alkali, as sodium meta-aluminate. The other oxides are filtered off."
+    },
+    {
+     "t": "Alumina only",
+     "why": "Alumina is the part that dissolves."
+    },
+    {
+     "t": "Sodium meta-aluminate",
+     "why": "This is the soluble product and passes through the filter."
+    },
+    {
+     "t": "Nothing, because the whole ore dissolves",
+     "why": "Iron oxide is basic, so alkali does not dissolve it."
+    }
+   ],
+   "trick": "Alkali leaching: Al leaves with Na, Fe and Ti stay."
+  },
+  {
+   "id": "che-u01-p05",
+   "kind": "practice",
+   "topic": "Refining",
+   "bookBack": null,
+   "exams": [],
+   "q": "A heater moves slowly along a rod of germanium, always in the same direction. Where do the impurities end up?",
+   "options": [
+    {
+     "t": "At the end the heater reaches last",
+     "why": "Impurities prefer the molten zone, so they are swept along with it. That end is cut off."
+    },
+    {
+     "t": "At the end where the heater started",
+     "why": "The purest crystals form there first."
+    },
+    {
+     "t": "Spread evenly along the rod",
+     "why": "That is how the rod began."
+    },
+    {
+     "t": "Burnt off as gases",
+     "why": "The process relies on melting and freezing, usually in an inert gas."
+    }
+   ],
+   "trick": "Impurities ride the melt like passengers. Cut off the last stop."
+  },
+  {
+   "id": "che-u01-p06",
+   "kind": "practice",
+   "topic": "Refining",
+   "bookBack": null,
+   "exams": [],
+   "q": "Crude tin is placed on a sloping hearth and gently heated. The metal trickles down and leaves the impurities behind. Which method is this?",
+   "options": [
+    {
+     "t": "Liquation",
+     "why": "It works for metals that melt more easily than their impurities, such as tin and lead."
+    },
+    {
+     "t": "Distillation",
+     "why": "That suits low-boiling metals such as zinc and mercury."
+    },
+    {
+     "t": "Zone refining",
+     "why": "That uses a narrow moving heater on a rod."
+    },
+    {
+     "t": "Electrolytic refining",
+     "why": "That needs electrodes and a solution."
+    }
+   ],
+   "trick": "LIQUation → LIQUid runs down the slope."
+  },
+  {
+   "id": "che-u01-p07",
+   "kind": "practice",
+   "topic": "Ellingham diagram",
+   "bookBack": null,
+   "exams": [],
+   "q": "An Ellingham diagram shows that a reduction is feasible, but in the laboratory nothing seems to happen. Which explanation fits?",
+   "options": [
+    {
+     "t": "The diagram says nothing about how fast a reaction goes",
+     "why": "It is built only from thermodynamics. A feasible reaction can still be very slow."
+    },
+    {
+     "t": "The diagram is valid only for sulphides",
+     "why": "It is most often drawn for oxides."
+    },
+    {
+     "t": "Feasible means that ΔG° is positive",
+     "why": "A feasible reaction has a negative ΔG°."
+    },
+    {
+     "t": "The diagram shows only the colours of the oxides",
+     "why": "It shows ΔG° against temperature."
+    }
+   ],
+   "trick": "Ellingham says WHETHER, never HOW FAST."
+  },
+  {
+   "id": "che-u01-p08",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Zone refining needs a heater that keeps moving in one direction. Reason: Impurities are more soluble in the molten part than in the solid part.",
+   "options": [
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "Impurities stay with the melt, so moving the melt one way sweeps them to one end."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The reason is exactly why a one-way sweep works."
+    },
+    {
+     "t": "The assertion is true, but the reason is false",
+     "why": "The reason is the basic principle of the method."
+    },
+    {
+     "t": "Both are false",
+     "why": "Both statements are correct."
+    }
+   ],
+   "trick": "Test the link: read “A because R” aloud. Does it make sense?"
+  },
+  {
+   "id": "che-u01-p09",
+   "kind": "practice",
+   "topic": "Assertion and reason",
+   "bookBack": null,
+   "exams": [],
+   "q": "Assertion: Coke is used to get aluminium from alumina. Reason: Aluminium oxide is one of the more stable metal oxides.",
+   "options": [
+    {
+     "t": "The assertion is false, but the reason is true",
+     "why": "Alumina is very stable, and that is why coke is not used. Electrolysis is used instead."
+    },
+    {
+     "t": "Both are true, and the reason explains the assertion",
+     "why": "The reason actually argues against the assertion."
+    },
+    {
+     "t": "Both are true, but the reason does not explain the assertion",
+     "why": "The assertion itself is wrong."
+    },
+    {
+     "t": "Both are false",
+     "why": "The reason is correct."
+    }
+   ],
+   "trick": "Judge A and R separately first. Then look for the link."
+  },
+  {
+   "id": "che-u01-p10",
+   "kind": "practice",
+   "topic": "Flux and slag",
+   "bookBack": null,
+   "exams": [],
+   "q": "In copper smelting the unwanted FeO is basic. Which flux will turn it into a slag?",
+   "options": [
+    {
+     "t": "Silica, SiO_2",
+     "why": "An acidic flux is needed for a basic impurity: FeO + SiO_2 → FeSiO_3."
+    },
+    {
+     "t": "Lime, CaO",
+     "why": "Lime is basic, so it does not react with another basic oxide."
+    },
+    {
+     "t": "Sodium cyanide",
+     "why": "This is used to leach gold and silver."
+    },
+    {
+     "t": "Cryolite",
+     "why": "This belongs in the aluminium cell."
+    }
+   ],
+   "trick": "Opposites attract: basic impurity → acidic flux, and the reverse."
+  }
+ ]
+}
