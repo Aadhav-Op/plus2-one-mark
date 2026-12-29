@@ -1,0 +1,411 @@
+{
+ "subject": "computer-science",
+ "unit": 3,
+ "title": "Scoping",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u03-b01",
+   "kind": "book",
+   "topic": "Scope",
+   "bookBack": 1,
+   "exams": [],
+   "q": "A variable made inside one function cannot be seen by another. Which word describes the part of a program where a name can be seen?",
+   "options": [
+    {
+     "t": "Scope",
+     "why": "A name can be used only inside its scope."
+    },
+    {
+     "t": "Memory",
+     "why": "This is where values are stored."
+    },
+    {
+     "t": "Address",
+     "why": "This is a location in memory."
+    },
+    {
+     "t": "Syntax",
+     "why": "This is the set of grammar rules."
+    }
+   ],
+   "trick": "teleSCOPE: how far can the name be seen?"
+  },
+  {
+   "id": "csc-u03-b02",
+   "kind": "book",
+   "topic": "Mapping",
+   "bookBack": 2,
+   "exams": [
+    "Sep 2020",
+    "Aug 2021"
+   ],
+   "q": "When `age = 17` runs, the name `age` is tied to the object 17. What is this tying called?",
+   "options": [
+    {
+     "t": "Mapping",
+     "why": "Mapping links each name to one object."
+    },
+    {
+     "t": "Nesting",
+     "why": "This is placing one block inside another."
+    },
+    {
+     "t": "Slicing",
+     "why": "This is taking a part of a sequence."
+    },
+    {
+     "t": "Scoping",
+     "why": "This is about where the name can be seen."
+    }
+   ],
+   "trick": "A MAP links a name to a place."
+  },
+  {
+   "id": "csc-u03-b03",
+   "kind": "book",
+   "topic": "Mapping",
+   "bookBack": 3,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "In Python, `total ? 50` must tie the name total to the object 50. Which symbol replaces the question mark?",
+   "options": [
+    {
+     "t": "`=`",
+     "why": "One equals sign binds a name to an object. In the pseudo code of the book, `:=` is also used for this."
+    },
+    {
+     "t": "`==`",
+     "why": "This compares two values."
+    },
+    {
+     "t": "`!=`",
+     "why": "This checks that two values differ."
+    },
+    {
+     "t": "`=>`",
+     "why": "This is not an operator in Python."
+    }
+   ],
+   "trick": "One = ties, two == compare.",
+   "note": "The book-back question asks about programming languages in general. Its accepted answer is a single equals sign."
+  },
+  {
+   "id": "csc-u03-b04",
+   "kind": "book",
+   "topic": "Namespaces",
+   "bookBack": 4,
+   "exams": [
+    "May 2022",
+    "Jun 2023"
+   ],
+   "q": "Python keeps something like a table that holds each name and the object it stands for. What is such a container called?",
+   "options": [
+    {
+     "t": "A namespace",
+     "why": "It maps names of variables to objects."
+    },
+    {
+     "t": "A scope",
+     "why": "This is the region where a name can be used."
+    },
+    {
+     "t": "A slice",
+     "why": "This is a part of a sequence."
+    },
+    {
+     "t": "A cursor",
+     "why": "This is used with databases."
+    }
+   ],
+   "trick": "NAMEspace = a space full of NAMEs."
+  },
+  {
+   "id": "csc-u03-b05",
+   "kind": "book",
+   "topic": "Local scope",
+   "bookBack": 5,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "What does this program show about the variable `m`?",
+   "code": "def test():\n    m = 5\n    print(m)\ntest()",
+   "options": [
+    {
+     "t": "It has local scope, as it is made inside the current function",
+     "why": "Python looks here first. Outside `test`, the name m is unknown."
+    },
+    {
+     "t": "It has global scope, as it is printed",
+     "why": "Printing does not make a variable global."
+    },
+    {
+     "t": "It has built-in scope, as 5 is a number",
+     "why": "Built-in names are loaded by Python itself."
+    },
+    {
+     "t": "It has no scope",
+     "why": "Every name has a scope."
+    }
+   ],
+   "trick": "LOCAL = lives in this function only."
+  },
+  {
+   "id": "csc-u03-b06",
+   "kind": "book",
+   "topic": "Modular programming",
+   "bookBack": 6,
+   "exams": [],
+   "q": "A school app is split into parts for fees, marks and library, and each part is tested alone. What is this way of working called?",
+   "options": [
+    {
+     "t": "Modular programming",
+     "why": "A large program is divided into separate sub-programs."
+    },
+    {
+     "t": "Event-driven programming",
+     "why": "Here actions such as clicks decide the flow."
+    },
+    {
+     "t": "Machine-level programming",
+     "why": "This is about binary instructions."
+    },
+    {
+     "t": "Copy-and-paste programming",
+     "why": "This repeats code instead of dividing it."
+    }
+   ],
+   "trick": "MODULE = one Lego block."
+  },
+  {
+   "id": "csc-u03-b07",
+   "kind": "book",
+   "topic": "Access control",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2024",
+    "Jun 2026"
+   ],
+   "q": "Only teachers may open the marks folder, and students are refused. Which security technique sets these limits?",
+   "options": [
+    {
+     "t": "Access control",
+     "why": "It regulates who can view or use resources."
+    },
+    {
+     "t": "Compilation",
+     "why": "This translates a program."
+    },
+    {
+     "t": "Authentication",
+     "why": "This only proves who you are. Access control decides what you may use."
+    },
+    {
+     "t": "Encryption",
+     "why": "This scrambles data."
+    }
+   ],
+   "trick": "Authentication: “Who are you?” Access control: “What may you touch?”"
+  },
+  {
+   "id": "csc-u03-b08",
+   "kind": "book",
+   "topic": "Access specifiers",
+   "bookBack": 8,
+   "exams": [
+    "Mar 2020",
+    "Jun 2024"
+   ],
+   "q": "Which members of a class are hidden even from its sub-classes?",
+   "options": [
+    {
+     "t": "Private members",
+     "why": "No code outside the class itself may touch them."
+    },
+    {
+     "t": "Protected members",
+     "why": "Sub-classes can use these."
+    },
+    {
+     "t": "Public members",
+     "why": "Everyone can use these."
+    },
+    {
+     "t": "Inherited members",
+     "why": "These have come from a parent class."
+    }
+   ],
+   "trick": "PRIVATE diary: only you."
+  },
+  {
+   "id": "csc-u03-b09",
+   "kind": "book",
+   "topic": "Access specifiers",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2023",
+    "Mar 2026"
+   ],
+   "q": "A variable in a class can be read by any code that has the object. Which kind of member is it?",
+   "options": [
+    {
+     "t": "Public",
+     "why": "Public members are open to code outside the class."
+    },
+    {
+     "t": "Private",
+     "why": "Only the class itself can use these."
+    },
+    {
+     "t": "Protected",
+     "why": "Only the class and its sub-classes can use these."
+    },
+    {
+     "t": "Local",
+     "why": "This describes a variable inside a function."
+    }
+   ],
+   "trick": "PUBLIC park: anyone can enter."
+  },
+  {
+   "id": "csc-u03-b10",
+   "kind": "book",
+   "topic": "Access specifiers",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A parent class wants its child classes to use a member, but not the rest of the program. Which access level suits this?",
+   "options": [
+    {
+     "t": "Protected",
+     "why": "It is available in the class and its sub-classes."
+    },
+    {
+     "t": "Private",
+     "why": "Child classes could not use it."
+    },
+    {
+     "t": "Public",
+     "why": "The rest of the program could use it."
+    },
+    {
+     "t": "Global",
+     "why": "This is a scope, not an access level."
+    }
+   ],
+   "trick": "PROTECTED = family only."
+  },
+  {
+   "id": "csc-u03-x01",
+   "kind": "exam",
+   "topic": "LEGB rule",
+   "bookBack": null,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Python meets the name `x` inside an inner function. In which order does it search the scopes?",
+   "options": [
+    {
+     "t": "Local, Enclosed, Global, Built-in",
+     "why": "This is the LEGB rule. The search stops at the first match."
+    },
+    {
+     "t": "Built-in, Global, Enclosed, Local",
+     "why": "This is the reverse."
+    },
+    {
+     "t": "Local, Built-in, Enclosed, Global",
+     "why": "Built-in is always last."
+    },
+    {
+     "t": "Global, Local, Built-in, Enclosed",
+     "why": "The search starts from the innermost scope."
+    }
+   ],
+   "trick": "LEGB: “Let Every Good Boy” search from inside to outside."
+  },
+  {
+   "id": "csc-u03-p01",
+   "kind": "practice",
+   "topic": "Global scope",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "a = 1\ndef f():\n    a = 9\nf()\nprint(a)",
+   "options": [
+    {
+     "t": "1",
+     "why": "The a inside f is a different, local variable."
+    },
+    {
+     "t": "9",
+     "why": "This value lives only inside f."
+    },
+    {
+     "t": "10",
+     "why": "The two values are never added."
+    },
+    {
+     "t": "An error",
+     "why": "Both names are allowed."
+    }
+   ],
+   "trick": "Same name, different rooms."
+  },
+  {
+   "id": "csc-u03-p02",
+   "kind": "practice",
+   "topic": "Enclosed scope",
+   "bookBack": null,
+   "exams": [],
+   "q": "A function `inner` is written inside `outer`. For `inner`, what is the scope of variables made in `outer`?",
+   "options": [
+    {
+     "t": "Enclosed",
+     "why": "It is the E of LEGB."
+    },
+    {
+     "t": "Local",
+     "why": "Only names made in `inner` are local to it."
+    },
+    {
+     "t": "Global",
+     "why": "These are made outside all functions."
+    },
+    {
+     "t": "Built-in",
+     "why": "These come with Python."
+    }
+   ],
+   "trick": "The outer function ENCLOSES the inner one."
+  },
+  {
+   "id": "csc-u03-p03",
+   "kind": "practice",
+   "topic": "Life time",
+   "bookBack": null,
+   "exams": [],
+   "q": "How long does a local variable live?",
+   "options": [
+    {
+     "t": "While its function is running",
+     "why": "It is created at the call and removed at the return."
+    },
+    {
+     "t": "Until the computer is switched off",
+     "why": "Memory is freed long before that."
+    },
+    {
+     "t": "As long as the file exists",
+     "why": "A file on disk does not hold running variables."
+    },
+    {
+     "t": "For ever, once it is made",
+     "why": "Then memory would fill up."
+    }
+   ],
+   "trick": "LIFE of a local = one call."
+  }
+ ]
+}

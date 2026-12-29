@@ -1,0 +1,385 @@
+{
+ "subject": "computer-science",
+ "unit": 10,
+ "title": "Python Classes and Objects",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u10-b01",
+   "kind": "book",
+   "topic": "Object oriented programming",
+   "bookBack": 1,
+   "exams": [],
+   "q": "Which two ideas are the main features of an object oriented language?",
+   "options": [
+    {
+     "t": "Classes and objects",
+     "why": "A class is a template, and an object is one real example made from it."
+    },
+    {
+     "t": "Loops and branches",
+     "why": "These are control structures, found in most languages."
+    },
+    {
+     "t": "Files and folders",
+     "why": "These belong to the operating system."
+    },
+    {
+     "t": "Constructors and destructors",
+     "why": "These are special methods inside a class, not the main features."
+    }
+   ],
+   "trick": "Class = cookie cutter. Object = cookie."
+  },
+  {
+   "id": "csc-u10-b02",
+   "kind": "book",
+   "topic": "Methods",
+   "bookBack": 2,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "Inside `class Lamp`, the lines `def switch_on(self):` appear. What is a function that belongs to a class called?",
+   "options": [
+    {
+     "t": "A method",
+     "why": "It is defined inside a class and has self as its first parameter."
+    },
+    {
+     "t": "A module",
+     "why": "This is a file of Python code."
+    },
+    {
+     "t": "A section",
+     "why": "This is not a Python term."
+    },
+    {
+     "t": "A package",
+     "why": "This is a collection of modules."
+    }
+   ],
+   "trick": "METHOD = function with a home."
+  },
+  {
+   "id": "csc-u10-b03",
+   "kind": "book",
+   "topic": "Class members",
+   "bookBack": 3,
+   "exams": [
+    "Mar 2020",
+    "Jul 2022",
+    "Mar 2023",
+    "Mar 2025"
+   ],
+   "q": "`car` is an object with a variable `speed`. Which expression reads it?",
+   "options": [
+    {
+     "t": "`car.speed`",
+     "why": "The dot operator reaches the members of a class."
+    },
+    {
+     "t": "`car#speed`",
+     "why": "# starts a comment."
+    },
+    {
+     "t": "`car%speed`",
+     "why": "% is for remainders."
+    },
+    {
+     "t": "`car&speed`",
+     "why": "& is for bits and for sets."
+    }
+   ],
+   "trick": "The dot is a door into the object."
+  },
+  {
+   "id": "csc-u10-b04",
+   "kind": "book",
+   "topic": "Constructors",
+   "bookBack": 4,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "class Shop:\n    def __init__(self):\n        print(\"Open\")\na = Shop()\nb = Shop()",
+   "options": [
+    {
+     "t": "Open, two times",
+     "why": "`__init__` runs by itself each time an object is made."
+    },
+    {
+     "t": "Open, once",
+     "why": "Two objects are made."
+    },
+    {
+     "t": "Nothing, as __init__ is never called",
+     "why": "Python calls it automatically."
+    },
+    {
+     "t": "An error, as Shop has no name",
+     "why": "The class is correct."
+    }
+   ],
+   "trick": "INIT = INITial setup, runs on its own."
+  },
+  {
+   "id": "csc-u10-b05",
+   "kind": "book",
+   "topic": "Private variables",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2024",
+    "Jun 2025"
+   ],
+   "q": "A class must hide its variable `pin` from outside code. How should the name be written?",
+   "options": [
+    {
+     "t": "`__pin`",
+     "why": "Two underscores at the start make a class variable private."
+    },
+    {
+     "t": "`pin__`",
+     "why": "The underscores must come before the name."
+    },
+    {
+     "t": "`**pin`",
+     "why": "This is not a valid name."
+    },
+    {
+     "t": "`##pin`",
+     "why": "This becomes a comment."
+    }
+   ],
+   "trick": "Two underscores in front = two locks on the door."
+  },
+  {
+   "id": "csc-u10-b06",
+   "kind": "book",
+   "topic": "Destructors",
+   "bookBack": 6,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "What is printed?",
+   "code": "class Bulb:\n    def __del__(self):\n        print(\"Off\")\nx = Bulb()\ndel x",
+   "options": [
+    {
+     "t": "Off",
+     "why": "`__del__` is the destructor. It runs when the object is removed."
+    },
+    {
+     "t": "Nothing",
+     "why": "Deleting the only name removes the object, so the destructor runs."
+    },
+    {
+     "t": "x",
+     "why": "The name is not printed."
+    },
+    {
+     "t": "An error",
+     "why": "The class and `del` are both correct."
+    }
+   ],
+   "trick": "DEL = DELete = destructor."
+  },
+  {
+   "id": "csc-u10-b07",
+   "kind": "book",
+   "topic": "Defining a class",
+   "bookBack": 7,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Which header line begins a class correctly?",
+   "options": [
+    {
+     "t": "`class Bus:`",
+     "why": "The keyword, the name and a colon."
+    },
+    {
+     "t": "`class Bus`",
+     "why": "The colon is missing."
+    },
+    {
+     "t": "`class = Bus`",
+     "why": "class is a keyword, so it cannot be given a value."
+    },
+    {
+     "t": "`Bus class:`",
+     "why": "The keyword must come first."
+    }
+   ],
+   "trick": "class + Name + colon, just like def."
+  },
+  {
+   "id": "csc-u10-b08",
+   "kind": "book",
+   "topic": "The self parameter",
+   "bookBack": 8,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "class Pet:\n    def __init__(self, kind):\n        self.kind = kind\n        print(\"I am a\", self.kind)\np = Pet(\"cat\")",
+   "options": [
+    {
+     "t": "I am a cat",
+     "why": "The value \"cat\" goes to `kind` and is stored in the object. `self` is filled by Python."
+    },
+    {
+     "t": "I am a kind",
+     "why": "`self.kind` is a variable, not text."
+    },
+    {
+     "t": "I am a self",
+     "why": "self stands for the object and is not printed."
+    },
+    {
+     "t": "An error, as self has no value",
+     "why": "Python passes the object as self."
+    }
+   ],
+   "trick": "Do not count self when you pass arguments."
+  },
+  {
+   "id": "csc-u10-b09",
+   "kind": "book",
+   "topic": "Private variables",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "`class Bank` has `self.total`, `self.__key` and `self.name`. Which one gives an error if outside code tries to read it by that name?",
+   "options": [
+    {
+     "t": "`__key`",
+     "why": "It is private because of the two underscores."
+    },
+    {
+     "t": "`total`",
+     "why": "It is public."
+    },
+    {
+     "t": "`name`",
+     "why": "It is public."
+    },
+    {
+     "t": "All three",
+     "why": "Two of them are public."
+    }
+   ],
+   "trick": "No underscore = public."
+  },
+  {
+   "id": "csc-u10-b10",
+   "kind": "book",
+   "topic": "Objects",
+   "bookBack": 10,
+   "exams": [
+    "Aug 2021",
+    "Jun 2023",
+    "Mar 2024"
+   ],
+   "q": "The statement `s1 = Student()` makes one real student from the class. What is this process called?",
+   "options": [
+    {
+     "t": "Instantiation",
+     "why": "An object is an instance of its class."
+    },
+    {
+     "t": "Declaration",
+     "why": "This is only announcing a name."
+    },
+    {
+     "t": "Destruction",
+     "why": "This removes an object."
+    },
+    {
+     "t": "Compilation",
+     "why": "This translates code."
+    }
+   ],
+   "trick": "INSTANtiation gives an INSTANce."
+  },
+  {
+   "id": "csc-u10-p01",
+   "kind": "practice",
+   "topic": "Class variables",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "class Ticket:\n    sold = 0\n    def __init__(self):\n        Ticket.sold += 1\nTicket()\nTicket()\nTicket()\nprint(Ticket.sold)",
+   "options": [
+    {
+     "t": "3",
+     "why": "`sold` belongs to the class, so all objects share it."
+    },
+    {
+     "t": "1",
+     "why": "This would be so if each object had its own copy."
+    },
+    {
+     "t": "0",
+     "why": "The constructor adds 1 each time."
+    },
+    {
+     "t": "An error, as no name is given to the objects",
+     "why": "Objects can be made without names."
+    }
+   ],
+   "trick": "Class variable = one board for the whole class."
+  },
+  {
+   "id": "csc-u10-p02",
+   "kind": "practice",
+   "topic": "Methods",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "class Box:\n    def __init__(self, l, b):\n        self.l = l\n        self.b = b\n    def area(self):\n        return self.l * self.b\nprint(Box(4, 6).area())",
+   "options": [
+    {
+     "t": "24",
+     "why": "The object keeps 4 and 6, and the method multiplies them."
+    },
+    {
+     "t": "10",
+     "why": "The method multiplies. It does not add."
+    },
+    {
+     "t": "46",
+     "why": "The numbers are not joined."
+    },
+    {
+     "t": "An error, as area() has no arguments",
+     "why": "Only self is needed, and Python gives it."
+    }
+   ],
+   "trick": "self carries the data to every method."
+  },
+  {
+   "id": "csc-u10-p03",
+   "kind": "practice",
+   "topic": "The self parameter",
+   "bookBack": null,
+   "exams": [],
+   "q": "A method of a class is written as `def show():` and then called as `obj.show()`. What happens?",
+   "options": [
+    {
+     "t": "An error, because `self` is missing",
+     "why": "Python always sends the object as the first argument."
+    },
+    {
+     "t": "It works as usual",
+     "why": "The method has no place to receive the object."
+    },
+    {
+     "t": "It becomes private",
+     "why": "Only underscores do that."
+    },
+    {
+     "t": "It runs twice",
+     "why": "No such thing happens."
+    }
+   ],
+   "trick": "First parameter of every method: self."
+  }
+ ]
+}

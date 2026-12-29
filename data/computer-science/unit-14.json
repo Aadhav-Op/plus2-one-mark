@@ -1,0 +1,378 @@
+{
+ "subject": "computer-science",
+ "unit": 14,
+ "title": "Importing C++ Programs in Python",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u14-b01",
+   "kind": "book",
+   "topic": "Scripting languages",
+   "bookBack": 1,
+   "exams": [
+    "Sep 2020",
+    "Jun 2026"
+   ],
+   "q": "Three of these are scripting languages that give instructions to a program. Which one only marks up a web page?",
+   "options": [
+    {
+     "t": "HTML",
+     "why": "It describes how a page is laid out. It is a markup language."
+    },
+    {
+     "t": "Python",
+     "why": "It is a scripting language."
+    },
+    {
+     "t": "Ruby",
+     "why": "It is a scripting language."
+    },
+    {
+     "t": "JavaScript",
+     "why": "It is a scripting language."
+    }
+   ],
+   "trick": "HTML: the ML = Markup Language."
+  },
+  {
+   "id": "csc-u14-b02",
+   "kind": "book",
+   "topic": "Wrapping",
+   "bookBack": 2,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "A fast C++ program is given a Python “cover” so that Python can run it. What is this called?",
+   "options": [
+    {
+     "t": "Wrapping",
+     "why": "It means making a Python interface for a C++ program."
+    },
+    {
+     "t": "Slicing",
+     "why": "This takes a part of a sequence."
+    },
+    {
+     "t": "Sorting",
+     "why": "This puts items in order."
+    },
+    {
+     "t": "Indexing",
+     "why": "This reaches an item by its position."
+    }
+   ],
+   "trick": "WRAP the C++ gift in Python paper."
+  },
+  {
+   "id": "csc-u14-b03",
+   "kind": "book",
+   "topic": "API",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Your weather app asks another program for data through a fixed set of calls. This set is called an API. What does the I stand for?",
+   "options": [
+    {
+     "t": "Interface",
+     "why": "The full form is Application Programming Interface."
+    },
+    {
+     "t": "Interpreter",
+     "why": "This runs code line by line."
+    },
+    {
+     "t": "Instruction",
+     "why": "This is not the word used."
+    },
+    {
+     "t": "Internet",
+     "why": "Many APIs use the internet, but it is not in the name."
+    }
+   ],
+   "trick": "API = the counter where programs talk to each other."
+  },
+  {
+   "id": "csc-u14-b04",
+   "kind": "book",
+   "topic": "Interfacing tools",
+   "bookBack": 4,
+   "exams": [
+    "Mar 2020",
+    "May 2022",
+    "Jun 2025",
+    "Mar 2026"
+   ],
+   "q": "Several tools link Python with other languages. Which one is a framework made to connect C++ with Python?",
+   "options": [
+    {
+     "t": "Boost.Python",
+     "why": "It lets classes and functions of C++ be used in Python."
+    },
+    {
+     "t": "Pygame",
+     "why": "This is for making games."
+    },
+    {
+     "t": "Matplotlib",
+     "why": "This is for drawing charts."
+    },
+    {
+     "t": "SQLite",
+     "why": "This is a database."
+    }
+   ],
+   "trick": "BOOST Python with the speed of C++.",
+   "note": "In the exam, SWIG, Cython and Ctypes come as the other options. SWIG links C and C++, Cython is a Python-like language, and Ctypes is for C."
+  },
+  {
+   "id": "csc-u14-b05",
+   "kind": "book",
+   "topic": "Modular programming",
+   "bookBack": 5,
+   "exams": [],
+   "q": "A large job is cut into files that are written and tested alone and then joined. Which design technique is this?",
+   "options": [
+    {
+     "t": "Modular programming",
+     "why": "Each part of the code is separate and can be reused."
+    },
+    {
+     "t": "Machine programming",
+     "why": "This uses only 0s and 1s."
+    },
+    {
+     "t": "Random programming",
+     "why": "No such technique exists."
+    },
+    {
+     "t": "Linear programming",
+     "why": "This is a method in mathematics."
+    }
+   ],
+   "trick": "Big job → small MODULES."
+  },
+  {
+   "id": "csc-u14-b06",
+   "kind": "book",
+   "topic": "Python modules",
+   "bookBack": 6,
+   "exams": [
+    "Aug 2021",
+    "Jun 2023",
+    "Mar 2025"
+   ],
+   "q": "A Python program must run a Windows command, as in `____.system(\"dir\")`. Which module fills the blank?",
+   "options": [
+    {
+     "t": "`os`",
+     "why": "It lets a program use the functions of the operating system."
+    },
+    {
+     "t": "`sys`",
+     "why": "This gives access to things such as `sys.argv`."
+    },
+    {
+     "t": "`math`",
+     "why": "This has functions such as sqrt."
+    },
+    {
+     "t": "`csv`",
+     "why": "This works with CSV files."
+    }
+   ],
+   "trick": "OS = Operating System."
+  },
+  {
+   "id": "csc-u14-b07",
+   "kind": "book",
+   "topic": "The getopt module",
+   "bookBack": 7,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "`opts, args = getopt.getopt(argv, \"i:\")` splits the command line. If every item was an option and nothing is left over, which variable is empty?",
+   "options": [
+    {
+     "t": "`args`",
+     "why": "It holds what is left after the options have been taken out."
+    },
+    {
+     "t": "`opts`",
+     "why": "It holds the options that were found."
+    },
+    {
+     "t": "`argv`",
+     "why": "It holds the words typed on the command line."
+    },
+    {
+     "t": "`ifile`",
+     "why": "This is used in the program to store the file name."
+    }
+   ],
+   "trick": "OPTS = options found. ARGS = leftovers."
+  },
+  {
+   "id": "csc-u14-b08",
+   "kind": "book",
+   "topic": "Running main",
+   "bookBack": 8,
+   "exams": [],
+   "q": "In the lines below, which part actually calls a function?",
+   "code": "def start(names):\n    print(len(names))\nif __name__ == '__main__':\n    start([\"a\", \"b\"])",
+   "options": [
+    {
+     "t": "`start([\"a\", \"b\"])`",
+     "why": "A call has the function name followed by its arguments in brackets."
+    },
+    {
+     "t": "`def start(names):`",
+     "why": "This defines the function."
+    },
+    {
+     "t": "`__name__`",
+     "why": "This is a variable."
+    },
+    {
+     "t": "`'__main__'`",
+     "why": "This is a string."
+    }
+   ],
+   "trick": "A call = name + ( ) and no def."
+  },
+  {
+   "id": "csc-u14-b09",
+   "kind": "book",
+   "topic": "Uses of Python",
+   "bookBack": 9,
+   "exams": [],
+   "q": "One language is used to analyse exam marks, edit photographs, process text and study data from telescopes. Which one is it?",
+   "options": [
+    {
+     "t": "Python",
+     "why": "Its many libraries cover all of these jobs."
+    },
+    {
+     "t": "HTML",
+     "why": "It only describes web pages."
+    },
+    {
+     "t": "SQL",
+     "why": "It is only for databases."
+    },
+    {
+     "t": "CSS",
+     "why": "It only styles web pages."
+    }
+   ],
+   "trick": "Python: one snake, many tricks."
+  },
+  {
+   "id": "csc-u14-b10",
+   "kind": "book",
+   "topic": "The __name__ variable",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A file `calc.py` is imported by another program. What does the variable `__name__` inside calc.py hold at that time?",
+   "options": [
+    {
+     "t": "`calc`, taken from the file name",
+     "why": "If calc.py is run directly, it holds `__main__` instead."
+    },
+    {
+     "t": "The name of the user",
+     "why": "Python does not store this here."
+    },
+    {
+     "t": "The name of a C++ file",
+     "why": "`__name__` belongs to the Python module."
+    },
+    {
+     "t": "The name of the os module",
+     "why": "Each module has its own `__name__`."
+    }
+   ],
+   "trick": "__name__ = the file's name badge."
+  },
+  {
+   "id": "csc-u14-p01",
+   "kind": "practice",
+   "topic": "Command line arguments",
+   "bookBack": null,
+   "exams": [],
+   "q": "You type `python run.py data.cpp`. What is in `sys.argv[0]`?",
+   "options": [
+    {
+     "t": "`run.py`",
+     "why": "Index 0 is always the script that is running."
+    },
+    {
+     "t": "`python`",
+     "why": "This word is not kept in sys.argv."
+    },
+    {
+     "t": "`data.cpp`",
+     "why": "This is `sys.argv[1]`."
+    },
+    {
+     "t": "Nothing",
+     "why": "The list always has the program name."
+    }
+   ],
+   "trick": "argv[0] = the script itself."
+  },
+  {
+   "id": "csc-u14-p02",
+   "kind": "practice",
+   "topic": "Compiling C++",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which tool is used in the book to turn a .cpp file into an .exe file before Python runs it?",
+   "options": [
+    {
+     "t": "g++",
+     "why": "It is the GNU compiler for C++, and comes with MinGW."
+    },
+    {
+     "t": "pip",
+     "why": "This installs Python packages."
+    },
+    {
+     "t": "IDLE",
+     "why": "This is an editor for Python."
+    },
+    {
+     "t": "SQLite",
+     "why": "This is a database."
+    }
+   ],
+   "trick": "g++ for C++."
+  },
+  {
+   "id": "csc-u14-p03",
+   "kind": "practice",
+   "topic": "Languages",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is a common difference between a scripting language and C++?",
+   "options": [
+    {
+     "t": "A script is interpreted, while C++ is compiled",
+     "why": "C++ is turned into machine code before it runs."
+    },
+    {
+     "t": "A script is compiled, while C++ is interpreted",
+     "why": "These are swapped."
+    },
+    {
+     "t": "A script can never use functions",
+     "why": "It can."
+    },
+    {
+     "t": "C++ cannot use loops",
+     "why": "It can."
+    }
+   ],
+   "trick": "SCRIPT is read line by line, like an actor's script."
+  }
+ ]
+}

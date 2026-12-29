@@ -1,0 +1,500 @@
+{
+ "subject": "computer-science",
+ "unit": 5,
+ "title": "Python: Variables and Operators",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u05-b01",
+   "kind": "book",
+   "topic": "About Python",
+   "bookBack": 1,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "A Dutch programmer released a new language in 1991 and named it after a comedy show, not a snake. Who was he?",
+   "options": [
+    {
+     "t": "Guido van Rossum",
+     "why": "He created Python at CWI in the Netherlands."
+    },
+    {
+     "t": "Dennis Ritchie",
+     "why": "He created the C language."
+    },
+    {
+     "t": "James Gosling",
+     "why": "He is known for Java."
+    },
+    {
+     "t": "Bjarne Stroustrup",
+     "why": "He created C++."
+    }
+   ],
+   "trick": "GUIDO is the GUIDe of Python."
+  },
+  {
+   "id": "csc-u05-b02",
+   "kind": "book",
+   "topic": "Interactive mode",
+   "bookBack": 2,
+   "exams": [],
+   "q": "You open IDLE and see a small mark waiting at the left of the line. What does `>>>` tell you?",
+   "options": [
+    {
+     "t": "Python is ready to take an instruction",
+     "why": "It is the prompt of the interactive mode."
+    },
+    {
+     "t": "The last line had an error",
+     "why": "Errors are shown as red messages."
+    },
+    {
+     "t": "The program has finished for ever",
+     "why": "You can type more at once."
+    },
+    {
+     "t": "A comment must follow",
+     "why": "Comments begin with #."
+    }
+   ],
+   "trick": ">>> = “go on, go on, go on”."
+  },
+  {
+   "id": "csc-u05-b03",
+   "kind": "book",
+   "topic": "Script mode",
+   "bookBack": 3,
+   "exams": [
+    "Jul 2022",
+    "Jun 2023"
+   ],
+   "q": "In IDLE you want a fresh window to type a new program. Which keys open it?",
+   "options": [
+    {
+     "t": "Ctrl + N",
+     "why": "N stands for New. You can also use File, then New File."
+    },
+    {
+     "t": "Ctrl + S",
+     "why": "This saves the file."
+    },
+    {
+     "t": "Ctrl + O",
+     "why": "This opens an old file."
+    },
+    {
+     "t": "Ctrl + Z",
+     "why": "This undoes the last change."
+    }
+   ],
+   "trick": "N = New."
+  },
+  {
+   "id": "csc-u05-b04",
+   "kind": "book",
+   "topic": "Comments",
+   "bookBack": 4,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "You want to leave a note for yourself in a program, and Python must skip it. What should the line begin with?",
+   "options": [
+    {
+     "t": "`#`",
+     "why": "Everything after it on that line is ignored."
+    },
+    {
+     "t": "`//`",
+     "why": "This starts a comment in C++, but it is floor division in Python."
+    },
+    {
+     "t": "`--`",
+     "why": "This starts a comment in SQL."
+    },
+    {
+     "t": "`!`",
+     "why": "This does not start a comment."
+    }
+   ],
+   "trick": "Hash = hush: Python stays silent about it."
+  },
+  {
+   "id": "csc-u05-b05",
+   "kind": "book",
+   "topic": "The print function",
+   "bookBack": 5,
+   "exams": [
+    "Jul 2022",
+    "Jun 2025"
+   ],
+   "q": "What must stand between the two items so that they appear on one line?",
+   "code": "print(\"Total\" ? 250)",
+   "options": [
+    {
+     "t": "A comma `,`",
+     "why": "It separates items in print and also puts a space between them."
+    },
+    {
+     "t": "A semicolon `;`",
+     "why": "This separates statements, so here it causes an error."
+    },
+    {
+     "t": "A colon `:`",
+     "why": "This starts a block, so here it causes an error."
+    },
+    {
+     "t": "A full stop `.`",
+     "why": "This reaches members of an object, so here it causes an error."
+    }
+   ],
+   "trick": "Comma = and then this."
+  },
+  {
+   "id": "csc-u05-b06",
+   "kind": "book",
+   "topic": "Tokens",
+   "bookBack": 6,
+   "exams": [],
+   "q": "Python breaks every line into tokens. Which of these is a program that reads tokens, and not a token itself?",
+   "options": [
+    {
+     "t": "The interpreter",
+     "why": "It is the software that runs the code."
+    },
+    {
+     "t": "An identifier such as `marks`",
+     "why": "This is a token."
+    },
+    {
+     "t": "An operator such as `*`",
+     "why": "This is a token."
+    },
+    {
+     "t": "A keyword such as `if`",
+     "why": "This is a token."
+    }
+   ],
+   "trick": "Tokens: Keywords, Identifiers, Operators, Delimiters, Literals (KIDOL)."
+  },
+  {
+   "id": "csc-u05-b07",
+   "kind": "book",
+   "topic": "Keywords",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Which word may be used as a variable name because it is not reserved by Python?",
+   "options": [
+    {
+     "t": "`value`",
+     "why": "It has no special meaning, so it is free to use. The word `operators` is also free."
+    },
+    {
+     "t": "`while`",
+     "why": "It is a keyword for loops."
+    },
+    {
+     "t": "`break`",
+     "why": "It is a keyword that ends a loop."
+    },
+    {
+     "t": "`continue`",
+     "why": "It is a keyword that skips to the next turn."
+    }
+   ],
+   "trick": "If IDLE colours the word, it is reserved."
+  },
+  {
+   "id": "csc-u05-b08",
+   "kind": "book",
+   "topic": "Operators",
+   "bookBack": 8,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "`marks >= 35` gives True or False. To which group does `>=` belong?",
+   "options": [
+    {
+     "t": "Relational",
+     "why": "These compare two values, so they are also called comparative operators."
+    },
+    {
+     "t": "Arithmetic",
+     "why": "These calculate, such as + and %."
+    },
+    {
+     "t": "Logical",
+     "why": "These join conditions, such as and, or, not."
+    },
+    {
+     "t": "Assignment",
+     "why": "These store values, such as =."
+    }
+   ],
+   "trick": "RELATional = how two values RELATE."
+  },
+  {
+   "id": "csc-u05-b09",
+   "kind": "book",
+   "topic": "Operators",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Three of these join or reverse conditions. Which one stores a value instead?",
+   "options": [
+    {
+     "t": "`=`",
+     "why": "It is an assignment operator."
+    },
+    {
+     "t": "`and`",
+     "why": "It is logical. Both conditions must be true."
+    },
+    {
+     "t": "`or`",
+     "why": "It is logical. One true condition is enough."
+    },
+    {
+     "t": "`not`",
+     "why": "It is logical. It reverses a condition."
+    }
+   ],
+   "trick": "Logical = only three words: and, or, not."
+  },
+  {
+   "id": "csc-u05-b10",
+   "kind": "book",
+   "topic": "Operators",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "Which kind of operator chooses between two values in a single line, as below?",
+   "code": "age = 20\nx = \"adult\" if age >= 18 else \"minor\"\nprint(x)",
+   "options": [
+    {
+     "t": "Ternary",
+     "why": "It has three parts: a value, a condition and another value. It is also called the conditional operator."
+    },
+    {
+     "t": "Relational",
+     "why": "The >= inside is relational, but it does not make the choice."
+    },
+    {
+     "t": "Logical",
+     "why": "No and, or or not is used."
+    },
+    {
+     "t": "Assignment",
+     "why": "The = only stores the result."
+    }
+   ],
+   "trick": "TERnary = THREE parts."
+  },
+  {
+   "id": "csc-u05-x01",
+   "kind": "exam",
+   "topic": "IDLE",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020",
+    "Jun 2026"
+   ],
+   "q": "What does the L in IDLE stand for, in Integrated Development ... Environment?",
+   "options": [
+    {
+     "t": "Learning",
+     "why": "IDLE is the Integrated Development Learning Environment that comes with Python."
+    },
+    {
+     "t": "Language",
+     "why": "This sounds likely, but it is not the word used."
+    },
+    {
+     "t": "Linked",
+     "why": "This has been used as a wrong option in the exam."
+    },
+    {
+     "t": "Logical",
+     "why": "This is a kind of operator."
+    }
+   ],
+   "trick": "IDLE is where you LEARN Python."
+  },
+  {
+   "id": "csc-u05-x02",
+   "kind": "exam",
+   "topic": "Script mode",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020",
+    "Mar 2024",
+    "Mar 2026"
+   ],
+   "q": "Your program is typed and saved in the IDLE editor. Which single key runs it?",
+   "options": [
+    {
+     "t": "F5",
+     "why": "It does the same as Run, then Run Module."
+    },
+    {
+     "t": "F1",
+     "why": "This usually opens help."
+    },
+    {
+     "t": "F2",
+     "why": "This does not run a script in IDLE."
+    },
+    {
+     "t": "F12",
+     "why": "This does not run a script in IDLE."
+    }
+   ],
+   "trick": "High FIVE, the program is alive."
+  },
+  {
+   "id": "csc-u05-x03",
+   "kind": "exam",
+   "topic": "Identifiers",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "Which one can be used as a variable name in Python?",
+   "options": [
+    {
+     "t": "`_total2`",
+     "why": "A name may begin with a letter or underscore, followed by letters, digits or underscores."
+    },
+    {
+     "t": "`2total`",
+     "why": "A name cannot begin with a digit."
+    },
+    {
+     "t": "`total$`",
+     "why": "Symbols such as $, % and @ are not allowed."
+    },
+    {
+     "t": "`total mark`",
+     "why": "A space is not allowed."
+    }
+   ],
+   "trick": "Letters, digits, underscore. Never start with a digit."
+  },
+  {
+   "id": "csc-u05-x04",
+   "kind": "exam",
+   "topic": "Ternary operator",
+   "bookBack": null,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "What is printed?",
+   "code": "n = 7\nr = \"yes\" if n % 2 == 0 else \"no\"\nprint(r)",
+   "options": [
+    {
+     "t": "no",
+     "why": "7 % 2 is 1, so the condition is false and the value after `else` is used."
+    },
+    {
+     "t": "yes",
+     "why": "This is used only when n is even."
+    },
+    {
+     "t": "1",
+     "why": "This is the remainder, which is not stored in r."
+    },
+    {
+     "t": "Nothing is printed",
+     "why": "`r` always gets one of the two values."
+    }
+   ],
+   "trick": "Value-if-true IF condition ELSE value-if-false.",
+   "note": "A question like this came in March 2026. The official key accepted both “even” and “error”, because the printed code did not give a value to the variable. Check that every variable has a value."
+  },
+  {
+   "id": "csc-u05-p01",
+   "kind": "practice",
+   "topic": "Operators",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "print(17 // 5, 17 % 5)",
+   "options": [
+    {
+     "t": "3 2",
+     "why": "Floor division gives the whole number of times, and % gives the remainder."
+    },
+    {
+     "t": "3.4 2",
+     "why": "3.4 would come from a single /."
+    },
+    {
+     "t": "2 3",
+     "why": "These are swapped."
+    },
+    {
+     "t": "3 0",
+     "why": "5 × 3 is 15, so 2 is left over."
+    }
+   ],
+   "trick": "// = how many full times, % = what is left."
+  },
+  {
+   "id": "csc-u05-p02",
+   "kind": "practice",
+   "topic": "The input function",
+   "bookBack": null,
+   "exams": [],
+   "q": "A user types 25. What is the type of `x` after `x = input(\"Age: \")`?",
+   "options": [
+    {
+     "t": "A string",
+     "why": "input() always returns text. Use int() to change it to a number."
+    },
+    {
+     "t": "An integer",
+     "why": "This needs `int(input())`."
+    },
+    {
+     "t": "A float",
+     "why": "This needs `float(input())`."
+    },
+    {
+     "t": "A list",
+     "why": "No list is made."
+    }
+   ],
+   "trick": "input = text, always."
+  },
+  {
+   "id": "csc-u05-p03",
+   "kind": "practice",
+   "topic": "Literals",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which one is an escape sequence that starts a new line inside a string?",
+   "options": [
+    {
+     "t": "`\\n`",
+     "why": "The letter n stands for new line."
+    },
+    {
+     "t": "`\\t`",
+     "why": "This makes a tab space."
+    },
+    {
+     "t": "`/n`",
+     "why": "The slash leans the wrong way."
+    },
+    {
+     "t": "`#n`",
+     "why": "This starts a comment."
+    }
+   ],
+   "trick": "\\n = New line, \\t = Tab."
+  }
+ ]
+}

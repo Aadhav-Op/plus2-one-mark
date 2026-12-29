@@ -3,6 +3,12 @@
   {
    "id": "chemistry",
    "title": "Chemistry",
+   "code": "che",
+   "unitWord": "Unit",
+   "examDate": "2027-03-12",
+   "format": "science",
+   "count": 443,
+   "exams": "data/chemistry/exams.json",
    "units": [
     {
      "n": 1,
@@ -79,17 +85,104 @@
      "title": "Chemistry in Everyday Life",
      "file": "data/chemistry/unit-15.json"
     }
+   ],
+   "originals": "data/chemistry/originals.json"
+  },
+  {
+   "id": "computer-science",
+   "title": "Computer Science",
+   "code": "csc",
+   "unitWord": "Chapter",
+   "examDate": "2027-03-15",
+   "format": "code",
+   "count": 226,
+   "exams": "data/computer-science/exams.json",
+   "units": [
+    {
+     "n": 1,
+     "title": "Function",
+     "file": "data/computer-science/unit-01.json"
+    },
+    {
+     "n": 2,
+     "title": "Data Abstraction",
+     "file": "data/computer-science/unit-02.json"
+    },
+    {
+     "n": 3,
+     "title": "Scoping",
+     "file": "data/computer-science/unit-03.json"
+    },
+    {
+     "n": 4,
+     "title": "Algorithmic Strategies",
+     "file": "data/computer-science/unit-04.json"
+    },
+    {
+     "n": 5,
+     "title": "Python: Variables and Operators",
+     "file": "data/computer-science/unit-05.json"
+    },
+    {
+     "n": 6,
+     "title": "Control Structures",
+     "file": "data/computer-science/unit-06.json"
+    },
+    {
+     "n": 7,
+     "title": "Python Functions",
+     "file": "data/computer-science/unit-07.json"
+    },
+    {
+     "n": 8,
+     "title": "Strings and String Manipulation",
+     "file": "data/computer-science/unit-08.json"
+    },
+    {
+     "n": 9,
+     "title": "Lists, Tuples, Sets and Dictionary",
+     "file": "data/computer-science/unit-09.json"
+    },
+    {
+     "n": 10,
+     "title": "Python Classes and Objects",
+     "file": "data/computer-science/unit-10.json"
+    },
+    {
+     "n": 11,
+     "title": "Database Concepts",
+     "file": "data/computer-science/unit-11.json"
+    },
+    {
+     "n": 12,
+     "title": "Structured Query Language (SQL)",
+     "file": "data/computer-science/unit-12.json"
+    },
+    {
+     "n": 13,
+     "title": "Python and CSV Files",
+     "file": "data/computer-science/unit-13.json"
+    },
+    {
+     "n": 14,
+     "title": "Importing C++ Programs in Python",
+     "file": "data/computer-science/unit-14.json"
+    },
+    {
+     "n": 15,
+     "title": "Data Manipulation Through SQL",
+     "file": "data/computer-science/unit-15.json"
+    },
+    {
+     "n": 16,
+     "title": "Data Visualization Using Pyplot",
+     "file": "data/computer-science/unit-16.json"
+    }
    ]
-  },
-  {
-   "id": "physics",
-   "title": "Physics",
-   "units": []
-  },
-  {
-   "id": "maths",
-   "title": "Maths",
-   "units": []
   }
+ ],
+ "coming": [
+  "Physics",
+  "Maths"
  ]
 }

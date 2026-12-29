@@ -1,0 +1,446 @@
+{
+ "subject": "computer-science",
+ "unit": 8,
+ "title": "Strings and String Manipulation",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u08-b01",
+   "kind": "book",
+   "topic": "String slicing",
+   "bookBack": 1,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "What is printed?",
+   "code": "w = \"Trichy\"\nprint(w[::-1])",
+   "options": [
+    {
+     "t": "yhcirT",
+     "why": "A step of −1 reads the string from the end to the start."
+    },
+    {
+     "t": "Trichy",
+     "why": "This is `w[::1]`."
+    },
+    {
+     "t": "yhcirt",
+     "why": "Slicing does not change capitals."
+    },
+    {
+     "t": "y",
+     "why": "This is `w[-1]`."
+    }
+   ],
+   "trick": "[::-1] = walk backwards. Keep each letter's case."
+  },
+  {
+   "id": "csc-u08-b02",
+   "kind": "book",
+   "topic": "Strings are immutable",
+   "bookBack": 2,
+   "exams": [
+    "Mar 2020",
+    "May 2022"
+   ],
+   "q": "What happens here?",
+   "code": "s = \"cat\"\ns[0] = \"b\"",
+   "options": [
+    {
+     "t": "A TypeError",
+     "why": "Characters of a string cannot be changed one by one."
+    },
+    {
+     "t": "s becomes \"bat\"",
+     "why": "You must make a new string, such as `\"b\" + s[1:]`."
+    },
+    {
+     "t": "s becomes \"bcat\"",
+     "why": "Assignment never inserts."
+    },
+    {
+     "t": "s becomes \"b\"",
+     "why": "Only a full assignment `s = \"b\"` would do this."
+    }
+   ],
+   "trick": "A string is carved in stone. In March 2020 this same idea was printed with no “error” option."
+  },
+  {
+   "id": "csc-u08-b03",
+   "kind": "book",
+   "topic": "String operators",
+   "bookBack": 3,
+   "exams": [
+    "Mar 2023",
+    "Jun 2024",
+    "Mar 2026"
+   ],
+   "q": "What is printed?",
+   "code": "print(\"Sem\" + \"macheer\")",
+   "options": [
+    {
+     "t": "Semmacheer",
+     "why": "+ joins strings end to end. This is concatenation."
+    },
+    {
+     "t": "Sem macheer",
+     "why": "+ does not add a space."
+    },
+    {
+     "t": "Sem+macheer",
+     "why": "The sign is an operator, not text."
+    },
+    {
+     "t": "An error",
+     "why": "Two strings can be added."
+    }
+   ],
+   "trick": "+ glues, * repeats."
+  },
+  {
+   "id": "csc-u08-b04",
+   "kind": "book",
+   "topic": "Multi-line strings",
+   "bookBack": 4,
+   "exams": [],
+   "q": "A poem of four lines must be kept in one string with its line breaks. How should it be written?",
+   "options": [
+    {
+     "t": "Inside triple quotes",
+     "why": "`'''` or `\"\"\"` lets a string run over many lines."
+    },
+    {
+     "t": "Inside single quotes",
+     "why": "The string must end on the same line."
+    },
+    {
+     "t": "Inside brackets only",
+     "why": "Brackets alone do not make a string."
+    },
+    {
+     "t": "After a # sign",
+     "why": "This would make it a comment."
+    }
+   ],
+   "trick": "TRIPLE quotes → many lines."
+  },
+  {
+   "id": "csc-u08-b05",
+   "kind": "book",
+   "topic": "Strings are immutable",
+   "bookBack": 5,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "`t = s.upper()` gives capitals, but `s` itself stays the same. Which property of strings does this show?",
+   "options": [
+    {
+     "t": "Immutable",
+     "why": "A string cannot be changed after it is made. Methods return a new one."
+    },
+    {
+     "t": "Mutable",
+     "why": "Then s would have changed."
+    },
+    {
+     "t": "Iterable",
+     "why": "This is true of strings, but is not what is shown."
+    },
+    {
+     "t": "Dynamic",
+     "why": "This is not the term for it."
+    }
+   ],
+   "trick": "IMmutable = IMpossible to change."
+  },
+  {
+   "id": "csc-u08-b06",
+   "kind": "book",
+   "topic": "String slicing",
+   "bookBack": 6,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "Which symbols take out a part of the string `p = \"Tamil\"`, giving `\"ami\"`?",
+   "options": [
+    {
+     "t": "`[ ]`, as in `p[1:4]`",
+     "why": "Square brackets hold the start, stop and step."
+    },
+    {
+     "t": "`( )`, as in `p(1:4)`",
+     "why": "Round brackets call a function."
+    },
+    {
+     "t": "`{ }`, as in `p{1:4}`",
+     "why": "Curly braces are for sets and dictionaries."
+    },
+    {
+     "t": "`< >`, as in `p<1:4>`",
+     "why": "These compare values."
+    }
+   ],
+   "trick": "Slice of bread in a square box [ ]."
+  },
+  {
+   "id": "csc-u08-b07",
+   "kind": "book",
+   "topic": "String slicing",
+   "bookBack": 7,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "In `\"ABCDEFG\"[0:7:3]` the result is ADG. What is the 3 called?",
+   "options": [
+    {
+     "t": "The stride",
+     "why": "It is the third argument of the slice, which tells how far to jump."
+    },
+    {
+     "t": "The start index",
+     "why": "This is 0."
+    },
+    {
+     "t": "The stop index",
+     "why": "This is 7."
+    },
+    {
+     "t": "The length of the result",
+     "why": "The length is 3 here only by chance."
+    }
+   ],
+   "trick": "STRIDE = length of your step. Third number."
+  },
+  {
+   "id": "csc-u08-b08",
+   "kind": "book",
+   "topic": "String formatting",
+   "bookBack": 8,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "print(\"%E\" % 1500.0)",
+   "options": [
+    {
+     "t": "1.500000E+03",
+     "why": "%E gives exponential notation with a capital E."
+    },
+    {
+     "t": "1.500000e+03",
+     "why": "This comes from %e."
+    },
+    {
+     "t": "1500.000000",
+     "why": "This comes from %f."
+    },
+    {
+     "t": "1500",
+     "why": "This comes from %d."
+    }
+   ],
+   "trick": "Capital in, capital out: %E → E."
+  },
+  {
+   "id": "csc-u08-b09",
+   "kind": "book",
+   "topic": "String formatting",
+   "bookBack": 9,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "What is printed?",
+   "code": "print(\"{} scored {}\".format(\"Meena\", 98))",
+   "options": [
+    {
+     "t": "Meena scored 98",
+     "why": "Each pair of curly braces is a placeholder filled by format() in order."
+    },
+    {
+     "t": "{} scored {}",
+     "why": "format() replaces the braces."
+    },
+    {
+     "t": "98 scored Meena",
+     "why": "The values are used in the order given."
+    },
+    {
+     "t": "An error",
+     "why": "format() accepts strings and numbers."
+    }
+   ],
+   "trick": "{ } = two hands waiting to receive a value."
+  },
+  {
+   "id": "csc-u08-b10",
+   "kind": "book",
+   "topic": "String subscripts",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "What is printed?",
+   "code": "c = \"PYTHON\"\nprint(c[1], c[-1])",
+   "options": [
+    {
+     "t": "Y N",
+     "why": "A subscript can be positive, counted from 0 at the left, or negative, counted from −1 at the right."
+    },
+    {
+     "t": "P N",
+     "why": "P is at index 0."
+    },
+    {
+     "t": "Y P",
+     "why": "P would be `c[-6]`."
+    },
+    {
+     "t": "An error, as −1 is negative",
+     "why": "Negative subscripts are allowed."
+    }
+   ],
+   "trick": "Left starts at 0. Right starts at −1. Exam wording: “positive or negative numbers”."
+  },
+  {
+   "id": "csc-u08-x01",
+   "kind": "exam",
+   "topic": "String operators",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "What is printed?",
+   "code": "print(\"Ha\" * 3)",
+   "options": [
+    {
+     "t": "HaHaHa",
+     "why": "* repeats a string the given number of times."
+    },
+    {
+     "t": "Ha3",
+     "why": "The number is not joined to the string."
+    },
+    {
+     "t": "Ha Ha Ha",
+     "why": "No spaces are added."
+    },
+    {
+     "t": "An error",
+     "why": "A string can be multiplied by an integer."
+    }
+   ],
+   "trick": "* = again and again."
+  },
+  {
+   "id": "csc-u08-x02",
+   "kind": "exam",
+   "topic": "String operators",
+   "bookBack": null,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "`msg = \"Good\"` is followed by `msg += \" day\"`. The new text joins the end of the old one. What is this operation on strings called?",
+   "options": [
+    {
+     "t": "Append",
+     "why": "`+=` puts the new text after the old text."
+    },
+    {
+     "t": "Repeat",
+     "why": "This uses *."
+    },
+    {
+     "t": "Slice",
+     "why": "This takes a part out."
+    },
+    {
+     "t": "Format",
+     "why": "This fills placeholders."
+    }
+   ],
+   "trick": "APPEND = add at the END. Joining two strings with + is concatenation."
+  },
+  {
+   "id": "csc-u08-p01",
+   "kind": "practice",
+   "topic": "String methods",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "print(\"banana\".count(\"a\"), \"banana\".find(\"n\"))",
+   "options": [
+    {
+     "t": "3 2",
+     "why": "There are three a's. The first n is at index 2."
+    },
+    {
+     "t": "3 3",
+     "why": "Counting starts at 0, so n is at 2."
+    },
+    {
+     "t": "2 2",
+     "why": "There are three a's."
+    },
+    {
+     "t": "3 -1",
+     "why": "−1 is given only when the letter is not found."
+    }
+   ],
+   "trick": "find gives the first place, counting from 0."
+  },
+  {
+   "id": "csc-u08-p02",
+   "kind": "practice",
+   "topic": "Membership operators",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "print(\"ink\" in \"drinks\", \"z\" not in \"drinks\")",
+   "options": [
+    {
+     "t": "True True",
+     "why": "The piece \"ink\" is found inside \"drinks\". The letter z is absent, so `not in` is also True."
+    },
+    {
+     "t": "True False",
+     "why": "`not in` gives True when the letter is absent."
+    },
+    {
+     "t": "False True",
+     "why": "Look inside the word: dr-ink-s."
+    },
+    {
+     "t": "False False",
+     "why": "Both parts are wrong."
+    }
+   ],
+   "trick": "in = is this piece inside? not in = is it missing?"
+  },
+  {
+   "id": "csc-u08-p03",
+   "kind": "practice",
+   "topic": "Deleting strings",
+   "bookBack": null,
+   "exams": [],
+   "q": "After `s = \"book\"`, how can the whole string variable be removed?",
+   "options": [
+    {
+     "t": "`del s`",
+     "why": "del removes the entire variable. Single characters cannot be deleted."
+    },
+    {
+     "t": "`del s[0]`",
+     "why": "This gives a TypeError."
+    },
+    {
+     "t": "`s.remove()`",
+     "why": "Strings have no remove method."
+    },
+    {
+     "t": "`erase s`",
+     "why": "Python has no such statement."
+    }
+   ],
+   "trick": "All or nothing: del the whole string."
+  }
+ ]
+}

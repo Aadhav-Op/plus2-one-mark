@@ -1,0 +1,406 @@
+{
+ "subject": "computer-science",
+ "unit": 15,
+ "title": "Data Manipulation Through SQL",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u15-b01",
+   "kind": "book",
+   "topic": "Databases",
+   "bookBack": 1,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "A library keeps details of its books in an orderly way, so that they can be searched and updated. What is such an organised collection of data called?",
+   "options": [
+    {
+     "t": "A database",
+     "why": "DBMS is the software that manages it."
+    },
+    {
+     "t": "A DBMS",
+     "why": "This is the software, not the data."
+    },
+    {
+     "t": "A record",
+     "why": "This is one row of the data."
+    },
+    {
+     "t": "A report",
+     "why": "This is a printed result."
+    }
+   ],
+   "trick": "dataBASE = where the data lives. The SYSTEM manages it."
+  },
+  {
+   "id": "csc-u15-b02",
+   "kind": "book",
+   "topic": "SQLite",
+   "bookBack": 2,
+   "exams": [
+    "Aug 2021",
+    "May 2022",
+    "Jun 2025"
+   ],
+   "q": "SQLite stores data in tables with rows and columns, and links them by keys. What type of database system is it?",
+   "options": [
+    {
+     "t": "Relational",
+     "why": "It is small and needs no server, but still follows the relational model."
+    },
+    {
+     "t": "Hierarchical",
+     "why": "This stores data as a tree."
+    },
+    {
+     "t": "Flat file",
+     "why": "Here the tables cannot be linked."
+    },
+    {
+     "t": "Object oriented",
+     "why": "Here data is stored as objects."
+    }
+   ],
+   "trick": "SQL → tables → RELATIONAL."
+  },
+  {
+   "id": "csc-u15-b03",
+   "kind": "book",
+   "topic": "Cursor",
+   "bookBack": 3,
+   "exams": [],
+   "q": "In Python's sqlite3, one object runs through the result set, record by record. What is it called?",
+   "options": [
+    {
+     "t": "A cursor",
+     "why": "It moves through the result and hands over the rows."
+    },
+    {
+     "t": "A pointer",
+     "why": "This is a term from C and C++."
+    },
+    {
+     "t": "A key",
+     "why": "This identifies a row."
+    },
+    {
+     "t": "A lambda",
+     "why": "This is a small function."
+    }
+   ],
+   "trick": "The CURSOR moves over records as it does over text."
+  },
+  {
+   "id": "csc-u15-b04",
+   "kind": "book",
+   "topic": "Saving changes",
+   "bookBack": 4,
+   "exams": [],
+   "q": "Rows are inserted, and the program ends without errors. Next day the rows are not there. Which call was forgotten?",
+   "options": [
+    {
+     "t": "`connection.commit()`",
+     "why": "Changes are saved only when they are committed."
+    },
+    {
+     "t": "`connection.save()`",
+     "why": "The connection has no such method."
+    },
+    {
+     "t": "`cursor.keep()`",
+     "why": "The cursor has no such method."
+    },
+    {
+     "t": "`cursor.fetchall()`",
+     "why": "This reads rows and does not save."
+    }
+   ],
+   "trick": "No COMMIT, no memory."
+  },
+  {
+   "id": "csc-u15-b05",
+   "kind": "book",
+   "topic": "Running SQL",
+   "bookBack": 5,
+   "exams": [],
+   "q": "Which method sends an SQL command to the database, as in `cursor.____(\"SELECT * FROM item\")`?",
+   "options": [
+    {
+     "t": "`execute`",
+     "why": "It runs the SQL command given as a string."
+    },
+    {
+     "t": "`run`",
+     "why": "The cursor has no such method."
+    },
+    {
+     "t": "`print`",
+     "why": "This shows text on the screen."
+    },
+    {
+     "t": "`append`",
+     "why": "This adds an item to a list."
+    }
+   ],
+   "trick": "EXECUTE the order."
+  },
+  {
+   "id": "csc-u15-b06",
+   "kind": "book",
+   "topic": "Aggregate functions",
+   "bookBack": 6,
+   "exams": [],
+   "q": "Three rows have the marks 40, 50 and 60. Which function gives 50 from the whole column?",
+   "options": [
+    {
+     "t": "`AVG()`",
+     "why": "It works out the average of the selected column."
+    },
+    {
+     "t": "`SUM()`",
+     "why": "This gives 150."
+    },
+    {
+     "t": "`COUNT()`",
+     "why": "This gives 3."
+    },
+    {
+     "t": "`MEAN()`",
+     "why": "SQLite has no function with this name."
+    }
+   ],
+   "trick": "AVG = AVeraGe."
+  },
+  {
+   "id": "csc-u15-b07",
+   "kind": "book",
+   "topic": "Aggregate functions",
+   "bookBack": 7,
+   "exams": [
+    "Jul 2022",
+    "Mar 2023",
+    "Mar 2026"
+   ],
+   "q": "A shop wants the price of its costliest item. Which query gives it?",
+   "options": [
+    {
+     "t": "`SELECT MAX(price) FROM item`",
+     "why": "MAX picks the highest price in the column."
+    },
+    {
+     "t": "`SELECT TOP(price) FROM item`",
+     "why": "SQLite has no TOP function."
+    },
+    {
+     "t": "`SELECT BIG(price) FROM item`",
+     "why": "SQLite has no BIG function."
+    },
+    {
+     "t": "`SELECT COUNT(price) FROM item`",
+     "why": "This counts the rows."
+    }
+   ],
+   "trick": "MAX and MIN: short words, not maximum and minimum."
+  },
+  {
+   "id": "csc-u15-b08",
+   "kind": "book",
+   "topic": "Master table",
+   "bookBack": 8,
+   "exams": [],
+   "q": "SQLite itself keeps a table that lists every table in the database. What is its name?",
+   "options": [
+    {
+     "t": "`sqlite_master`",
+     "why": "It holds the key information about the tables."
+    },
+    {
+     "t": "`table_list`",
+     "why": "SQLite does not use this name."
+    },
+    {
+     "t": "`main_table`",
+     "why": "SQLite does not use this name."
+    },
+    {
+     "t": "`sqlite_index`",
+     "why": "SQLite does not use this name for it."
+    }
+   ],
+   "trick": "The MASTER of sqlite → sqlite_master."
+  },
+  {
+   "id": "csc-u15-b09",
+   "kind": "book",
+   "topic": "The SELECT statement",
+   "bookBack": 9,
+   "exams": [
+    "Jun 2023",
+    "Mar 2024"
+   ],
+   "q": "Most programs read data from tables far more often than they change it. So which SQL statement is used the most?",
+   "options": [
+    {
+     "t": "`SELECT`",
+     "why": "It retrieves data from a table."
+    },
+    {
+     "t": "`DROP`",
+     "why": "This is rarely used, as it removes a table."
+    },
+    {
+     "t": "`ALTER`",
+     "why": "This is used only when the design changes."
+    },
+    {
+     "t": "`CREATE`",
+     "why": "This is used once for each table."
+    }
+   ],
+   "trick": "We look more than we change."
+  },
+  {
+   "id": "csc-u15-b10",
+   "kind": "book",
+   "topic": "Removing repeats",
+   "bookBack": 10,
+   "exams": [
+    "Jun 2024",
+    "Mar 2025"
+   ],
+   "q": "A table of 500 students has a city column. You want each city name only once. Which query does this?",
+   "options": [
+    {
+     "t": "`SELECT DISTINCT city FROM student`",
+     "why": "DISTINCT leaves out repeated values."
+    },
+    {
+     "t": "`SELECT UNIQUE BY city FROM student`",
+     "why": "This is not correct SQL."
+    },
+    {
+     "t": "`SELECT city FROM student WHERE once`",
+     "why": "WHERE needs a condition."
+    },
+    {
+     "t": "`SELECT REMOVE city FROM student`",
+     "why": "This is not correct SQL."
+    }
+   ],
+   "trick": "DISTINCT = clearly different."
+  },
+  {
+   "id": "csc-u15-x01",
+   "kind": "exam",
+   "topic": "Aggregate functions",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "How many bills were made today? Each bill is one row of the table. Which function answers this?",
+   "options": [
+    {
+     "t": "`COUNT()`",
+     "why": "It returns the number of rows."
+    },
+    {
+     "t": "`SUM()`",
+     "why": "This adds the values of a column."
+    },
+    {
+     "t": "`LEN()`",
+     "why": "This is a Python idea, not an SQL function in the book."
+    },
+    {
+     "t": "`MAX()`",
+     "why": "This finds the largest value."
+    }
+   ],
+   "trick": "COUNT the rows."
+  },
+  {
+   "id": "csc-u15-p01",
+   "kind": "practice",
+   "topic": "Fetching rows",
+   "bookBack": null,
+   "exams": [],
+   "q": "A query matches 8 rows. How many rows does `cursor.fetchmany(3)` return the first time?",
+   "options": [
+    {
+     "t": "3",
+     "why": "It returns the next rows, up to the number given."
+    },
+    {
+     "t": "8",
+     "why": "This is `fetchall()`."
+    },
+    {
+     "t": "1",
+     "why": "This is `fetchone()`."
+    },
+    {
+     "t": "5",
+     "why": "These are the rows still left."
+    }
+   ],
+   "trick": "one, many(n), all."
+  },
+  {
+   "id": "csc-u15-p02",
+   "kind": "practice",
+   "topic": "Running real SQL",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "import sqlite3\nc = sqlite3.connect(\":memory:\").cursor()\nc.execute(\"CREATE TABLE t(n INTEGER)\")\nc.execute(\"INSERT INTO t VALUES (4), (9), (2)\")\nc.execute(\"SELECT n FROM t WHERE n > 3 ORDER BY n DESC\")\nprint(c.fetchall())",
+   "options": [
+    {
+     "t": "[(9,), (4,)]",
+     "why": "Rows above 3 are chosen and sorted from high to low. Each row comes as a tuple."
+    },
+    {
+     "t": "[(4,), (9,)]",
+     "why": "This is the ascending order."
+    },
+    {
+     "t": "[(9,), (4,), (2,)]",
+     "why": "2 does not meet the condition."
+    },
+    {
+     "t": "[9, 4]",
+     "why": "Each row is a tuple, even with one column."
+    }
+   ],
+   "trick": "WHERE filters first, ORDER BY sorts last."
+  },
+  {
+   "id": "csc-u15-p03",
+   "kind": "practice",
+   "topic": "Grouping",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which clause is used to put a condition on groups made by GROUP BY?",
+   "options": [
+    {
+     "t": "`HAVING`",
+     "why": "WHERE works on single rows, and HAVING works on groups."
+    },
+    {
+     "t": "`WHERE`",
+     "why": "It works before the groups are made."
+    },
+    {
+     "t": "`ORDER BY`",
+     "why": "It only sorts."
+    },
+    {
+     "t": "`DISTINCT`",
+     "why": "It removes repeats."
+    }
+   ],
+   "trick": "Groups HAVING a certain property."
+  }
+ ]
+}

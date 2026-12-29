@@ -1,0 +1,441 @@
+{
+ "subject": "computer-science",
+ "unit": 6,
+ "title": "Control Structures",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u06-b01",
+   "kind": "book",
+   "topic": "Control structures",
+   "bookBack": 1,
+   "exams": [
+    "Mar 2023"
+   ],
+   "q": "Every Python program is built from one, two or more basic flows: going straight, choosing, and repeating. How many are there?",
+   "options": [
+    {
+     "t": "3",
+     "why": "They are sequential, alternative (branching) and iterative (looping)."
+    },
+    {
+     "t": "2",
+     "why": "One of the flows has been left out."
+    },
+    {
+     "t": "4",
+     "why": "Jump statements change loops, but are not a separate basic flow here."
+    },
+    {
+     "t": "6",
+     "why": "There are only three."
+    }
+   ],
+   "trick": "S-A-L: Straight, Alternative, Loop."
+  },
+  {
+   "id": "csc-u06-b02",
+   "kind": "book",
+   "topic": "The elif statement",
+   "bookBack": 2,
+   "exams": [
+    "May 2022",
+    "Jun 2023"
+   ],
+   "q": "Grades A, B, C and D are given by testing one condition after another. Which short word does Python use in place of “else if”?",
+   "options": [
+    {
+     "t": "`elif`",
+     "why": "It tests the next condition only if the earlier ones failed."
+    },
+    {
+     "t": "`elseif`",
+     "why": "Python has no such keyword."
+    },
+    {
+     "t": "`ifelse`",
+     "why": "Python has no such keyword."
+    },
+    {
+     "t": "`then`",
+     "why": "Python does not use this word."
+    }
+   ],
+   "trick": "ELse + IF = ELIF."
+  },
+  {
+   "id": "csc-u06-b03",
+   "kind": "book",
+   "topic": "Indentation",
+   "bookBack": 3,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "In C++, curly braces show which lines belong together. What does this job in Python?",
+   "options": [
+    {
+     "t": "The spaces at the start of the lines",
+     "why": "Indentation marks a block. Wrong indentation gives an error."
+    },
+    {
+     "t": "Semicolons at the end of the lines",
+     "why": "They are not needed in Python."
+    },
+    {
+     "t": "Brackets around the condition",
+     "why": "These are optional."
+    },
+    {
+     "t": "Capital letters",
+     "why": "They have no such role."
+    }
+   ],
+   "trick": "In Python, SPACE speaks."
+  },
+  {
+   "id": "csc-u06-b04",
+   "kind": "book",
+   "topic": "The pass statement",
+   "bookBack": 4,
+   "exams": [
+    "Jun 2024",
+    "Jun 2025"
+   ],
+   "q": "You have written the header of a loop but have not decided what goes inside. Which statement can sit there and do nothing?",
+   "options": [
+    {
+     "t": "`pass`",
+     "why": "It is a null statement, used as a placeholder."
+    },
+    {
+     "t": "`break`",
+     "why": "This would end the loop."
+    },
+    {
+     "t": "`continue`",
+     "why": "This jumps to the next turn. It is not meant as a placeholder."
+    },
+    {
+     "t": "`stop`",
+     "why": "Python has no such statement."
+    }
+   ],
+   "trick": "PASS in a quiz: I say nothing now."
+  },
+  {
+   "id": "csc-u06-b05",
+   "kind": "book",
+   "topic": "Conditions",
+   "bookBack": 5,
+   "exams": [],
+   "q": "What kinds of expression are used as the test in an `if` statement?",
+   "options": [
+    {
+     "t": "Relational or logical",
+     "why": "Examples are `a > b` and `a > b and c > d`. They give True or False."
+    },
+    {
+     "t": "Only arithmetic",
+     "why": "`a + b` calculates a number. It is not the kind of test the book describes."
+    },
+    {
+     "t": "Only strings",
+     "why": "A string is not a comparison."
+    },
+    {
+     "t": "Assignment",
+     "why": "`a = b` inside if gives a syntax error."
+    }
+   ],
+   "trick": "A test must answer True or False."
+  },
+  {
+   "id": "csc-u06-b06",
+   "kind": "book",
+   "topic": "Loops",
+   "bookBack": 6,
+   "exams": [
+    "Jul 2022",
+    "Mar 2025"
+   ],
+   "q": "You know in advance that a message must be shown exactly 10 times. Which loop is meant for a known number of turns?",
+   "options": [
+    {
+     "t": "`for`",
+     "why": "It is called a definite loop."
+    },
+    {
+     "t": "`while`",
+     "why": "It is used when the number of turns is not known."
+    },
+    {
+     "t": "`do..while`",
+     "why": "Python does not have this loop."
+    },
+    {
+     "t": "`if..elif`",
+     "why": "This is a choice, not a loop."
+    }
+   ],
+   "trick": "FOR a fixed number. WHILE you don't know. The exam once called it the most “comfortable” loop."
+  },
+  {
+   "id": "csc-u06-b07",
+   "kind": "book",
+   "topic": "The break statement",
+   "bookBack": 7,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "i = 5\nwhile True:\n    if i % 4 == 0:\n        break\n    print(i, end=' ')\n    i += 1",
+   "options": [
+    {
+     "t": "5 6 7",
+     "why": "When i becomes 8, 8 % 4 is 0 and the loop ends before printing 8."
+    },
+    {
+     "t": "5 6 7 8",
+     "why": "`break` comes before the print."
+    },
+    {
+     "t": "5",
+     "why": "5 % 4 is 1, so the loop goes on."
+    },
+    {
+     "t": "It never ends",
+     "why": "`break` ends the loop."
+    }
+   ],
+   "trick": "Check the order: test first, print later."
+  },
+  {
+   "id": "csc-u06-b08",
+   "kind": "book",
+   "topic": "The break statement",
+   "bookBack": 8,
+   "exams": [],
+   "q": "How many times is the word printed?",
+   "code": "k = 3\nwhile k:\n    print(\"Hi\")\n    break",
+   "options": [
+    {
+     "t": "Once",
+     "why": "3 counts as true, so the loop starts, and `break` ends it after one print."
+    },
+    {
+     "t": "Three times",
+     "why": "k is never reduced, and break ends the loop at once."
+    },
+    {
+     "t": "Never",
+     "why": "Any number other than 0 counts as true."
+    },
+    {
+     "t": "For ever",
+     "why": "break stops this."
+    }
+   ],
+   "trick": "0 is False. Every other number is True."
+  },
+  {
+   "id": "csc-u06-b09",
+   "kind": "book",
+   "topic": "Jump statements",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Three of these are listed as jump statements in the book. Which one is not?",
+   "options": [
+    {
+     "t": "`for`",
+     "why": "It is a loop."
+    },
+    {
+     "t": "`break`",
+     "why": "It jumps out of a loop."
+    },
+    {
+     "t": "`continue`",
+     "why": "It jumps to the next turn."
+    },
+    {
+     "t": "`pass`",
+     "why": "It is listed with the jump statements, although it does nothing."
+    }
+   ],
+   "trick": "B-C-P: Break, Continue, Pass."
+  },
+  {
+   "id": "csc-u06-b10",
+   "kind": "book",
+   "topic": "The if statement",
+   "bookBack": 10,
+   "exams": [],
+   "q": "This line gives a syntax error. What is missing at its end?",
+   "code": "if marks > 90",
+   "options": [
+    {
+     "t": "A colon",
+     "why": "Every header line of a block ends with a colon."
+    },
+    {
+     "t": "A semicolon",
+     "why": "Python does not need it."
+    },
+    {
+     "t": "A full stop",
+     "why": "This is not used to end a line."
+    },
+    {
+     "t": "A closing bracket",
+     "why": "No bracket was opened."
+    }
+   ],
+   "trick": "Header line? Put a colon: “listen, a block follows”."
+  },
+  {
+   "id": "csc-u06-x01",
+   "kind": "exam",
+   "topic": "The range function",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020",
+    "Jun 2026"
+   ],
+   "q": "What is printed?",
+   "code": "for n in range(3, 12, 4):\n    print(n, end=' ')",
+   "options": [
+    {
+     "t": "3 7 11",
+     "why": "Start at 3 and add 4 each time. The stop value 12 is never reached."
+    },
+    {
+     "t": "3 7 11 15",
+     "why": "15 is beyond the stop value."
+    },
+    {
+     "t": "3 4 5 6 7 8 9 10 11",
+     "why": "This is for a step of 1."
+    },
+    {
+     "t": "4 8 12",
+     "why": "The start is 3, and the stop value is never included."
+    }
+   ],
+   "trick": "range(start, stop, step): stop is a wall you never touch."
+  },
+  {
+   "id": "csc-u06-x02",
+   "kind": "exam",
+   "topic": "The continue statement",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020",
+    "Mar 2024"
+   ],
+   "q": "What is printed?",
+   "code": "for ch in \"PYTHON\":\n    if ch == \"T\":\n        continue\n    print(ch, end='')",
+   "options": [
+    {
+     "t": "PYHON",
+     "why": "`continue` skips the rest of this turn, so T is not printed, but the loop goes on."
+    },
+    {
+     "t": "PY",
+     "why": "This would come from `break`."
+    },
+    {
+     "t": "PYTHON",
+     "why": "The letter T is skipped."
+    },
+    {
+     "t": "T",
+     "why": "T is the only letter that is not printed."
+    }
+   ],
+   "trick": "CONTINUE = skip this one, carry on."
+  },
+  {
+   "id": "csc-u06-p01",
+   "kind": "practice",
+   "topic": "The else part of a loop",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "for i in range(2):\n    print(i, end=' ')\nelse:\n    print(\"done\")",
+   "options": [
+    {
+     "t": "0 1 done",
+     "why": "The else part of a loop runs when the loop ends without `break`."
+    },
+    {
+     "t": "0 1",
+     "why": "The else part also runs."
+    },
+    {
+     "t": "0 1 2 done",
+     "why": "range(2) gives only 0 and 1."
+    },
+    {
+     "t": "A syntax error",
+     "why": "Python allows else with a loop."
+    }
+   ],
+   "trick": "Loop ended normally → else runs."
+  },
+  {
+   "id": "csc-u06-p02",
+   "kind": "practice",
+   "topic": "Nested loops",
+   "bookBack": null,
+   "exams": [],
+   "q": "How many stars are printed in all?",
+   "code": "for i in range(3):\n    for j in range(4):\n        print(\"*\", end=\"\")",
+   "options": [
+    {
+     "t": "12",
+     "why": "The inner loop runs 4 times for each of 3 outer turns."
+    },
+    {
+     "t": "7",
+     "why": "The numbers are multiplied, not added."
+    },
+    {
+     "t": "4",
+     "why": "This is one outer turn."
+    },
+    {
+     "t": "3",
+     "why": "This counts only the outer loop."
+    }
+   ],
+   "trick": "Nested loops: multiply."
+  },
+  {
+   "id": "csc-u06-p03",
+   "kind": "practice",
+   "topic": "The while loop",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "n = 10\nwhile n > 0:\n    n = n - 3\nprint(n)",
+   "options": [
+    {
+     "t": "-2",
+     "why": "n goes 10, 7, 4, 1, −2. The loop stops when n is no longer above 0."
+    },
+    {
+     "t": "1",
+     "why": "1 is still above 0, so one more turn runs."
+    },
+    {
+     "t": "0",
+     "why": "n never becomes exactly 0."
+    },
+    {
+     "t": "10",
+     "why": "n changes in each turn."
+    }
+   ],
+   "trick": "Follow the value line by line in a small table."
+  }
+ ]
+}

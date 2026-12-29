@@ -1,0 +1,411 @@
+{
+ "subject": "computer-science",
+ "unit": 11,
+ "title": "Database Concepts",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u11-b01",
+   "kind": "book",
+   "topic": "Database basics",
+   "bookBack": 1,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "MySQL and Oracle are programs that create, store and manage databases. What do the four letters DBMS stand for in this field?",
+   "options": [
+    {
+     "t": "DataBase Management System",
+     "why": "It is the software between the user and the data."
+    },
+    {
+     "t": "DataBase Making Software",
+     "why": "This sounds sensible but is not the expansion."
+    },
+    {
+     "t": "Data Backup and Memory System",
+     "why": "This is not the expansion."
+    },
+    {
+     "t": "Digital Base Management Service",
+     "why": "This is not the expansion."
+    }
+   ],
+   "trick": "D-B, then Manage, then System."
+  },
+  {
+   "id": "csc-u11-b02",
+   "kind": "book",
+   "topic": "Relational terms",
+   "bookBack": 2,
+   "exams": [
+    "Jul 2022",
+    "Jun 2023"
+   ],
+   "q": "In relational database language, what is a table with rows and columns called?",
+   "options": [
+    {
+     "t": "A relation",
+     "why": "That is why the model is called relational."
+    },
+    {
+     "t": "A tuple",
+     "why": "This is one row."
+    },
+    {
+     "t": "An attribute",
+     "why": "This is one column."
+    },
+    {
+     "t": "A domain",
+     "why": "This is the set of values allowed in a column."
+    }
+   ],
+   "trick": "TABLE = relation, ROW = tuple, COLUMN = attribute."
+  },
+  {
+   "id": "csc-u11-b03",
+   "kind": "book",
+   "topic": "Data models",
+   "bookBack": 3,
+   "exams": [
+    "Mar 2023",
+    "Jun 2025"
+   ],
+   "q": "Data is arranged like a family tree, where each child has only one parent. Which model is it?",
+   "options": [
+    {
+     "t": "Hierarchical",
+     "why": "It was developed by IBM and shows a parent–child relationship."
+    },
+    {
+     "t": "Network",
+     "why": "Here a child can have many parents."
+    },
+    {
+     "t": "Relational",
+     "why": "Here data is kept in tables."
+    },
+    {
+     "t": "Object",
+     "why": "Here data is kept as objects with methods."
+    }
+   ],
+   "trick": "HIERarchy = HEIR in the family tree."
+  },
+  {
+   "id": "csc-u11-b04",
+   "kind": "book",
+   "topic": "Relational model",
+   "bookBack": 4,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "In 1970 a scientist at IBM proposed keeping data in tables linked by common values. Who was he?",
+   "options": [
+    {
+     "t": "E. F. Codd",
+     "why": "He proposed the relational database model."
+    },
+    {
+     "t": "Peter Chen",
+     "why": "He gave the ER model."
+    },
+    {
+     "t": "Charles Babbage",
+     "why": "He designed early computing machines."
+    },
+    {
+     "t": "Tim Berners-Lee",
+     "why": "He invented the World Wide Web."
+    }
+   ],
+   "trick": "CODD kept data in good ORDer: tables."
+  },
+  {
+   "id": "csc-u11-b05",
+   "kind": "book",
+   "topic": "Data models",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "In the hierarchical model, one department has many employees, but each employee has only one department. What relationship is this?",
+   "options": [
+    {
+     "t": "One-to-many",
+     "why": "One parent has many children."
+    },
+    {
+     "t": "Many-to-many",
+     "why": "The network model can show this."
+    },
+    {
+     "t": "One-to-one",
+     "why": "Each department would then have a single employee."
+    },
+    {
+     "t": "Many-to-one, read from the department",
+     "why": "This is how it looks from the employee's side."
+    }
+   ],
+   "trick": "One mother, many children."
+  },
+  {
+   "id": "csc-u11-b06",
+   "kind": "book",
+   "topic": "Relational model",
+   "bookBack": 6,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "Who is honoured as the father of the relational database, and also gave rules to test such systems?",
+   "options": [
+    {
+     "t": "Edgar Frank Codd",
+     "why": "The full name behind E. F. Codd."
+    },
+    {
+     "t": "Chris Date",
+     "why": "He wrote books that explained the model, but did not start it."
+    },
+    {
+     "t": "Dr. Peter Chen",
+     "why": "He is known for the entity–relationship model."
+    },
+    {
+     "t": "Hugh Darwen",
+     "why": "He worked on the theory later."
+    }
+   ],
+   "trick": "E.F. = Edgar Frank."
+  },
+  {
+   "id": "csc-u11-b07",
+   "kind": "book",
+   "topic": "RDBMS",
+   "bookBack": 7,
+   "exams": [],
+   "q": "The book gives MySQL and Oracle as examples of RDBMS. Which Microsoft product does it add to this group?",
+   "options": [
+    {
+     "t": "MS Access",
+     "why": "It keeps data in related tables."
+    },
+    {
+     "t": "MS Excel",
+     "why": "It is a spreadsheet, not a database system."
+    },
+    {
+     "t": "MS Word",
+     "why": "It is a word processor."
+    },
+    {
+     "t": "MS Paint",
+     "why": "It is a drawing program."
+    }
+   ],
+   "trick": "ACCESS your related tables.",
+   "note": "The book lists Foxpro and dBase as DBMS, not RDBMS."
+  },
+  {
+   "id": "csc-u11-b08",
+   "kind": "book",
+   "topic": "Relational algebra",
+   "bookBack": 8,
+   "exams": [
+    "Mar 2020",
+    "Mar 2024"
+   ],
+   "q": "In relational algebra, which symbol picks only the rows that meet a condition?",
+   "options": [
+    {
+     "t": "σ (sigma)",
+     "why": "It stands for SELECT, which works on rows."
+    },
+    {
+     "t": "Π (pi)",
+     "why": "It stands for PROJECT, which works on columns."
+    },
+    {
+     "t": "X",
+     "why": "It stands for the Cartesian product."
+    },
+    {
+     "t": "∩",
+     "why": "It stands for intersection."
+    }
+   ],
+   "trick": "Sigma = Select. Pi = Project. First letters match."
+  },
+  {
+   "id": "csc-u11-b09",
+   "kind": "book",
+   "topic": "Relational terms",
+   "bookBack": 9,
+   "exams": [
+    "May 2022"
+   ],
+   "q": "In a table of students, all the details of one student lie side by side. What is this line of the table called?",
+   "options": [
+    {
+     "t": "A tuple",
+     "why": "A tuple is a row or record."
+    },
+    {
+     "t": "An attribute",
+     "why": "This is a column such as name."
+    },
+    {
+     "t": "A relation",
+     "why": "This is the whole table."
+    },
+    {
+     "t": "A schema",
+     "why": "This is the design of the table."
+    }
+   ],
+   "trick": "TUple: Travels across the table."
+  },
+  {
+   "id": "csc-u11-b10",
+   "kind": "book",
+   "topic": "ER model",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "A diagram uses boxes for things, ovals for their properties and diamonds for how they are linked. Who introduced this model in 1976?",
+   "options": [
+    {
+     "t": "Chen",
+     "why": "The entity–relationship model is his work."
+    },
+    {
+     "t": "Codd",
+     "why": "He proposed the relational model."
+    },
+    {
+     "t": "Boyce",
+     "why": "He worked on SQL and normal forms."
+    },
+    {
+     "t": "Pascal",
+     "why": "He was a mathematician who built an early calculator."
+    }
+   ],
+   "trick": "chEn → E for ER model."
+  },
+  {
+   "id": "csc-u11-x01",
+   "kind": "exam",
+   "topic": "Relational algebra",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "From a table with name, age and mark, you want only the name and mark columns. Which symbol is used?",
+   "options": [
+    {
+     "t": "Π",
+     "why": "PROJECT picks columns and removes repeated rows."
+    },
+    {
+     "t": "σ",
+     "why": "SELECT picks rows."
+    },
+    {
+     "t": "∪",
+     "why": "This is union, which joins the rows of two tables."
+    },
+    {
+     "t": "−",
+     "why": "This is set difference."
+    }
+   ],
+   "trick": "PI = Project = Pick columns."
+  },
+  {
+   "id": "csc-u11-p01",
+   "kind": "practice",
+   "topic": "Keys",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which column is the best primary key for a table of students?",
+   "options": [
+    {
+     "t": "Admission number",
+     "why": "It is different for every student and is never empty."
+    },
+    {
+     "t": "Name",
+     "why": "Two students can have the same name."
+    },
+    {
+     "t": "Date of birth",
+     "why": "Two students can share a birthday."
+    },
+    {
+     "t": "Mark",
+     "why": "Many students can get the same mark."
+    }
+   ],
+   "trick": "Primary key = unique and never blank."
+  },
+  {
+   "id": "csc-u11-p02",
+   "kind": "practice",
+   "topic": "Data redundancy",
+   "bookBack": null,
+   "exams": [],
+   "q": "The same address is stored in five tables. When it changes, only three are corrected. Which two problems does a good DBMS reduce here?",
+   "options": [
+    {
+     "t": "Redundancy and inconsistency",
+     "why": "Repeated data wastes space, and unequal copies disagree."
+    },
+    {
+     "t": "Security and backup",
+     "why": "These are services, not problems."
+    },
+    {
+     "t": "Compilation and execution",
+     "why": "These are about programs."
+    },
+    {
+     "t": "Sorting and searching",
+     "why": "These are operations on data."
+    }
+   ],
+   "trick": "Repeat → redundancy. Disagree → inconsistency."
+  },
+  {
+   "id": "csc-u11-p03",
+   "kind": "practice",
+   "topic": "Relational algebra",
+   "bookBack": null,
+   "exams": [],
+   "q": "Table A has 3 rows and table B has 4 rows. How many rows does A X B have?",
+   "options": [
+    {
+     "t": "12",
+     "why": "The Cartesian product pairs every row of A with every row of B."
+    },
+    {
+     "t": "7",
+     "why": "This adds the rows."
+    },
+    {
+     "t": "1",
+     "why": "This subtracts the rows."
+    },
+    {
+     "t": "4",
+     "why": "This takes only the larger table."
+    }
+   ],
+   "trick": "X = multiply."
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "subject": "computer-science",
+ "unit": 9,
+ "title": "Lists, Tuples, Sets and Dictionary",
+ "bookBackCount": 12,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u09-b01",
+   "kind": "book",
+   "topic": "Collection types",
+   "bookBack": 1,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "Three of these can hold many values under one name. Which one cannot?",
+   "options": [
+    {
+     "t": "A for loop",
+     "why": "It repeats statements. It is not a data type."
+    },
+    {
+     "t": "A set",
+     "why": "It holds many different values."
+    },
+    {
+     "t": "A dictionary",
+     "why": "It holds many key and value pairs."
+    },
+    {
+     "t": "A tuple",
+     "why": "It holds many values that cannot be changed."
+    }
+   ],
+   "trick": "Collections: List, Tuple, Set, Dictionary."
+  },
+  {
+   "id": "csc-u09-b02",
+   "kind": "book",
+   "topic": "List index",
+   "bookBack": 2,
+   "exams": [
+    "Sep 2020",
+    "Aug 2021"
+   ],
+   "q": "What is printed?",
+   "code": "temp = [31, 28, 35, 33, 30]\nprint(temp[-3], temp[-1])",
+   "options": [
+    {
+     "t": "35 30",
+     "why": "Negative subscripts count from the right, starting at −1."
+    },
+    {
+     "t": "33 31",
+     "why": "This counts from 0 at the right."
+    },
+    {
+     "t": "28 30",
+     "why": "−3 is the third item from the right, which is 35."
+    },
+    {
+     "t": "35 31",
+     "why": "−1 is the last item, not the first."
+    }
+   ],
+   "trick": "−1 last, −2 last but one, and so on."
+  },
+  {
+   "id": "csc-u09-b03",
+   "kind": "book",
+   "topic": "List functions",
+   "bookBack": 3,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "team = [\"Asha\", \"Babu\", \"Asha\", \"Devi\"]\nprint(len(team), team.count(\"Asha\"))",
+   "options": [
+    {
+     "t": "4 2",
+     "why": "len counts all the items. count tells how often one value appears."
+    },
+    {
+     "t": "2 4",
+     "why": "These are swapped."
+    },
+    {
+     "t": "3 2",
+     "why": "len does not ignore repeated items."
+    },
+    {
+     "t": "4 1",
+     "why": "\"Asha\" is there twice."
+    }
+   ],
+   "trick": "LENgth of the list = how many in all."
+  },
+  {
+   "id": "csc-u09-b04",
+   "kind": "book",
+   "topic": "Changing a list",
+   "bookBack": 4,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "What is printed?",
+   "code": "p = [\"pen\", \"ink\", \"bag\"]\np[1] = \"cap\"\nprint(p)",
+   "options": [
+    {
+     "t": "['pen', 'cap', 'bag']",
+     "why": "The item at index 1 is replaced. The length stays the same."
+    },
+    {
+     "t": "['pen', 'cap', 'ink', 'bag']",
+     "why": "This would be done by insert()."
+    },
+    {
+     "t": "['cap', 'ink', 'bag']",
+     "why": "Index 1 is the second item."
+    },
+    {
+     "t": "['pen', 'ink', 'bag', 'cap']",
+     "why": "This would be done by append()."
+    }
+   ],
+   "trick": "list[i] = new → old one goes, new one sits there."
+  },
+  {
+   "id": "csc-u09-b05",
+   "kind": "book",
+   "topic": "Adding to a list",
+   "bookBack": 5,
+   "exams": [
+    "May 2022",
+    "Mar 2026"
+   ],
+   "q": "What is printed?",
+   "code": "q = [8, 3, 5]\nq.append(1)\nprint(q)",
+   "options": [
+    {
+     "t": "[8, 3, 5, 1]",
+     "why": "append adds one item at the end. It does not sort."
+    },
+    {
+     "t": "[1, 8, 3, 5]",
+     "why": "The new item goes last, not first."
+    },
+    {
+     "t": "[1, 3, 5, 8]",
+     "why": "append never sorts."
+    },
+    {
+     "t": "[8, 3, 5]",
+     "why": "The list has changed."
+    }
+   ],
+   "trick": "APPEND joins the END of the queue."
+  },
+  {
+   "id": "csc-u09-b06",
+   "kind": "book",
+   "topic": "Adding to a list",
+   "bookBack": 6,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "a = [1, 2]\na.extend([3, 4])\nprint(a, len(a))",
+   "options": [
+    {
+     "t": "[1, 2, 3, 4] 4",
+     "why": "extend adds each item of the other list. So several items can go in with one call."
+    },
+    {
+     "t": "[1, 2, [3, 4]] 3",
+     "why": "This is what append would do."
+    },
+    {
+     "t": "[3, 4, 1, 2] 4",
+     "why": "New items go to the end."
+    },
+    {
+     "t": "[4, 6] 2",
+     "why": "The lists are not added item by item."
+    }
+   ],
+   "trick": "append = one parcel. extend = open the parcel and add each thing."
+  },
+  {
+   "id": "csc-u09-b07",
+   "kind": "book",
+   "topic": "List comprehensions",
+   "bookBack": 7,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "What is printed?",
+   "code": "c = [n * 3 for n in range(1, 5)]\nprint(c)",
+   "options": [
+    {
+     "t": "[3, 6, 9, 12]",
+     "why": "n takes 1, 2, 3 and 4, and each is multiplied by 3."
+    },
+    {
+     "t": "[3, 6, 9, 12, 15]",
+     "why": "5 is not included in range(1, 5)."
+    },
+    {
+     "t": "[0, 3, 6, 9, 12]",
+     "why": "The range starts at 1, not 0."
+    },
+    {
+     "t": "[1, 2, 3, 4]",
+     "why": "These are the values of n before multiplying."
+    }
+   ],
+   "trick": "First write the range, then apply the rule to each."
+  },
+  {
+   "id": "csc-u09-b08",
+   "kind": "book",
+   "topic": "The type function",
+   "bookBack": 8,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "What is printed?",
+   "code": "print(type((1, 2)).__name__, type({}).__name__)",
+   "options": [
+    {
+     "t": "tuple dict",
+     "why": "type() tells the data type of any object. Empty curly braces make a dictionary."
+    },
+    {
+     "t": "list set",
+     "why": "Round brackets make a tuple, and {} is not a set."
+    },
+    {
+     "t": "tuple set",
+     "why": "An empty set is written as `set()`."
+    },
+    {
+     "t": "int dict",
+     "why": "(1, 2) has two values, so it is a tuple."
+    }
+   ],
+   "trick": "type() = “what are you?”"
+  },
+  {
+   "id": "csc-u09-b09",
+   "kind": "book",
+   "topic": "Lists and tuples",
+   "bookBack": 9,
+   "exams": [],
+   "q": "Four claims are made about lists and tuples. Which one is false?",
+   "options": [
+    {
+     "t": "extend() can add items to a tuple",
+     "why": "A tuple cannot be changed, so it has no extend(). The method belongs to lists."
+    },
+    {
+     "t": "Items of a list can be changed",
+     "why": "This is true. Lists are mutable."
+    },
+    {
+     "t": "Items of a tuple cannot be changed",
+     "why": "This is true. Tuples are immutable."
+    },
+    {
+     "t": "append() adds an item to a list",
+     "why": "This is true. It adds one at the end."
+    }
+   ],
+   "trick": "Methods that change things never work on a tuple."
+  },
+  {
+   "id": "csc-u09-b10",
+   "kind": "book",
+   "topic": "Set operations",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2023",
+    "Jun 2026"
+   ],
+   "q": "What is printed?",
+   "code": "x = {1, 2}\ny = {2, 3}\nprint(sorted(x | y))",
+   "options": [
+    {
+     "t": "[1, 2, 3]",
+     "why": "The sign | gives the union. A value found in both sets appears only once."
+    },
+    {
+     "t": "[1, 2, 2, 3]",
+     "why": "A set has no repeated values."
+    },
+    {
+     "t": "[2]",
+     "why": "This is the intersection, `x & y`."
+    },
+    {
+     "t": "[1, 3]",
+     "why": "This is the symmetric difference, `x ^ y`."
+    }
+   ],
+   "trick": "| is a wall pulled down: everyone together, no duplicates."
+  },
+  {
+   "id": "csc-u09-b11",
+   "kind": "book",
+   "topic": "Set operations",
+   "bookBack": 11,
+   "exams": [],
+   "q": "Set A has the cricket players and set B the football players. The coach wants those who play exactly one of the two games. Which operation is this?",
+   "options": [
+    {
+     "t": "Symmetric difference, `A ^ B`",
+     "why": "It has all the elements except those common to both."
+    },
+    {
+     "t": "Intersection, `A & B`",
+     "why": "This gives those who play both."
+    },
+    {
+     "t": "Union, `A | B`",
+     "why": "This gives everyone."
+    },
+    {
+     "t": "Difference, `A - B`",
+     "why": "This gives only those who play cricket and not football."
+    }
+   ],
+   "trick": "^ = either one, but not both."
+  },
+  {
+   "id": "csc-u09-b12",
+   "kind": "book",
+   "topic": "Dictionaries",
+   "bookBack": 12,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "In a dictionary each key is tied to its value by one symbol. Which line uses it correctly?",
+   "options": [
+    {
+     "t": "`d = {\"tn\": 33, \"kl\": 32}`",
+     "why": "A colon stands between the key and the value."
+    },
+    {
+     "t": "`d = {\"tn\" = 33, \"kl\" = 32}`",
+     "why": "The equals sign is not allowed here."
+    },
+    {
+     "t": "`d = {\"tn\"; 33, \"kl\"; 32}`",
+     "why": "Semicolons are not allowed here."
+    },
+    {
+     "t": "`d = {\"tn\" + 33, \"kl\" + 32}`",
+     "why": "This tries to add text and a number."
+    }
+   ],
+   "trick": "word : meaning, as in a real dictionary."
+  },
+  {
+   "id": "csc-u09-x01",
+   "kind": "exam",
+   "topic": "Set operations",
+   "bookBack": null,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "What is printed?",
+   "code": "m = {\"idli\", \"dosa\", \"vada\"}\nn = {\"vada\", \"poori\"}\nprint(sorted(m - n))",
+   "options": [
+    {
+     "t": "['dosa', 'idli']",
+     "why": "m − n keeps what is in m but not in n."
+    },
+    {
+     "t": "['poori']",
+     "why": "This is n − m."
+    },
+    {
+     "t": "['vada']",
+     "why": "This is common to both, m & n."
+    },
+    {
+     "t": "['dosa', 'idli', 'poori']",
+     "why": "This is the symmetric difference."
+    }
+   ],
+   "trick": "A − B = what A has that B does not."
+  },
+  {
+   "id": "csc-u09-p01",
+   "kind": "practice",
+   "topic": "Removing items",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "k = [5, 6, 7, 8]\nk.pop(1)\nk.remove(8)\nprint(k)",
+   "options": [
+    {
+     "t": "[5, 7]",
+     "why": "pop(1) removes the item at index 1, which is 6. remove(8) removes the value 8."
+    },
+    {
+     "t": "[6, 7]",
+     "why": "Index 1 is the second item, not the first."
+    },
+    {
+     "t": "[5, 6]",
+     "why": "7 is not removed."
+    },
+    {
+     "t": "An error",
+     "why": "Both the index and the value exist."
+    }
+   ],
+   "trick": "pop by Position, remove by value."
+  },
+  {
+   "id": "csc-u09-p02",
+   "kind": "practice",
+   "topic": "Tuples",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the type of `t = (10)` and of `u = (10,)`?",
+   "options": [
+    {
+     "t": "int and tuple",
+     "why": "A tuple with one element needs a comma after it."
+    },
+    {
+     "t": "tuple and tuple",
+     "why": "Brackets alone do not make a tuple."
+    },
+    {
+     "t": "tuple and int",
+     "why": "These are swapped."
+    },
+    {
+     "t": "int and list",
+     "why": "Lists use square brackets."
+    }
+   ],
+   "trick": "One-item tuple: the comma does the magic."
+  },
+  {
+   "id": "csc-u09-p03",
+   "kind": "practice",
+   "topic": "Dictionaries",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "stock = {\"rice\": 5, \"dal\": 2}\nstock[\"oil\"] = 1\nstock[\"dal\"] = 9\nprint(len(stock), stock[\"dal\"])",
+   "options": [
+    {
+     "t": "3 9",
+     "why": "A new key is added. An old key gets a new value."
+    },
+    {
+     "t": "4 9",
+     "why": "\"dal\" is changed, not added again."
+    },
+    {
+     "t": "3 2",
+     "why": "The value of \"dal\" was replaced."
+    },
+    {
+     "t": "2 9",
+     "why": "\"oil\" is a new key."
+    }
+   ],
+   "trick": "New key → add. Old key → replace."
+  }
+ ]
+}

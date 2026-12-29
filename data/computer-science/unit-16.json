@@ -1,0 +1,397 @@
+{
+ "subject": "computer-science",
+ "unit": 16,
+ "title": "Data Visualization Using Pyplot",
+ "bookBackCount": 9,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u16-b01",
+   "kind": "book",
+   "topic": "Matplotlib",
+   "bookBack": 1,
+   "exams": [],
+   "q": "A line begins with `import ____ as plt`, and then `plt.plot()` draws a two-dimensional chart. What fills the blank?",
+   "options": [
+    {
+     "t": "`matplotlib.pyplot`",
+     "why": "pyplot is the part of matplotlib that draws 2D charts."
+    },
+    {
+     "t": "`matplotlib.csv`",
+     "why": "The library has no such part for drawing."
+    },
+    {
+     "t": "`pyplot.charts`",
+     "why": "This name is not correct."
+    },
+    {
+     "t": "`python.plot`",
+     "why": "This name is not correct."
+    }
+   ],
+   "trick": "PYthon + PLOT = PYPLOT, inside matplotlib."
+  },
+  {
+   "id": "csc-u16-b02",
+   "kind": "book",
+   "topic": "Installing packages",
+   "bookBack": 2,
+   "exams": [],
+   "q": "You type `____ install matplotlib` at the command prompt. Which package manager fills the blank?",
+   "options": [
+    {
+     "t": "`pip`",
+     "why": "It installs Python packages from the internet."
+    },
+    {
+     "t": "`get`",
+     "why": "This is not Python's package manager."
+    },
+    {
+     "t": "`plt`",
+     "why": "This is a short name used for pyplot."
+    },
+    {
+     "t": "`idle`",
+     "why": "This is the Python editor."
+    }
+   ],
+   "trick": "PIP: Python's Installer of Packages."
+  },
+  {
+   "id": "csc-u16-b03",
+   "kind": "book",
+   "topic": "Data visualisation",
+   "bookBack": 3,
+   "exams": [],
+   "q": "A long table of rainfall is hard to read, so it is shown as a coloured chart. What is this graphical showing of data called?",
+   "options": [
+    {
+     "t": "Data visualisation",
+     "why": "It helps us to see patterns quickly."
+    },
+    {
+     "t": "Data encryption",
+     "why": "This hides data."
+    },
+    {
+     "t": "Data entry",
+     "why": "This is typing data in."
+    },
+    {
+     "t": "Data compression",
+     "why": "This makes files smaller."
+    }
+   ],
+   "trick": "VISUAL = what the eye sees."
+  },
+  {
+   "id": "csc-u16-b04",
+   "kind": "book",
+   "topic": "Dashboards",
+   "bookBack": 4,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "A manager sees sales, stock and staff charts together on one screen that updates itself. What is this screen called?",
+   "options": [
+    {
+     "t": "A dashboard",
+     "why": "It brings many resources into one unified visual display."
+    },
+    {
+     "t": "A compiler",
+     "why": "This translates programs."
+    },
+    {
+     "t": "A spreadsheet cell",
+     "why": "This holds one value."
+    },
+    {
+     "t": "A scatter plot",
+     "why": "This is a single chart."
+    }
+   ],
+   "trick": "Like the DASHBOARD of a car: every dial in one place."
+  },
+  {
+   "id": "csc-u16-b05",
+   "kind": "book",
+   "topic": "Matplotlib",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "Which Python library do you need if you want to turn marks into bar charts and pie charts?",
+   "options": [
+    {
+     "t": "matplotlib",
+     "why": "It is the popular library for plotting."
+    },
+    {
+     "t": "getopt",
+     "why": "This reads options from the command line."
+    },
+    {
+     "t": "sqlite3",
+     "why": "This works with a database."
+    },
+    {
+     "t": "random",
+     "why": "This gives random numbers."
+    }
+   ],
+   "trick": "MATh + PLOT + LIBrary."
+  },
+  {
+   "id": "csc-u16-b06",
+   "kind": "book",
+   "topic": "Line charts",
+   "bookBack": 6,
+   "exams": [],
+   "q": "Points for each month are joined by straight segments to show how a price moved. Which chart is this?",
+   "options": [
+    {
+     "t": "Line chart",
+     "why": "It shows a series of points, called markers, joined by straight lines."
+    },
+    {
+     "t": "Pie chart",
+     "why": "This shows parts of a whole."
+    },
+    {
+     "t": "Bar chart",
+     "why": "This uses separate bars."
+    },
+    {
+     "t": "Histogram",
+     "why": "This groups values into ranges."
+    }
+   ],
+   "trick": "Join the dots = LINE chart.",
+   "note": "In the book-back version, “Line chart” is missing from the options, so the options printed there do not fit well. Ask your teacher how it will be marked."
+  },
+  {
+   "id": "csc-u16-b07",
+   "kind": "book",
+   "topic": "The plot function",
+   "bookBack": 7,
+   "exams": [],
+   "q": "What does `plt.plot(5, 8)` do when 5 and 8 are single numbers?",
+   "options": [
+    {
+     "t": "It takes x = 5 and y = 8, a single point",
+     "why": "With one point there is no line to see unless a marker is added."
+    },
+    {
+     "t": "It draws a line of length 13",
+     "why": "The numbers are not added."
+    },
+    {
+     "t": "It draws 5 bars of height 8",
+     "why": "This would need `plt.bar()`."
+    },
+    {
+     "t": "It makes a pie with 5 and 8",
+     "why": "This would need `plt.pie()`."
+    }
+   ],
+   "trick": "plot(x, y): x first, y second.",
+   "note": "In the book-back version, pick the graph whose axes are centred on the given x and y."
+  },
+  {
+   "id": "csc-u16-b08",
+   "kind": "book",
+   "topic": "Line charts",
+   "bookBack": 8,
+   "exams": [],
+   "q": "Which chart is best to show how the population of a town changed from 1990 to 2020?",
+   "options": [
+    {
+     "t": "A line chart",
+     "why": "It shows a trend over time, with the points drawn in order of time."
+    },
+    {
+     "t": "A pie chart",
+     "why": "This shows shares at one time."
+    },
+    {
+     "t": "A scatter plot",
+     "why": "This shows how two quantities are related."
+    },
+    {
+     "t": "A word cloud",
+     "why": "This shows how often words appear."
+    }
+   ],
+   "trick": "TimeLINE → LINE chart."
+  },
+  {
+   "id": "csc-u16-b09",
+   "kind": "book",
+   "topic": "Pie charts",
+   "bookBack": 9,
+   "exams": [],
+   "q": "`plt.pie(v, labels=n, autopct=\"%.1f %%\")` draws a chart. What does `autopct` do?",
+   "options": [
+    {
+     "t": "It writes the percentage on each slice",
+     "why": "The text pattern decides how many decimal places are shown."
+    },
+    {
+     "t": "It chooses the colours",
+     "why": "This is done by `colors`."
+    },
+    {
+     "t": "It turns the chart",
+     "why": "This is done by `startangle`."
+    },
+    {
+     "t": "It names the slices",
+     "why": "This is done by `labels`."
+    }
+   ],
+   "trick": "AUTO PCT = automatic PerCenT."
+  },
+  {
+   "id": "csc-u16-x01",
+   "kind": "exam",
+   "topic": "Showing a chart",
+   "bookBack": null,
+   "exams": [
+    "Aug 2021"
+   ],
+   "q": "A script makes a chart with `plt.plot()`, but no window appears. Which line is missing?",
+   "options": [
+    {
+     "t": "`plt.show()`",
+     "why": "It displays the figure. It is usually the last line."
+    },
+    {
+     "t": "`plt.open()`",
+     "why": "pyplot has no such function."
+    },
+    {
+     "t": "`plt.start()`",
+     "why": "pyplot has no such function."
+    },
+    {
+     "t": "`plt.print()`",
+     "why": "pyplot has no such function."
+    }
+   ],
+   "trick": "First draw, then SHOW."
+  },
+  {
+   "id": "csc-u16-x02",
+   "kind": "exam",
+   "topic": "Infographics",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "A poster explains dengue with icons, numbers and small charts in one picture. What is this kind of graphic called?",
+   "options": [
+    {
+     "t": "An infographic",
+     "why": "It is information shown in graphic form."
+    },
+    {
+     "t": "A dashboard",
+     "why": "This gathers several charts on a screen for watching data."
+    },
+    {
+     "t": "A plot",
+     "why": "This is a single graph."
+    },
+    {
+     "t": "A flowchart",
+     "why": "This shows the steps of a process."
+    }
+   ],
+   "trick": "INFOrmation + GRAPHIC."
+  },
+  {
+   "id": "csc-u16-p01",
+   "kind": "practice",
+   "topic": "Labels",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which function puts the words “Month” below the horizontal axis?",
+   "options": [
+    {
+     "t": "`plt.xlabel(\"Month\")`",
+     "why": "xlabel names the x-axis."
+    },
+    {
+     "t": "`plt.ylabel(\"Month\")`",
+     "why": "This names the vertical axis."
+    },
+    {
+     "t": "`plt.title(\"Month\")`",
+     "why": "This puts a heading at the top."
+    },
+    {
+     "t": "`plt.legend(\"Month\")`",
+     "why": "This explains the lines or colours."
+    }
+   ],
+   "trick": "X lies flat, Y stands high."
+  },
+  {
+   "id": "csc-u16-p02",
+   "kind": "practice",
+   "topic": "Bar chart and histogram",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is a clear difference between a bar chart and a histogram?",
+   "options": [
+    {
+     "t": "A bar chart has gaps between its bars, and a histogram does not",
+     "why": "A bar chart compares groups. A histogram shows numbers in continuous ranges."
+    },
+    {
+     "t": "A histogram has gaps between its bars, and a bar chart does not",
+     "why": "These are swapped."
+    },
+    {
+     "t": "A bar chart shows only percentages",
+     "why": "That is closer to a pie chart."
+    },
+    {
+     "t": "A histogram can show only two bars",
+     "why": "It can show many."
+    }
+   ],
+   "trick": "HISTogram: bars hug each other."
+  },
+  {
+   "id": "csc-u16-p03",
+   "kind": "practice",
+   "topic": "The plot function",
+   "bookBack": null,
+   "exams": [],
+   "q": "Only one list is given: `plt.plot([4, 7, 1])`. What does pyplot use for the x values?",
+   "options": [
+    {
+     "t": "0, 1, 2",
+     "why": "It takes the list as y values and numbers x from 0."
+    },
+    {
+     "t": "1, 2, 3",
+     "why": "The count begins at 0, as in Python lists."
+    },
+    {
+     "t": "4, 7, 1",
+     "why": "These are the y values."
+    },
+    {
+     "t": "It gives an error",
+     "why": "One list is enough."
+    }
+   ],
+   "trick": "One list = y values. x starts at 0."
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "subject": "computer-science",
+ "unit": 7,
+ "title": "Python Functions",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u07-b01",
+   "kind": "book",
+   "topic": "Functions",
+   "bookBack": 1,
+   "exams": [],
+   "q": "Ten lines of code that print a report are given the name `report`, so they can be run by writing that name. What have you made?",
+   "options": [
+    {
+     "t": "A function",
+     "why": "It is a named block of code that does one specific job."
+    },
+    {
+     "t": "A loop",
+     "why": "It repeats lines, but has no name."
+    },
+    {
+     "t": "A branch",
+     "why": "It chooses between lines."
+    },
+    {
+     "t": "A comment",
+     "why": "It is ignored."
+    }
+   ],
+   "trick": "Name + block + one job = function."
+  },
+  {
+   "id": "csc-u07-b02",
+   "kind": "book",
+   "topic": "Recursion",
+   "bookBack": 2,
+   "exams": [
+    "Mar 2023",
+    "Mar 2026"
+   ],
+   "q": "What is printed, and what is this kind of function called?",
+   "code": "def f(n):\n    if n == 1:\n        return 1\n    return n * f(n - 1)\nprint(f(4))",
+   "options": [
+    {
+     "t": "24, and it is recursive",
+     "why": "f calls itself until n is 1: 4 × 3 × 2 × 1."
+    },
+    {
+     "t": "24, and it is anonymous",
+     "why": "It has the name f."
+    },
+    {
+     "t": "10, and it is recursive",
+     "why": "The values are multiplied, not added."
+    },
+    {
+     "t": "An error, as a function cannot call itself",
+     "why": "Python allows this."
+    }
+   ],
+   "trick": "RECURsion: it OCCURS again inside itself. It needs a stopping condition."
+  },
+  {
+   "id": "csc-u07-b03",
+   "kind": "book",
+   "topic": "Lambda functions",
+   "bookBack": 3,
+   "exams": [
+    "May 2022",
+    "Jun 2023",
+    "Jun 2024"
+   ],
+   "q": "What is printed, and what kind of function is used?",
+   "code": "s = lambda a, b: a + b\nprint(s(30, 12))",
+   "options": [
+    {
+     "t": "42, by an anonymous function",
+     "why": "A function made with lambda has no name of its own."
+    },
+    {
+     "t": "42, by a recursive function",
+     "why": "It does not call itself."
+    },
+    {
+     "t": "3012, by a built-in function",
+     "why": "Numbers are added, not joined."
+    },
+    {
+     "t": "An error, as `def` is missing",
+     "why": "lambda does not need def."
+    }
+   ],
+   "trick": "LAMBda: a quiet little LAMB with no name."
+  },
+  {
+   "id": "csc-u07-b04",
+   "kind": "book",
+   "topic": "Defining a function",
+   "bookBack": 4,
+   "exams": [
+    "Sep 2020",
+    "Jul 2022"
+   ],
+   "q": "Fill the blank so that the code works.",
+   "code": "____ greet():\n    print(\"Vanakkam\")",
+   "options": [
+    {
+     "t": "`def`",
+     "why": "This keyword begins a function block."
+    },
+    {
+     "t": "`function`",
+     "why": "This is used in some other languages."
+    },
+    {
+     "t": "`define`",
+     "why": "Python uses the short form."
+    },
+    {
+     "t": "`begin`",
+     "why": "Python has no such keyword."
+    }
+   ],
+   "trick": "DEF = DEFine."
+  },
+  {
+   "id": "csc-u07-b05",
+   "kind": "book",
+   "topic": "The return statement",
+   "bookBack": 5,
+   "exams": [
+    "Aug 2021",
+    "Mar 2025"
+   ],
+   "q": "What is printed?",
+   "code": "def test():\n    return 5\n    print(\"end\")\nprint(test())",
+   "options": [
+    {
+     "t": "5",
+     "why": "`return` leaves the function at once, so the line after it never runs."
+    },
+    {
+     "t": "5, and then end",
+     "why": "The second line is never reached."
+    },
+    {
+     "t": "end, and then 5",
+     "why": "`return` comes first."
+    },
+    {
+     "t": "Nothing",
+     "why": "The returned value is printed."
+    }
+   ],
+   "trick": "RETURN = go home now."
+  },
+  {
+   "id": "csc-u07-b06",
+   "kind": "book",
+   "topic": "Defining a function",
+   "bookBack": 6,
+   "exams": [],
+   "q": "What must be added at the end of this header line?",
+   "code": "def area(r)",
+   "options": [
+    {
+     "t": "`:`",
+     "why": "The colon shows that an indented block follows."
+    },
+    {
+     "t": "`;`",
+     "why": "This does not start a block."
+    },
+    {
+     "t": "`{`",
+     "why": "Python does not use braces for blocks."
+    },
+    {
+     "t": "`.`",
+     "why": "This is used to reach members."
+    }
+   ],
+   "trick": "if, for, while, def, class: all end with a colon."
+  },
+  {
+   "id": "csc-u07-b07",
+   "kind": "book",
+   "topic": "Arguments",
+   "bookBack": 7,
+   "exams": [],
+   "q": "`def show(name, mark)` is called as `show(\"Ravi\", 95)`. The first value goes to the first name and the second to the second. What are such arguments called?",
+   "options": [
+    {
+     "t": "Required arguments",
+     "why": "They must be given in the correct position and number."
+    },
+    {
+     "t": "Keyword arguments",
+     "why": "These are matched by name, as in `show(mark=95, name=\"Ravi\")`."
+    },
+    {
+     "t": "Default arguments",
+     "why": "These have a value ready in the definition."
+    },
+    {
+     "t": "Variable-length arguments",
+     "why": "These use a star and accept any number."
+    }
+   ],
+   "trick": "REQUIRED = right number, right order."
+  },
+  {
+   "id": "csc-u07-b08",
+   "kind": "book",
+   "topic": "Facts about functions",
+   "bookBack": 8,
+   "exams": [],
+   "q": "Two students talk about Python functions. Arun says that the types of parameters need not be declared. Bala says that a function may be named `while`. Who is right?",
+   "options": [
+    {
+     "t": "Only Arun",
+     "why": "Python finds the type from the value. A keyword such as while cannot be used as a name."
+    },
+    {
+     "t": "Only Bala",
+     "why": "Keywords are reserved."
+    },
+    {
+     "t": "Both",
+     "why": "Bala is wrong."
+    },
+    {
+     "t": "Neither",
+     "why": "Arun is right."
+    }
+   ],
+   "trick": "No types needed. No keywords as names."
+  },
+  {
+   "id": "csc-u07-b09",
+   "kind": "book",
+   "topic": "Conditions",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "A gift is given to every customer whose number is a multiple of 7. Which condition is correct?",
+   "options": [
+    {
+     "t": "`if n % 7 == 0:`",
+     "why": "The remainder must be equal to 0, and comparison needs two equals signs."
+    },
+    {
+     "t": "`if n % 7 = 0:`",
+     "why": "One equals sign assigns, so this is a syntax error."
+    },
+    {
+     "t": "`if n / 7 = 0:`",
+     "why": "This is also a syntax error, and / does not give a remainder."
+    },
+    {
+     "t": "`if n // 7 == 0:`",
+     "why": "This is true for 0 to 6, not for multiples of 7."
+    }
+   ],
+   "trick": "Multiple of k → `% k == 0`."
+  },
+  {
+   "id": "csc-u07-b10",
+   "kind": "book",
+   "topic": "Defining a function",
+   "bookBack": 10,
+   "exams": [],
+   "q": "A program must have its own function `average()`. Which first line is correct?",
+   "options": [
+    {
+     "t": "`def average():`",
+     "why": "The keyword, the name, brackets and a colon."
+    },
+    {
+     "t": "`def average()`",
+     "why": "The colon is missing."
+    },
+    {
+     "t": "`average() def:`",
+     "why": "The keyword must come first."
+    },
+    {
+     "t": "`call average():`",
+     "why": "`call` is not a keyword."
+    }
+   ],
+   "trick": "def + name + ( ) + :"
+  },
+  {
+   "id": "csc-u07-x01",
+   "kind": "exam",
+   "topic": "Math functions",
+   "bookBack": null,
+   "exams": [
+    "Mar 2020"
+   ],
+   "q": "What is printed?",
+   "code": "import math\nprint(math.floor(9.99), math.floor(-2.1))",
+   "options": [
+    {
+     "t": "9 -3",
+     "why": "floor gives the largest integer that is not greater than the number, so it always moves down."
+    },
+    {
+     "t": "10 -2",
+     "why": "This is what ceil gives."
+    },
+    {
+     "t": "9 -2",
+     "why": "−2 is greater than −2.1, so it is not the floor."
+    },
+    {
+     "t": "10 -3",
+     "why": "floor never rounds up."
+    }
+   ],
+   "trick": "FLOOR is below your feet: go down the number line."
+  },
+  {
+   "id": "csc-u07-x02",
+   "kind": "exam",
+   "topic": "Math functions",
+   "bookBack": null,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "What is printed?",
+   "code": "import math\nprint(math.ceil(6.01), math.ceil(-7.8))",
+   "options": [
+    {
+     "t": "7 -7",
+     "why": "ceil gives the smallest integer that is not less than the number, so it always moves up."
+    },
+    {
+     "t": "6 -8",
+     "why": "This is what floor gives."
+    },
+    {
+     "t": "7 -8",
+     "why": "−8 is lower than −7.8, so it is not the ceiling."
+    },
+    {
+     "t": "6 -7",
+     "why": "6 is lower than 6.01."
+    }
+   ],
+   "trick": "CEILing is above your head: go up. For negatives, up means closer to 0."
+  },
+  {
+   "id": "csc-u07-x03",
+   "kind": "exam",
+   "topic": "Character functions",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "What is printed? The code of 'A' is 65.",
+   "code": "print(ord('D'), chr(67))",
+   "options": [
+    {
+     "t": "68 C",
+     "why": "ord gives the code of a character, and chr gives the character of a code."
+    },
+    {
+     "t": "D 67",
+     "why": "Nothing has been changed in this answer."
+    },
+    {
+     "t": "100 c",
+     "why": "These are for small letters."
+    },
+    {
+     "t": "69 D",
+     "why": "Count from A = 65: B 66, C 67, D 68."
+    }
+   ],
+   "trick": "ORD = ORDer number. CHR = CHaRacter."
+  },
+  {
+   "id": "csc-u07-p01",
+   "kind": "practice",
+   "topic": "Default arguments",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "def bill(amount, tax=10):\n    print(amount + tax)\nbill(100)\nbill(100, 5)",
+   "options": [
+    {
+     "t": "110 and 105",
+     "why": "The default 10 is used only when no second value is given."
+    },
+    {
+     "t": "110 and 110",
+     "why": "The second call gives its own tax."
+    },
+    {
+     "t": "An error in the first call",
+     "why": "The default value fills the gap."
+    },
+    {
+     "t": "100 and 105",
+     "why": "The default is added in the first call."
+    }
+   ],
+   "trick": "Default = used when you say nothing."
+  },
+  {
+   "id": "csc-u07-p02",
+   "kind": "practice",
+   "topic": "Scope in functions",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "c = 1\ndef add():\n    global c\n    c = c + 2\nadd()\nprint(c)",
+   "options": [
+    {
+     "t": "3",
+     "why": "The word `global` lets the function change the c outside."
+    },
+    {
+     "t": "1",
+     "why": "This would be so if c were only local."
+    },
+    {
+     "t": "2",
+     "why": "The function adds 2 to 1."
+    },
+    {
+     "t": "An error",
+     "why": "The error comes only if `global` is left out."
+    }
+   ],
+   "trick": "GLOBAL = I mean the outside one."
+  },
+  {
+   "id": "csc-u07-p03",
+   "kind": "practice",
+   "topic": "Built-in functions",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "print(round(17.89, 1), abs(-4), pow(2, 5))",
+   "options": [
+    {
+     "t": "17.9 4 32",
+     "why": "round keeps one decimal place, abs removes the sign, and pow raises to the power."
+    },
+    {
+     "t": "18 4 10",
+     "why": "One decimal place is kept, and pow does not multiply."
+    },
+    {
+     "t": "17.9 -4 32",
+     "why": "abs gives a positive number."
+    },
+    {
+     "t": "17.8 4 25",
+     "why": "17.89 rounds up, and 2 to the power 5 is 32."
+    }
+   ],
+   "trick": "pow(2, 5) = 2 to the POWer 5."
+  }
+ ]
+}

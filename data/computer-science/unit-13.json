@@ -1,0 +1,408 @@
+{
+ "subject": "computer-science",
+ "unit": 13,
+ "title": "Python and CSV Files",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u13-b01",
+   "kind": "book",
+   "topic": "CSV files",
+   "bookBack": 1,
+   "exams": [
+    "Mar 2020",
+    "Mar 2024"
+   ],
+   "q": "A CSV file is plain text with one record on each line, and it has no formulas or formats. Which other name does it have?",
+   "options": [
+    {
+     "t": "Flat file",
+     "why": "It has no structure other than rows of text."
+    },
+    {
+     "t": "Tree file",
+     "why": "Its data has no levels."
+    },
+    {
+     "t": "Binary file",
+     "why": "It is text that people can read."
+    },
+    {
+     "t": "Image file",
+     "why": "It has no pictures."
+    }
+   ],
+   "trick": "CSV is as FLAT as a sheet of paper."
+  },
+  {
+   "id": "csc-u13-b02",
+   "kind": "book",
+   "topic": "Line endings",
+   "bookBack": 2,
+   "exams": [
+    "May 2022",
+    "Jun 2024",
+    "Mar 2026"
+   ],
+   "q": "On old typewriters, one movement took the paper holder back to the left and another moved the paper up a line. Which pair of terms, short form CRLF, came from this?",
+   "options": [
+    {
+     "t": "Carriage Return and Line Feed",
+     "why": "They are written as \\r and \\n, and end a line in a CSV file."
+    },
+    {
+     "t": "Character Reset and Line Format",
+     "why": "This is not the expansion."
+    },
+    {
+     "t": "Cursor Right and Line Finish",
+     "why": "This is not the expansion."
+    },
+    {
+     "t": "Carriage Release and Link Field",
+     "why": "This is not the expansion."
+    }
+   ],
+   "trick": "The CARRIAGE RETURNs, then the LINE is FED."
+  },
+  {
+   "id": "csc-u13-b03",
+   "kind": "book",
+   "topic": "The csv module",
+   "bookBack": 3,
+   "exams": [],
+   "q": "Which line must come first in a Python program that uses `reader()` and `writer()` on a file of comma separated data?",
+   "options": [
+    {
+     "t": "`import csv`",
+     "why": "This built-in module provides the functions for CSV files."
+    },
+    {
+     "t": "`import excel`",
+     "why": "Python has no built-in module with this name."
+    },
+    {
+     "t": "`import comma`",
+     "why": "Python has no built-in module with this name."
+    },
+    {
+     "t": "`import os`",
+     "why": "This is for working with the operating system."
+    }
+   ],
+   "trick": "Work on CSV → import csv."
+  },
+  {
+   "id": "csc-u13-b04",
+   "kind": "book",
+   "topic": "File modes",
+   "bookBack": 4,
+   "exams": [
+    "Jul 2022",
+    "Mar 2023",
+    "Jun 2025",
+    "Jun 2026"
+   ],
+   "q": "A program must copy a photograph, so the file is opened with \"rb\". What does the b mean?",
+   "options": [
+    {
+     "t": "Binary mode",
+     "why": "Files that are not text, such as images and exe files, are read as bytes."
+    },
+    {
+     "t": "Backup mode",
+     "why": "Python has no such mode."
+    },
+    {
+     "t": "Block mode",
+     "why": "Python has no such mode."
+    },
+    {
+     "t": "Basic mode",
+     "why": "Python has no such mode."
+    }
+   ],
+   "trick": "Pictures → b for Binary. Text → t."
+  },
+  {
+   "id": "csc-u13-b05",
+   "kind": "book",
+   "topic": "Reading rows",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "The first line of a file has only headings. How can the reader object `r` move past it?",
+   "options": [
+    {
+     "t": "`next(r)`",
+     "why": "It takes one row and moves on, so the loop starts with the second row."
+    },
+    {
+     "t": "`skip(r)`",
+     "why": "Python has no such function."
+    },
+    {
+     "t": "`r.omit()`",
+     "why": "The reader has no such method."
+    },
+    {
+     "t": "`pass(r)`",
+     "why": "pass is a statement that does nothing."
+    }
+   ],
+   "trick": "“NEXT, please!”"
+  },
+  {
+   "id": "csc-u13-b06",
+   "kind": "book",
+   "topic": "Line terminator",
+   "bookBack": 6,
+   "exams": [],
+   "q": "`writer()` puts a certain string at the end of each line it produces, and by default it is `\\r\\n`. What is this string called?",
+   "options": [
+    {
+     "t": "The line terminator",
+     "why": "It can be changed in a dialect with `lineterminator`."
+    },
+    {
+     "t": "The delimiter",
+     "why": "This separates the fields within a line."
+    },
+    {
+     "t": "The quote character",
+     "why": "This surrounds a field that has special characters."
+    },
+    {
+     "t": "The header",
+     "why": "This is the row of headings."
+    }
+   ],
+   "trick": "TERMINATOR ends the line."
+  },
+  {
+   "id": "csc-u13-b07",
+   "kind": "book",
+   "topic": "Reading rows",
+   "bookBack": 7,
+   "exams": [],
+   "q": "What is printed? The list stands for the lines of a file.",
+   "code": "import csv\nlines = [\"item,price\", \"pen,10\", \"book,40\"]\nr = csv.reader(lines)\nnext(r)\nfor row in r:\n    print(row[0], end=' ')",
+   "options": [
+    {
+     "t": "pen book",
+     "why": "next() moves past the headings, and row[0] is the first field."
+    },
+    {
+     "t": "item pen book",
+     "why": "The first row has been skipped."
+    },
+    {
+     "t": "10 40",
+     "why": "These are `row[1]`."
+    },
+    {
+     "t": "book",
+     "why": "Only one row is skipped."
+    }
+   ],
+   "trick": "Count: next() eats one row."
+  },
+  {
+   "id": "csc-u13-b08",
+   "kind": "book",
+   "topic": "DictReader",
+   "bookBack": 8,
+   "exams": [],
+   "q": "You want to write `row[\"price\"]` instead of `row[1]` while reading a CSV file. Which class gives rows in this form?",
+   "options": [
+    {
+     "t": "`csv.DictReader`",
+     "why": "It maps the data of each row to a dictionary, using the headings as keys."
+    },
+    {
+     "t": "`csv.reader`",
+     "why": "It gives each row as a list."
+    },
+    {
+     "t": "`csv.writer`",
+     "why": "It writes rows."
+    },
+    {
+     "t": "`csv.ListReader`",
+     "why": "The module has no such class."
+    }
+   ],
+   "trick": "Dictionary reading → DICTreader."
+  },
+  {
+   "id": "csc-u13-b09",
+   "kind": "book",
+   "topic": "Changing a file",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "A shop corrects a price in its CSV file, and also puts in some new items. What general word does the book use for such changes to an existing file?",
+   "options": [
+    {
+     "t": "Modification",
+     "why": "It covers changing data and adding more data."
+    },
+    {
+     "t": "Creation",
+     "why": "This makes a new file."
+    },
+    {
+     "t": "Compilation",
+     "why": "This translates a program."
+    },
+    {
+     "t": "Termination",
+     "why": "This ends something."
+    }
+   ],
+   "trick": "MODIFY = make it different, by change or by adding.",
+   "note": "In the options, “Appending” means only adding at the end. When changing is also mentioned, choose Modification."
+  },
+  {
+   "id": "csc-u13-b10",
+   "kind": "book",
+   "topic": "Writing rows",
+   "bookBack": 10,
+   "exams": [],
+   "q": "What does the file hold after this? Here `f` is an open file.",
+   "code": "import csv, io\nf = io.StringIO()\nw = csv.writer(f, lineterminator='\\n')\nw.writerows([[\"Mon\"], [\"Tue\"]])\nprint(f.getvalue(), end='')",
+   "options": [
+    {
+     "t": "Mon and Tue on separate lines",
+     "why": "writerows() writes each inner list as one row."
+    },
+    {
+     "t": "Mon,Tue on one line",
+     "why": "This would need `writerow([\"Mon\", \"Tue\"])`."
+    },
+    {
+     "t": "M,o,n and T,u,e",
+     "why": "This happens if plain strings are given instead of lists."
+    },
+    {
+     "t": "Only Mon",
+     "why": "writerows() writes all the rows."
+    }
+   ],
+   "trick": "writerow = one row. writerowS = many rowS."
+  },
+  {
+   "id": "csc-u13-x01",
+   "kind": "exam",
+   "topic": "CSV files",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "Open a CSV file in Notepad and you see `Ravi,45,Trichy`. What do the letters C and S in the name tell you?",
+   "options": [
+    {
+     "t": "Comma Separated",
+     "why": "The full form is Comma Separated Values."
+    },
+    {
+     "t": "Column Sorted",
+     "why": "The data need not be sorted."
+    },
+    {
+     "t": "Computer Saved",
+     "why": "This is true of every file, but is not the expansion."
+    },
+    {
+     "t": "Condition Special",
+     "why": "These words were used as wrong options in the exam."
+    }
+   ],
+   "trick": "See the Commas that Separate the Values."
+  },
+  {
+   "id": "csc-u13-p01",
+   "kind": "practice",
+   "topic": "Opening files",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the benefit of `with open(\"a.csv\") as f:`?",
+   "options": [
+    {
+     "t": "The file is closed by itself when the block ends",
+     "why": "This is so even if an error occurs."
+    },
+    {
+     "t": "The file can never be changed",
+     "why": "The mode decides this, not `with`."
+    },
+    {
+     "t": "The file is opened twice",
+     "why": "It is opened once."
+    },
+    {
+     "t": "The file becomes binary",
+     "why": "This needs the letter b."
+    }
+   ],
+   "trick": "WITH a helper who shuts the door behind you."
+  },
+  {
+   "id": "csc-u13-p02",
+   "kind": "practice",
+   "topic": "File modes",
+   "bookBack": null,
+   "exams": [],
+   "q": "A program opens an old file in mode \"w\" and writes one line. What happens to the old data?",
+   "options": [
+    {
+     "t": "It is lost",
+     "why": "Mode w starts with an empty file. Use \"a\" to keep the old data."
+    },
+    {
+     "t": "It stays above the new line",
+     "why": "This is mode \"a\"."
+    },
+    {
+     "t": "It stays below the new line",
+     "why": "No mode does this."
+    },
+    {
+     "t": "An error stops the program",
+     "why": "Mode w works on existing files too."
+    }
+   ],
+   "trick": "W = Wipe and write. A = Add."
+  },
+  {
+   "id": "csc-u13-p03",
+   "kind": "practice",
+   "topic": "Commas in data",
+   "bookBack": null,
+   "exams": [],
+   "q": "One field in a CSV file is `Trichy, Tamil Nadu`. How should it be stored so that it stays one field?",
+   "options": [
+    {
+     "t": "Inside double quotes",
+     "why": "\"Trichy, Tamil Nadu\" is then read as one value."
+    },
+    {
+     "t": "With a # before it",
+     "why": "This has no meaning in CSV."
+    },
+    {
+     "t": "On two lines",
+     "why": "This would break the record."
+    },
+    {
+     "t": "Inside square brackets",
+     "why": "Brackets are not special in CSV."
+    }
+   ],
+   "trick": "A comma inside data needs a coat of quotes."
+  }
+ ]
+}

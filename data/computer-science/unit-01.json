@@ -1,0 +1,381 @@
+{
+ "subject": "computer-science",
+ "unit": 1,
+ "title": "Function",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u01-b01",
+   "kind": "book",
+   "topic": "Subroutines",
+   "bookBack": 1,
+   "exams": [
+    "Sep 2020",
+    "Aug 2021",
+    "Mar 2023"
+   ],
+   "q": "A billing program needs the tax worked out in ten places. The programmer writes those few lines once, gives them a name and calls them each time. What has the programmer written?",
+   "options": [
+    {
+     "t": "A subroutine",
+     "why": "It is a small section of code for one task that can be used again and again. Subroutines are the building blocks of programs."
+    },
+    {
+     "t": "A file",
+     "why": "A file stores data or code. It is not called to do a task."
+    },
+    {
+     "t": "Pseudo code",
+     "why": "This is a plan written in simple words, not running code."
+    },
+    {
+     "t": "A module",
+     "why": "A module is a larger unit that can hold many subroutines."
+    }
+   ],
+   "trick": "SUBroutine = a small SUB-job, written once and called often."
+  },
+  {
+   "id": "csc-u01-b02",
+   "kind": "book",
+   "topic": "Functions",
+   "bookBack": 2,
+   "exams": [
+    "Jul 2022"
+   ],
+   "q": "A name inside a larger program takes inputs such as x and y, works on them and gives back one output. What is this unit called?",
+   "options": [
+    {
+     "t": "A function",
+     "why": "It is defined inside a greater code structure and works on many kinds of input."
+    },
+    {
+     "t": "A file",
+     "why": "A file does not take inputs and return an output."
+    },
+    {
+     "t": "A comment",
+     "why": "The computer ignores comments."
+    },
+    {
+     "t": "An operating system",
+     "why": "This runs the whole computer."
+    }
+   ],
+   "trick": "FUNction: something goes in, something comes out."
+  },
+  {
+   "id": "csc-u01-b03",
+   "kind": "book",
+   "topic": "Definitions",
+   "bookBack": 3,
+   "exams": [
+    "May 2022",
+    "Mar 2025"
+   ],
+   "q": "In `let area r = 3.14 * r * r`, the word `let` binds a name to an expression. What is the whole line called?",
+   "options": [
+    {
+     "t": "A definition",
+     "why": "A definition is a distinct syntactic block that gives a name to a value or function."
+    },
+    {
+     "t": "A subroutine call",
+     "why": "Nothing is being called here."
+    },
+    {
+     "t": "A comment",
+     "why": "The line has a meaning for the computer."
+    },
+    {
+     "t": "A module",
+     "why": "One line does not make a module."
+    }
+   ],
+   "trick": "DEFINition DEFINes a name. Look for `let`."
+  },
+  {
+   "id": "csc-u01-b04",
+   "kind": "book",
+   "topic": "Parameters and arguments",
+   "bookBack": 4,
+   "exams": [
+    "Jun 2023"
+   ],
+   "q": "In `let add a b = a + b`, what are `a` and `b` called?",
+   "options": [
+    {
+     "t": "Parameters",
+     "why": "They are the variables written in the function definition."
+    },
+    {
+     "t": "Arguments",
+     "why": "Arguments are the actual values given when the function is called."
+    },
+    {
+     "t": "Interfaces",
+     "why": "An interface lists what an object can do."
+    },
+    {
+     "t": "Definitions",
+     "why": "The whole line is the definition."
+    }
+   ],
+   "trick": "PaRameter is in the Recipe (definition). Argument is the Actual value."
+  },
+  {
+   "id": "csc-u01-b05",
+   "kind": "book",
+   "topic": "Parameters and arguments",
+   "bookBack": 5,
+   "exams": [
+    "Jun 2024"
+   ],
+   "q": "A function `cube` is called as `cube 5`. What is the 5?",
+   "options": [
+    {
+     "t": "An argument",
+     "why": "It is the value passed to the function."
+    },
+    {
+     "t": "A parameter",
+     "why": "The parameter is the variable that receives the 5."
+    },
+    {
+     "t": "A return type",
+     "why": "This tells what kind of value comes back."
+    },
+    {
+     "t": "A side effect",
+     "why": "This is a change made outside the function."
+    }
+   ],
+   "trick": "Argument = Actual value."
+  },
+  {
+   "id": "csc-u01-b06",
+   "kind": "book",
+   "topic": "Type annotation",
+   "bookBack": 6,
+   "exams": [],
+   "q": "A student writes the types of a parameter by hand, as in `(a : int)`. Which symbols must be put around it?",
+   "options": [
+    {
+     "t": "Parentheses ( )",
+     "why": "Type annotations need them so that the name and type stay together."
+    },
+    {
+     "t": "Square brackets [ ]",
+     "why": "These are used for lists."
+    },
+    {
+     "t": "Curly braces { }",
+     "why": "These are not used for this."
+    },
+    {
+     "t": "Angle brackets < >",
+     "why": "These are not used for this."
+    }
+   ],
+   "trick": "Annotation → pArentheses ( )."
+  },
+  {
+   "id": "csc-u01-b07",
+   "kind": "book",
+   "topic": "Interface",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2024",
+    "Jun 2026"
+   ],
+   "q": "A car driver knows that the pedal makes the car go faster, but not how. In programming, which part gives the list of actions without showing the working?",
+   "options": [
+    {
+     "t": "Interface",
+     "why": "It lists the actions an object offers."
+    },
+    {
+     "t": "Implementation",
+     "why": "This has the instructions that do the work."
+    },
+    {
+     "t": "Compiler",
+     "why": "It translates code."
+    },
+    {
+     "t": "Interpreter",
+     "why": "It runs code line by line."
+    }
+   ],
+   "trick": "INterface = the face you see. IMplementation = the machine inside."
+  },
+  {
+   "id": "csc-u01-b08",
+   "kind": "book",
+   "topic": "Implementation",
+   "bookBack": 8,
+   "exams": [],
+   "q": "The interface of a light says “switch on”. Which part contains the real steps that make it glow?",
+   "options": [
+    {
+     "t": "Implementation",
+     "why": "It carries out the instructions that the interface promises."
+    },
+    {
+     "t": "Interface",
+     "why": "It only says what can be done."
+    },
+    {
+     "t": "Operating system",
+     "why": "It manages the computer."
+    },
+    {
+     "t": "Parameter",
+     "why": "It is a variable in a definition."
+    }
+   ],
+   "trick": "IMPLEMENTation = tools (implements) that do the job."
+  },
+  {
+   "id": "csc-u01-b09",
+   "kind": "book",
+   "topic": "Pure functions",
+   "bookBack": 9,
+   "exams": [
+    "Mar 2020",
+    "Jun 2025"
+   ],
+   "q": "`strlen \"Python\"` gives 6 today, tomorrow and always, and it changes nothing else. What kind of function is it?",
+   "options": [
+    {
+     "t": "Pure",
+     "why": "The result depends only on the arguments, and there are no side effects."
+    },
+    {
+     "t": "Impure",
+     "why": "Its result could change, or it could change something outside."
+    },
+    {
+     "t": "Recursive",
+     "why": "This means that the function calls itself."
+    },
+    {
+     "t": "Anonymous",
+     "why": "This means that the function has no name."
+    }
+   ],
+   "trick": "PURE water tastes the same every time."
+  },
+  {
+   "id": "csc-u01-b10",
+   "kind": "book",
+   "topic": "Pure functions",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2026"
+   ],
+   "q": "`random()` gives a new number at each call, and another function changes a variable declared outside it. What are such functions called?",
+   "options": [
+    {
+     "t": "Impure",
+     "why": "They have side effects, or their result does not depend only on the arguments."
+    },
+    {
+     "t": "Pure",
+     "why": "A pure function gives the same result for the same input."
+    },
+    {
+     "t": "Partial",
+     "why": "This is not the name for side effects."
+    },
+    {
+     "t": "Built-in",
+     "why": "This tells who wrote the function, not how it behaves."
+    }
+   ],
+   "trick": "IMpure = IMpact outside."
+  },
+  {
+   "id": "csc-u01-p01",
+   "kind": "practice",
+   "topic": "Recursion",
+   "bookBack": null,
+   "exams": [],
+   "q": "In the algorithm notation of the book, which keyword shows that a function calls itself?",
+   "options": [
+    {
+     "t": "rec",
+     "why": "A recursive definition is written with `let rec`."
+    },
+    {
+     "t": "call",
+     "why": "This keyword is not used for it."
+    },
+    {
+     "t": "loop",
+     "why": "Recursion does not need a loop word."
+    },
+    {
+     "t": "self",
+     "why": "This is used in Python classes."
+    }
+   ],
+   "trick": "REC = RECursion."
+  },
+  {
+   "id": "csc-u01-p02",
+   "kind": "practice",
+   "topic": "Side effects",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why can a smart compiler call a pure function once and reuse the answer?",
+   "options": [
+    {
+     "t": "The answer cannot change for the same arguments",
+     "why": "So repeated calls inside a loop can be saved."
+    },
+    {
+     "t": "Pure functions run only once by law",
+     "why": "They can be called any number of times."
+    },
+    {
+     "t": "Pure functions have no arguments",
+     "why": "They usually have some."
+    },
+    {
+     "t": "Pure functions change a global variable",
+     "why": "That would make them impure."
+    }
+   ],
+   "trick": "Same input, same output → save it."
+  },
+  {
+   "id": "csc-u01-p03",
+   "kind": "practice",
+   "topic": "Function type",
+   "bookBack": null,
+   "exams": [],
+   "q": "In `x -> y`, used for a function type, what do x and y stand for?",
+   "options": [
+    {
+     "t": "x is the input type and y is the output type",
+     "why": "The arrow goes from what enters to what leaves."
+    },
+    {
+     "t": "x is the output type and y is the input type",
+     "why": "The arrow would point the wrong way."
+    },
+    {
+     "t": "x and y are two parameters",
+     "why": "The arrow separates input from output."
+    },
+    {
+     "t": "x is the name and y is the value",
+     "why": "This is a type, not a definition."
+    }
+   ],
+   "trick": "Follow the arrow: IN → OUT."
+  }
+ ]
+}

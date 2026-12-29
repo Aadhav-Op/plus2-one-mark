@@ -1,0 +1,325 @@
+{
+ "subject": "computer-science",
+ "unit": 12,
+ "title": "Structured Query Language (SQL)",
+ "bookBackCount": 5,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u12-b01",
+   "kind": "book",
+   "topic": "Parts of SQL",
+   "bookBack": 1,
+   "exams": [],
+   "q": "CREATE, ALTER and DROP deal with the design of tables, not with the data in them. To which part of SQL do they belong?",
+   "options": [
+    {
+     "t": "DDL",
+     "why": "Data Definition Language defines the structure."
+    },
+    {
+     "t": "DML",
+     "why": "This handles the data: INSERT, UPDATE, DELETE."
+    },
+    {
+     "t": "DCL",
+     "why": "This controls permissions: GRANT, REVOKE."
+    },
+    {
+     "t": "TCL",
+     "why": "This controls transactions: COMMIT, ROLLBACK."
+    }
+   ],
+   "trick": "Definition = Design. Manipulation = data. Control = permission."
+  },
+  {
+   "id": "csc-u12-b02",
+   "kind": "book",
+   "topic": "Changing a table",
+   "bookBack": 2,
+   "exams": [
+    "Jun 2025",
+    "Mar 2026"
+   ],
+   "q": "A Student table was made without an address column. Which command can add this column now?",
+   "options": [
+    {
+     "t": "`ALTER`",
+     "why": "It changes the structure of a table that exists: add, modify or drop columns."
+    },
+    {
+     "t": "`UPDATE`",
+     "why": "This changes the values in rows."
+    },
+    {
+     "t": "`INSERT`",
+     "why": "This adds rows."
+    },
+    {
+     "t": "`SELECT`",
+     "why": "This only shows data."
+    }
+   ],
+   "trick": "ALTER a dress = change its shape."
+  },
+  {
+   "id": "csc-u12-b03",
+   "kind": "book",
+   "topic": "Deleting a table",
+   "bookBack": 3,
+   "exams": [
+    "Mar 2020",
+    "Jul 2022",
+    "Mar 2023"
+   ],
+   "q": "After one command, both the rows and the table itself are gone. Which command was it?",
+   "options": [
+    {
+     "t": "`DROP TABLE`",
+     "why": "It removes the table with its structure."
+    },
+    {
+     "t": "`DELETE`",
+     "why": "It removes rows, and the empty table remains."
+    },
+    {
+     "t": "`TRUNCATE`",
+     "why": "It removes all rows, but the structure remains."
+    },
+    {
+     "t": "`ALTER TABLE`",
+     "why": "It changes the structure."
+    }
+   ],
+   "trick": "DROP the box and everything is gone. DELETE only empties it."
+  },
+  {
+   "id": "csc-u12-b04",
+   "kind": "book",
+   "topic": "Queries",
+   "bookBack": 4,
+   "exams": [
+    "Jun 2024",
+    "Mar 2025"
+   ],
+   "q": "You want to ask the database, “Who scored above 90?” Which command begins such a question?",
+   "options": [
+    {
+     "t": "`SELECT`",
+     "why": "It retrieves data that match what you ask, so it is used for queries."
+    },
+    {
+     "t": "`CREATE`",
+     "why": "This makes a table."
+    },
+    {
+     "t": "`DROP`",
+     "why": "This removes a table."
+    },
+    {
+     "t": "`GRANT`",
+     "why": "This gives a permission."
+    }
+   ],
+   "trick": "Queries start with SELECT ... FROM ... WHERE."
+  },
+  {
+   "id": "csc-u12-b05",
+   "kind": "book",
+   "topic": "Sorting",
+   "bookBack": 5,
+   "exams": [
+    "Aug 2021",
+    "May 2022",
+    "Jun 2023",
+    "Mar 2024"
+   ],
+   "q": "The rank list must show the highest mark first. Which ending of the SELECT command does this?",
+   "options": [
+    {
+     "t": "`ORDER BY mark DESC`",
+     "why": "ORDER BY sorts the result. DESC means from high to low."
+    },
+    {
+     "t": "`SORT BY mark DESC`",
+     "why": "Standard SQL in the book has no SORT BY."
+    },
+    {
+     "t": "`GROUP BY mark`",
+     "why": "This gathers equal values into groups."
+    },
+    {
+     "t": "`WHERE mark DESC`",
+     "why": "WHERE needs a condition."
+    }
+   ],
+   "trick": "Put them in ORDER."
+  },
+  {
+   "id": "csc-u12-x01",
+   "kind": "exam",
+   "topic": "Data control",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "The head of an office lets a clerk read one table but not change it. Which command gives this permission?",
+   "options": [
+    {
+     "t": "`GRANT`",
+     "why": "It belongs to DCL and gives access rights."
+    },
+    {
+     "t": "`COMMIT`",
+     "why": "It saves changes and belongs to TCL."
+    },
+    {
+     "t": "`ALTER`",
+     "why": "It changes the structure and belongs to DDL."
+    },
+    {
+     "t": "`TRUNCATE`",
+     "why": "It empties a table and belongs to DDL."
+    }
+   ],
+   "trick": "GRANT a wish = give permission."
+  },
+  {
+   "id": "csc-u12-x02",
+   "kind": "exam",
+   "topic": "Data control",
+   "bookBack": null,
+   "exams": [
+    "Jun 2026"
+   ],
+   "q": "The clerk has moved to another section, so the right to read the table must be taken back. Which command is used?",
+   "options": [
+    {
+     "t": "`REVOKE`",
+     "why": "It withdraws the permission given by GRANT."
+    },
+    {
+     "t": "`ROLLBACK`",
+     "why": "It cancels unsaved changes in data."
+    },
+    {
+     "t": "`DELETE`",
+     "why": "It removes rows, not rights."
+    },
+    {
+     "t": "`REMOVE`",
+     "why": "SQL has no such command in the book."
+    }
+   ],
+   "trick": "GRANT gives, REVOKE takes back."
+  },
+  {
+   "id": "csc-u12-p01",
+   "kind": "practice",
+   "topic": "Transactions",
+   "bookBack": null,
+   "exams": [],
+   "q": "A clerk updates several rows, notices a mistake and wants the data as it was at the last save. Which command helps?",
+   "options": [
+    {
+     "t": "`ROLLBACK`",
+     "why": "It undoes changes back to the last COMMIT."
+    },
+    {
+     "t": "`COMMIT`",
+     "why": "It makes the changes permanent."
+    },
+    {
+     "t": "`SAVEPOINT`",
+     "why": "It marks a point to which you can return, but does not undo by itself."
+    },
+    {
+     "t": "`REVOKE`",
+     "why": "It takes back permissions."
+    }
+   ],
+   "trick": "ROLL BACK the film."
+  },
+  {
+   "id": "csc-u12-p02",
+   "kind": "practice",
+   "topic": "Constraints",
+   "bookBack": null,
+   "exams": [],
+   "q": "Two rows must never have the same roll number, and it must never be empty. Which constraint gives both?",
+   "options": [
+    {
+     "t": "PRIMARY KEY",
+     "why": "It means unique and not null. A table can have only one."
+    },
+    {
+     "t": "UNIQUE",
+     "why": "It stops repeats, but does not force a value."
+    },
+    {
+     "t": "DEFAULT",
+     "why": "It fills in a value when none is given."
+    },
+    {
+     "t": "CHECK",
+     "why": "It limits the values by a condition."
+    }
+   ],
+   "trick": "PRIMARY = UNIQUE + NOT NULL."
+  },
+  {
+   "id": "csc-u12-p03",
+   "kind": "practice",
+   "topic": "Conditions",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which condition finds the students whose age is 16, 17 or 18, with both ends included?",
+   "options": [
+    {
+     "t": "`WHERE age BETWEEN 16 AND 18`",
+     "why": "BETWEEN includes both limits."
+    },
+    {
+     "t": "`WHERE age > 16 AND age < 18`",
+     "why": "This finds only 17."
+    },
+    {
+     "t": "`WHERE age IN (16, 18)`",
+     "why": "This leaves out 17."
+    },
+    {
+     "t": "`WHERE age = 16 TO 18`",
+     "why": "This is not SQL."
+    }
+   ],
+   "trick": "BETWEEN counts both walls."
+  },
+  {
+   "id": "csc-u12-p04",
+   "kind": "practice",
+   "topic": "Parts of SQL",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which list has only DML commands?",
+   "options": [
+    {
+     "t": "INSERT, UPDATE, DELETE",
+     "why": "All three work on the rows of a table."
+    },
+    {
+     "t": "CREATE, ALTER, DROP",
+     "why": "These are DDL."
+    },
+    {
+     "t": "GRANT, REVOKE, COMMIT",
+     "why": "The first two are DCL and the last is TCL."
+    },
+    {
+     "t": "INSERT, DROP, UPDATE",
+     "why": "DROP is DDL."
+    }
+   ],
+   "trick": "DML: I-U-D, what you do to data."
+  }
+ ]
+}

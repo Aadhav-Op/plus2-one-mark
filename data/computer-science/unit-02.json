@@ -1,0 +1,379 @@
+{
+ "subject": "computer-science",
+ "unit": 2,
+ "title": "Data Abstraction",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u02-b01",
+   "kind": "book",
+   "topic": "Constructors and selectors",
+   "bookBack": 1,
+   "exams": [
+    "Sep 2020",
+    "Aug 2021",
+    "Jul 2022",
+    "Mar 2025"
+   ],
+   "q": "`city = makecity(name, lat, lon)` creates a city object from three pieces. What role does `makecity` play?",
+   "options": [
+    {
+     "t": "Constructor",
+     "why": "Constructors build the abstract data type."
+    },
+    {
+     "t": "Selector",
+     "why": "Selectors take information out of it."
+    },
+    {
+     "t": "Destructor",
+     "why": "This removes an object."
+    },
+    {
+     "t": "Iterator",
+     "why": "This goes through items one by one."
+    }
+   ],
+   "trick": "CONSTRUCTor constructs."
+  },
+  {
+   "id": "csc-u02-b02",
+   "kind": "book",
+   "topic": "Constructors and selectors",
+   "bookBack": 2,
+   "exams": [
+    "May 2022",
+    "Jun 2026"
+   ],
+   "q": "`getname(city)` gives back only the name stored in a city object. What role does `getname` play?",
+   "options": [
+    {
+     "t": "Selector",
+     "why": "Selectors read one part of a stored object."
+    },
+    {
+     "t": "Constructor",
+     "why": "Constructors put the object together."
+    },
+    {
+     "t": "Destructor",
+     "why": "This clears an object from memory."
+    },
+    {
+     "t": "Operator",
+     "why": "This is a symbol such as +."
+    }
+   ],
+   "trick": "make… builds, get… selects."
+  },
+  {
+   "id": "csc-u02-b03",
+   "kind": "book",
+   "topic": "Lists",
+   "bookBack": 3,
+   "exams": [],
+   "q": "You need an ordered collection in which items can be added, removed or changed later. Which one fits?",
+   "options": [
+    {
+     "t": "List",
+     "why": "It is a mutable, ordered sequence."
+    },
+    {
+     "t": "Tuple",
+     "why": "Its items cannot be changed."
+    },
+    {
+     "t": "String",
+     "why": "Its characters cannot be changed."
+    },
+    {
+     "t": "Integer",
+     "why": "It holds a single number."
+    }
+   ],
+   "trick": "LISTs are like shopping lists: you keep changing them."
+  },
+  {
+   "id": "csc-u02-b04",
+   "kind": "book",
+   "topic": "Tuples",
+   "bookBack": 4,
+   "exams": [
+    "Mar 2020",
+    "Jun 2023",
+    "Jun 2024",
+    "Jun 2025"
+   ],
+   "q": "The dates of birth of a class must be kept in order and must never be edited by the program. Which sequence protects them?",
+   "options": [
+    {
+     "t": "Tuple",
+     "why": "It is an ordered sequence of immutable objects, written in ( )."
+    },
+    {
+     "t": "List",
+     "why": "Its items can be changed."
+    },
+    {
+     "t": "Dictionary",
+     "why": "Its values can be changed."
+    },
+    {
+     "t": "Set",
+     "why": "It has no fixed order, and items can be added."
+    }
+   ],
+   "trick": "TUPLE = TOUgh to change."
+  },
+  {
+   "id": "csc-u02-b05",
+   "kind": "book",
+   "topic": "Concrete data types",
+   "bookBack": 5,
+   "exams": [
+    "Mar 2023",
+    "Mar 2026"
+   ],
+   "q": "A programmer can see exactly how the data is stored and works on it directly. What kind of data type is this?",
+   "options": [
+    {
+     "t": "Concrete",
+     "why": "Its representation is known."
+    },
+    {
+     "t": "Abstract",
+     "why": "Its representation is hidden."
+    },
+    {
+     "t": "Derived",
+     "why": "This is made from other types."
+    },
+    {
+     "t": "Recursive",
+     "why": "This refers to itself."
+    }
+   ],
+   "trick": "CONCRETE wall: you can see and touch it."
+  },
+  {
+   "id": "csc-u02-b06",
+   "kind": "book",
+   "topic": "Abstract data types",
+   "bookBack": 6,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "A user pushes and pops items on a stack without knowing if it is built from a list or something else. What kind of data type is the stack?",
+   "options": [
+    {
+     "t": "Abstract",
+     "why": "Its representation is unknown to the user. Only the operations are known."
+    },
+    {
+     "t": "Concrete",
+     "why": "The inner working would then be known."
+    },
+    {
+     "t": "Built-in",
+     "why": "This means supplied by the language."
+    },
+    {
+     "t": "Primitive",
+     "why": "This is a simple type such as a number."
+    }
+   ],
+   "trick": "ABStract art: you don't see how it is made."
+  },
+  {
+   "id": "csc-u02-b07",
+   "kind": "book",
+   "topic": "Pairs",
+   "bookBack": 7,
+   "exams": [],
+   "q": "A point on a map is stored as one unit with two parts, a latitude and a longitude. What is this compound structure called?",
+   "options": [
+    {
+     "t": "A pair",
+     "why": "It is made of two parts and can be held in a list or a tuple."
+    },
+    {
+     "t": "A single",
+     "why": "This has one part."
+    },
+    {
+     "t": "A loop",
+     "why": "This is a control structure."
+    },
+    {
+     "t": "A keyword",
+     "why": "This is a reserved word."
+    }
+   ],
+   "trick": "Two parts = a PAIR of shoes."
+  },
+  {
+   "id": "csc-u02-b08",
+   "kind": "book",
+   "topic": "Pairs",
+   "bookBack": 8,
+   "exams": [],
+   "q": "In `p = (3, 7)` the program treats 3 and 7 as one item. What does bundling two values in this way give?",
+   "options": [
+    {
+     "t": "A pair",
+     "why": "Any way of joining two values into one is a pair."
+    },
+    {
+     "t": "A triplet",
+     "why": "This has three values."
+    },
+    {
+     "t": "A quadrat",
+     "why": "This suggests four values."
+    },
+    {
+     "t": "A character",
+     "why": "This is one letter or symbol."
+    }
+   ],
+   "trick": "Count the values: 2 → pair, 3 → triplet."
+  },
+  {
+   "id": "csc-u02-b09",
+   "kind": "book",
+   "topic": "Classes",
+   "bookBack": 9,
+   "exams": [],
+   "q": "A record for a person needs parts called name, age and phone, so that you can write `p.age`. A list offers only numbers such as `p[1]`. What allows named parts?",
+   "options": [
+    {
+     "t": "A class",
+     "why": "It works as a template that names each part of a multi-item object."
+    },
+    {
+     "t": "A list",
+     "why": "Its parts are reached by position."
+    },
+    {
+     "t": "A tuple",
+     "why": "Its parts are also reached by position."
+    },
+    {
+     "t": "A comment",
+     "why": "It has no effect on data."
+    }
+   ],
+   "trick": "CLASS: every student has a name."
+  },
+  {
+   "id": "csc-u02-b10",
+   "kind": "book",
+   "topic": "Lists",
+   "bookBack": 10,
+   "exams": [],
+   "q": "Which line makes a list?",
+   "options": [
+    {
+     "t": "`a = [4, 5, 6]`",
+     "why": "Square brackets around the values make a list."
+    },
+    {
+     "t": "`a = (4, 5, 6)`",
+     "why": "Round brackets make a tuple."
+    },
+    {
+     "t": "`a = {4, 5, 6}`",
+     "why": "Curly braces make a set."
+    },
+    {
+     "t": "`a = \"4, 5, 6\"`",
+     "why": "Quotes make a string."
+    }
+   ],
+   "trick": "List = square [ ]. Tuple = round ( )."
+  },
+  {
+   "id": "csc-u02-p01",
+   "kind": "practice",
+   "topic": "Abstraction",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why is data abstraction useful when many people work on one program?",
+   "options": [
+    {
+     "t": "One part can be changed inside without breaking the others",
+     "why": "Others use only the operations, not the inner details."
+    },
+    {
+     "t": "It makes every variable global",
+     "why": "This would cause more trouble."
+    },
+    {
+     "t": "It removes the need for functions",
+     "why": "Constructors and selectors are functions."
+    },
+    {
+     "t": "It lets everyone see the inner details",
+     "why": "It hides them."
+    }
+   ],
+   "trick": "Hide the HOW, show the WHAT."
+  },
+  {
+   "id": "csc-u02-p02",
+   "kind": "practice",
+   "topic": "Multiple assignment",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is printed?",
+   "code": "a = [10, 20]\nx, y = a\nprint(y)",
+   "options": [
+    {
+     "t": "20",
+     "why": "The first item goes to x and the second to y."
+    },
+    {
+     "t": "10",
+     "why": "This is x."
+    },
+    {
+     "t": "[10, 20]",
+     "why": "This is the whole list."
+    },
+    {
+     "t": "1",
+     "why": "This is the position of the item, not its value."
+    }
+   ],
+   "trick": "Left names and right items match in order."
+  },
+  {
+   "id": "csc-u02-p03",
+   "kind": "practice",
+   "topic": "Wishful thinking",
+   "bookBack": null,
+   "exams": [],
+   "q": "You write the main program first, as if helpful functions already existed, and fill them in later. What does the book call this strategy?",
+   "options": [
+    {
+     "t": "Wishful thinking",
+     "why": "It is a powerful way to design a program."
+    },
+    {
+     "t": "Hard coding",
+     "why": "This means writing fixed values into the program."
+    },
+    {
+     "t": "Late binding",
+     "why": "This is about names and objects."
+    },
+    {
+     "t": "Debugging",
+     "why": "This is finding errors."
+    }
+   ],
+   "trick": "WISH for the function now, write it later."
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "subject": "computer-science",
+ "unit": 4,
+ "title": "Algorithmic Strategies",
+ "bookBackCount": 10,
+ "note": "options[0] is always the right answer; the app shuffles the order on screen",
+ "questions": [
+  {
+   "id": "csc-u04-b01",
+   "kind": "book",
+   "topic": "Algorithm",
+   "bookBack": 1,
+   "exams": [
+    "Aug 2021",
+    "May 2022"
+   ],
+   "q": "A Persian scholar of the ninth century, al-Khwarizmi, gave his name to a word for step-by-step methods. Which word?",
+   "options": [
+    {
+     "t": "Algorithm",
+     "why": "It means a finite set of instructions for doing a task."
+    },
+    {
+     "t": "Flowchart",
+     "why": "This comes from “flow” and “chart”."
+    },
+    {
+     "t": "Syntax",
+     "why": "This comes from a Greek word for arrangement."
+    },
+    {
+     "t": "Program",
+     "why": "This comes from a Greek word for written notice."
+    }
+   ],
+   "trick": "al-KhwARIZMi → ALGORITHM."
+  },
+  {
+   "id": "csc-u04-b02",
+   "kind": "book",
+   "topic": "Selection sort",
+   "bookBack": 2,
+   "exams": [],
+   "q": "On a machine, moving records is slow but comparing them is fast. Which simple sort makes at most one swap in each pass?",
+   "options": [
+    {
+     "t": "Selection sort",
+     "why": "It finds the smallest item first and then swaps once."
+    },
+    {
+     "t": "Bubble sort",
+     "why": "It may swap many times in one pass."
+    },
+    {
+     "t": "Insertion sort",
+     "why": "It shifts many items to make room."
+    },
+    {
+     "t": "All need the same number of swaps",
+     "why": "Their numbers of swaps differ."
+    }
+   ],
+   "trick": "SELECT first, swap once."
+  },
+  {
+   "id": "csc-u04-b03",
+   "kind": "book",
+   "topic": "Efficiency",
+   "bookBack": 3,
+   "exams": [
+    "Mar 2020",
+    "Jun 2023",
+    "Mar 2026"
+   ],
+   "q": "Two programs give the same result. One finishes sooner, and the other needs less memory. Which two measures are being compared?",
+   "options": [
+    {
+     "t": "Time and space",
+     "why": "These are the two main measures of efficiency."
+    },
+    {
+     "t": "Input and output",
+     "why": "Both programs have the same."
+    },
+    {
+     "t": "Length and language",
+     "why": "These do not measure efficiency directly."
+    },
+    {
+     "t": "Colour and size",
+     "why": "These are not measures of an algorithm."
+    }
+   ],
+   "trick": "Two S-T words: Space and Time."
+  },
+  {
+   "id": "csc-u04-b04",
+   "kind": "book",
+   "topic": "Algorithmic solution",
+   "bookBack": 4,
+   "exams": [
+    "Jun 2025"
+   ],
+   "q": "An algorithm is tested with valid inputs and always gives the expected output. What can it be called?",
+   "options": [
+    {
+     "t": "An algorithmic solution",
+     "why": "This means that it solves the problem correctly."
+    },
+    {
+     "t": "An algorithmic problem",
+     "why": "This is what has to be solved."
+    },
+    {
+     "t": "An algorithmic error",
+     "why": "The output is right, so there is no error."
+    },
+    {
+     "t": "An algorithmic language",
+     "why": "This is used to write it down."
+    }
+   ],
+   "trick": "Works for valid input → SOLUTION."
+  },
+  {
+   "id": "csc-u04-b05",
+   "kind": "book",
+   "topic": "Asymptotic notation",
+   "bookBack": 5,
+   "exams": [
+    "Mar 2024"
+   ],
+   "q": "You want to promise that a program will never take longer than a certain growth rate. Which notation do you use?",
+   "options": [
+    {
+     "t": "Big O",
+     "why": "It describes the upper bound, or worst case."
+    },
+    {
+     "t": "Big Ω",
+     "why": "It describes the lower bound."
+    },
+    {
+     "t": "Little s",
+     "why": "No such notation is used for this."
+    },
+    {
+     "t": "Big W",
+     "why": "The letter W is not used, although “worst” starts with it."
+    }
+   ],
+   "trick": "O = “Oh no!” = the worst case."
+  },
+  {
+   "id": "csc-u04-b06",
+   "kind": "book",
+   "topic": "Asymptotic notation",
+   "bookBack": 6,
+   "exams": [],
+   "q": "Big O gives an upper bound. Which notation gives the opposite, the lower bound?",
+   "options": [
+    {
+     "t": "Big Ω",
+     "why": "Omega describes the best case, so it is the reverse of Big O."
+    },
+    {
+     "t": "Big Θ",
+     "why": "Theta bounds from both sides."
+    },
+    {
+     "t": "Big P",
+     "why": "No such notation is used."
+    },
+    {
+     "t": "Big O again",
+     "why": "A notation cannot be its own reverse."
+    }
+   ],
+   "trick": "O upper, Ω lower, Θ both."
+  },
+  {
+   "id": "csc-u04-b07",
+   "kind": "book",
+   "topic": "Binary search",
+   "bookBack": 7,
+   "exams": [
+    "Mar 2025"
+   ],
+   "q": "You guess a number from 1 to 100 and always ask about the middle. Which other name of binary search describes this?",
+   "options": [
+    {
+     "t": "Half-interval search",
+     "why": "Each step throws away half of the remaining range."
+    },
+    {
+     "t": "Linear search",
+     "why": "This checks one by one."
+    },
+    {
+     "t": "Sequential search",
+     "why": "This is the same as linear search."
+    },
+    {
+     "t": "Random search",
+     "why": "Here the choices follow no rule."
+    }
+   ],
+   "trick": "BInary = 2 = cut in HALF. The list must be sorted."
+  },
+  {
+   "id": "csc-u04-b08",
+   "kind": "book",
+   "topic": "Asymptotic notation",
+   "bookBack": 8,
+   "exams": [],
+   "q": "The upper and lower bounds of an algorithm grow at the same rate. Which notation expresses this, and what case does the book link with it?",
+   "options": [
+    {
+     "t": "Θ, the average case",
+     "why": "Theta is used when both bounds agree."
+    },
+    {
+     "t": "O, the best case",
+     "why": "O is for the worst case."
+    },
+    {
+     "t": "Ω, the worst case",
+     "why": "Ω is for the best case."
+    },
+    {
+     "t": "Θ, the null case",
+     "why": "There is no null case."
+    }
+   ],
+   "trick": "Θ has a line in the middle = average."
+  },
+  {
+   "id": "csc-u04-b09",
+   "kind": "book",
+   "topic": "Dynamic programming",
+   "bookBack": 9,
+   "exams": [],
+   "q": "While finding `fib(5)` by recursion, `fib(2)` is worked out several times. Which property of the problem does this show?",
+   "options": [
+    {
+     "t": "Overlapping sub-problems",
+     "why": "The same smaller problems return again, so their answers are worth saving."
+    },
+    {
+     "t": "Optimal substructure",
+     "why": "This means that the best answer is built from best answers of parts."
+    },
+    {
+     "t": "Sequential access",
+     "why": "This is about reading data."
+    },
+    {
+     "t": "Data hiding",
+     "why": "This is about classes."
+    }
+   ],
+   "trick": "OVERLAPping = the same work again and again."
+  },
+  {
+   "id": "csc-u04-b10",
+   "kind": "book",
+   "topic": "Dynamic programming",
+   "bookBack": 10,
+   "exams": [
+    "Mar 2023",
+    "Jun 2024",
+    "Jun 2026"
+   ],
+   "q": "A program keeps a table of answers already worked out and looks there before calculating. What is this technique?",
+   "options": [
+    {
+     "t": "Memoization",
+     "why": "It stores earlier results so that they can be reused."
+    },
+    {
+     "t": "Compilation",
+     "why": "This translates a program."
+    },
+    {
+     "t": "Tokenisation",
+     "why": "This splits code into tokens."
+    },
+    {
+     "t": "Mapping",
+     "why": "This binds a name to an object."
+    }
+   ],
+   "trick": "MEMO = a note to remember the answer."
+  },
+  {
+   "id": "csc-u04-x01",
+   "kind": "exam",
+   "topic": "Execution time",
+   "bookBack": null,
+   "exams": [
+    "Sep 2020"
+   ],
+   "q": "The same algorithm runs faster on one computer than on another. Which of these has nothing to do with the difference?",
+   "options": [
+    {
+     "t": "The name given to the algorithm",
+     "why": "Machine speed, compiler, operating system, language and amount of data affect running time. A name does not."
+    },
+    {
+     "t": "The speed of the machine",
+     "why": "A faster machine takes less time."
+    },
+    {
+     "t": "The compiler and language used",
+     "why": "These affect how good the machine code is."
+    },
+    {
+     "t": "The volume of data",
+     "why": "More data takes longer."
+    }
+   ],
+   "trick": "MACHINE things matter: speed, compiler, OS, language, data."
+  },
+  {
+   "id": "csc-u04-p01",
+   "kind": "practice",
+   "topic": "Linear search",
+   "bookBack": null,
+   "exams": [],
+   "q": "A list of 200 names is not sorted. In the worst case, how many comparisons does linear search need?",
+   "options": [
+    {
+     "t": "200",
+     "why": "The name may be last, or not there at all, so it is O(n)."
+    },
+    {
+     "t": "100",
+     "why": "This is about the average."
+    },
+    {
+     "t": "8",
+     "why": "This is for binary search on a sorted list."
+    },
+    {
+     "t": "1",
+     "why": "This is the best case."
+    }
+   ],
+   "trick": "Linear: worst = n."
+  },
+  {
+   "id": "csc-u04-p02",
+   "kind": "practice",
+   "topic": "Binary search",
+   "bookBack": null,
+   "exams": [],
+   "q": "A sorted list has 1000 items. About how many steps does binary search need at most?",
+   "options": [
+    {
+     "t": "10",
+     "why": "2 multiplied by itself ten times is 1024, so ten halvings are enough. It is O(log n)."
+    },
+    {
+     "t": "500",
+     "why": "This is half of the list, which is not how it works."
+    },
+    {
+     "t": "1000",
+     "why": "This is linear search."
+    },
+    {
+     "t": "32",
+     "why": "This is about the square root of 1000."
+    }
+   ],
+   "trick": "Ask: how many times can I halve it?"
+  },
+  {
+   "id": "csc-u04-p03",
+   "kind": "practice",
+   "topic": "Bubble sort",
+   "bookBack": null,
+   "exams": [],
+   "q": "After the first full pass of bubble sort in ascending order, what is certain?",
+   "options": [
+    {
+     "t": "The largest item is at the end",
+     "why": "It has been swapped along to the last place."
+    },
+    {
+     "t": "The smallest item is at the start",
+     "why": "This is certain for selection sort."
+    },
+    {
+     "t": "The whole list is sorted",
+     "why": "More passes may be needed."
+    },
+    {
+     "t": "The list is reversed",
+     "why": "Bubble sort does not do that."
+    }
+   ],
+   "trick": "Big BUBBLES rise to the end first."
+  }
+ ]
+}

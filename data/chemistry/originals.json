@@ -1,0 +1,581 @@
+{
+ "sources": [
+  {
+   "id": "che-vol1",
+   "title": "Chemistry textbook, English medium, Volume 1",
+   "kind": "book",
+   "pages": 296,
+   "size": "27 MB",
+   "link": "https://www.tntextbooks.in/12th/chemistry-english-medium-volume-1/"
+  },
+  {
+   "id": "che-2024-03",
+   "title": "March 2024 Chemistry question paper",
+   "kind": "paper",
+   "pages": 11,
+   "size": "3 MB",
+   "link": "https://www.padasalai.net/2025/03/12th-chemistry-public-exam-question-paper-march-2024-answer-keys-download.html"
+  }
+ ],
+ "book": {
+  "1": {
+   "source": "che-vol1",
+   "items": [
+    {
+     "no": 1,
+     "page": 30,
+     "printed": 20,
+     "box": [
+      0.122,
+      0.4075,
+      0.778,
+      0.4534
+     ],
+     "ans": "b",
+     "why": "The ore is alumina with water attached, and the amount of water varies, so it is written with n. The plain oxide has no water, and the iron formula belongs to a different ore.",
+     "like": "che-u01-b01"
+    },
+    {
+     "no": 2,
+     "page": 30,
+     "printed": 20,
+     "box": [
+      0.122,
+      0.458,
+      0.873,
+      0.5289
+     ],
+     "ans": "c",
+     "why": "Sulphur in the ore burns to sulphur dioxide. It has no colour, and with water it gives sulphurous acid. The trioxide would need a catalyst.",
+     "like": "che-u01-b02"
+    },
+    {
+     "no": 3,
+     "page": 30,
+     "printed": 20,
+     "box": [
+      0.122,
+      0.5335,
+      0.756,
+      0.6061
+     ],
+     "ans": "c",
+     "why": "Calcination means breaking up a carbonate or hydrate by heat alone. Look for the equation that releases carbon dioxide and takes in no oxygen.",
+     "like": "che-u01-b03"
+    },
+    {
+     "no": 4,
+     "page": 30,
+     "printed": 20,
+     "box": [
+      0.122,
+      0.6106,
+      0.707,
+      0.6628
+     ],
+     "ans": "b",
+     "why": "This oxide is the most stable of the four, so carbon can't take its oxygen at a practical temperature. Its metal is made by electrolysis.",
+     "like": "che-u01-b04"
+    },
+    {
+     "no": 5,
+     "page": 30,
+     "printed": 20,
+     "box": [
+      0.122,
+      0.6674,
+      0.697,
+      0.7185
+     ],
+     "ans": "a",
+     "why": "The process passes current through alumina dissolved in molten cryolite, and gives aluminium.",
+     "like": "che-u01-b05"
+    },
+    {
+     "no": 6,
+     "page": 30,
+     "printed": 20,
+     "box": [
+      0.122,
+      0.7236,
+      0.877,
+      0.8878
+     ],
+     "ans": "d",
+     "why": "This one is false: carbon and hydrogen reduce sulphides poorly, because the sulphides they would form are not stable enough. That is why the ore is roasted first.",
+     "like": "che-u01-b06"
+    },
+    {
+     "no": 7,
+     "page": 31,
+     "printed": 21,
+     "box": [
+      0.122,
+      0.0948,
+      0.836,
+      0.4517
+     ],
+     "ans": "c",
+     "why": "Cyanide goes with gold, froth with zinc sulphide, electrolysis with aluminium, and zone refining with very pure germanium.",
+     "like": "che-u01-b07"
+    },
+    {
+     "no": 8,
+     "page": 31,
+     "printed": 21,
+     "box": [
+      0.122,
+      0.4563,
+      0.729,
+      0.5289
+     ],
+     "ans": "d",
+     "why": "Wolframite is attracted by a magnet and tinstone is not.",
+     "like": "che-u01-b08"
+    },
+    {
+     "no": 9,
+     "page": 31,
+     "printed": 21,
+     "box": [
+      0.122,
+      0.5335,
+      0.657,
+      0.6577
+     ],
+     "ans": "b",
+     "why": "Copper has the higher reduction potential, so it can't push zinc out of solution. In the other three, a more reactive metal displaces a less reactive one.",
+     "like": "che-u01-b09"
+    },
+    {
+     "no": 10,
+     "page": 31,
+     "printed": 21,
+     "box": [
+      0.122,
+      0.6623,
+      0.716,
+      0.7085
+     ],
+     "ans": "c",
+     "why": "Sodium is too reactive for a chemical reducing agent, so its molten chloride is electrolysed. Iron and lead are reduced with carbon, and silver comes through cyanide.",
+     "like": "che-u01-b10"
+    },
+    {
+     "no": 11,
+     "page": 31,
+     "printed": 21,
+     "box": [
+      0.122,
+      0.7139,
+      0.873,
+      0.7911
+     ],
+     "ans": "b",
+     "why": "A flux joins with an impurity that won't melt and turns it into slag, which melts and can be removed.",
+     "like": "che-u01-b11"
+    },
+    {
+     "no": 12,
+     "page": 31,
+     "printed": 21,
+     "box": [
+      0.122,
+      0.7956,
+      0.822,
+      0.8733
+     ],
+     "ans": "c",
+     "why": "Froth floatation suits sulphide ores, and galena is the only sulphide here. The others are oxides.",
+     "like": "che-u01-b12"
+    },
+    {
+     "no": 13,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.0948,
+      0.805,
+      0.172
+     ],
+     "ans": "a",
+     "why": "Pure alumina melts at a very high temperature. Cryolite gives a mixture that melts much lower.",
+     "like": "che-u01-b13"
+    },
+    {
+     "no": 14,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.1765,
+      0.689,
+      0.2491
+     ],
+     "ans": "a",
+     "why": "Coke takes the oxygen from zinc oxide at high temperature. Silver is less reactive than zinc, so it can't do this.",
+     "like": "che-u01-b14"
+    },
+    {
+     "no": 15,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.2537,
+      0.862,
+      0.3507
+     ],
+     "ans": "c",
+     "why": "Zinc is more reactive, so it takes silver's place in the cyanide solution and silver settles out.",
+     "like": "che-u01-b15"
+    },
+    {
+     "no": 16,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.3553,
+      0.844,
+      0.4523
+     ],
+     "ans": "c",
+     "why": "Only a metal whose oxide line is below that of alumina can reduce it. Of the four, only magnesium qualifies.",
+     "like": "che-u01-b16"
+    },
+    {
+     "no": 17,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.4568,
+      0.657,
+      0.5715
+     ],
+     "ans": "b",
+     "why": "A volatile iodide is made and then broken up on a hot surface. That is the van Arkel method. The Mond process uses carbon monoxide for nickel.",
+     "like": "che-u01-b17"
+    },
+    {
+     "no": 18,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.576,
+      0.702,
+      0.6536
+     ],
+     "ans": "d",
+     "why": "Two of the methods, leaching and froth floatation, concentrate an ore. Roasting comes later. So choose the option that names both.",
+     "like": "che-u01-b18"
+    },
+    {
+     "no": 19,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.6583,
+      0.848,
+      0.8032
+     ],
+     "ans": "d",
+     "why": "Gold is leached with sodium cyanide, not sodium chloride, so that statement is the wrong one.",
+     "like": "che-u01-b19"
+    },
+    {
+     "no": 20,
+     "page": 32,
+     "printed": 22,
+     "box": [
+      0.122,
+      0.8115,
+      0.814,
+      0.8838
+     ],
+     "ans": "b",
+     "why": "The impure metal is the anode and dissolves. The thin pure sheet is the cathode and grows.",
+     "like": "che-u01-b20"
+    },
+    {
+     "no": 21,
+     "page": 33,
+     "printed": 23,
+     "box": [
+      0.122,
+      0.0948,
+      0.657,
+      0.1805
+     ],
+     "ans": "b",
+     "why": "The diagram shows standard free energy change against temperature.",
+     "like": "che-u01-b21"
+    },
+    {
+     "no": 22,
+     "page": 33,
+     "printed": 23,
+     "box": [
+      0.122,
+      0.1799,
+      0.83,
+      0.3456
+     ],
+     "ans": "c",
+     "why": "One mole of oxygen gives two moles of gas, so entropy rises. The slope is minus the entropy change, so it is negative.",
+     "like": "che-u01-b22"
+    },
+    {
+     "no": 23,
+     "page": 33,
+     "printed": 23,
+     "box": [
+      0.122,
+      0.3501,
+      0.766,
+      0.4279
+     ],
+     "ans": "b",
+     "why": "Alumina is more stable than chromium oxide, so chromium can't take oxygen from it. The other two reactions use aluminium as the reducing agent, and they work.",
+     "like": "che-u01-b23"
+    },
+    {
+     "no": 24,
+     "page": 33,
+     "printed": 23,
+     "box": [
+      0.122,
+      0.4324,
+      0.873,
+      0.6216
+     ],
+     "ans": "b",
+     "why": "The carbon dioxide line is nearly level, so it is parallel to the temperature axis, not the free energy axis. That makes this statement the wrong one.",
+     "like": "che-u01-b24"
+    }
+   ]
+  }
+ },
+ "papers": {
+  "Mar 2024": {
+   "source": "che-2024-03",
+   "note": "A-type paper. Answers follow the official key.",
+   "items": [
+    {
+     "no": 1,
+     "page": 2,
+     "printed": 2,
+     "box": [
+      0.08,
+      0.39,
+      0.92,
+      0.56
+     ],
+     "ans": "b",
+     "why": "Monoclinic sulphur does belong to this system, and the reason lists the correct edges and angles for it. So the reason explains the assertion.",
+     "like": "che-u06-b05"
+    },
+    {
+     "no": 2,
+     "page": 2,
+     "printed": 2,
+     "box": [
+      0.08,
+      0.743,
+      0.56,
+      0.875
+     ],
+     "ans": "c",
+     "why": "Three oxalates carry 6− and the ion is 3−, so aluminium is +3. The complex is an anion, so the metal's name ends in “ate”.",
+     "like": "che-u05-b06"
+    },
+    {
+     "no": 3,
+     "page": 3,
+     "printed": 3,
+     "box": [
+      0.06,
+      0.192,
+      0.78,
+      0.254
+     ],
+     "ans": "b",
+     "why": "The H–I bond is the longest and weakest, so it gives up its proton most easily.",
+     "like": "che-u03-b15"
+    },
+    {
+     "no": 4,
+     "page": 3,
+     "printed": 3,
+     "box": [
+      0.07,
+      0.39799999999999996,
+      0.59,
+      0.49200000000000005
+     ],
+     "ans": "c",
+     "why": "Solid carbon dioxide has sp carbon, with two double bonds in a line. The other three are flat carbon networks or cages with sp² carbon.",
+     "like": "che-u02-b12"
+    },
+    {
+     "no": 5,
+     "page": 3,
+     "printed": 3,
+     "box": [
+      0.07,
+      0.706,
+      0.49,
+      0.862
+     ],
+     "ans": "c",
+     "why": "RNA has uracil in place of thymine. The other single-ring base is cytosine.",
+     "like": "che-u14-x02"
+    },
+    {
+     "no": 6,
+     "page": 4,
+     "printed": 4,
+     "box": [
+      0.095,
+      0.242,
+      0.42,
+      0.364
+     ],
+     "ans": "b",
+     "why": "It is made by acetylating the OH group of salicylic acid.",
+     "like": "che-u15-b04"
+    },
+    {
+     "no": 7,
+     "page": 4,
+     "printed": 4,
+     "box": [
+      0.095,
+      0.496,
+      0.73,
+      0.574
+     ],
+     "ans": "d",
+     "why": "Permanganate in acid oxidises carbon from +3 to +4, so a gas is given off.",
+     "like": "che-u04-b08"
+    },
+    {
+     "no": 8,
+     "page": 4,
+     "printed": 4,
+     "box": [
+      0.095,
+      0.742,
+      0.73,
+      0.87
+     ],
+     "ans": "c",
+     "why": "The acetyl group goes on the nitrogen, not on the ring, so an amide forms.",
+     "like": "che-u13-b10"
+    },
+    {
+     "no": 9,
+     "page": 5,
+     "printed": 5,
+     "box": [
+      0.08,
+      0.20600000000000002,
+      0.69,
+      0.282
+     ],
+     "ans": "a",
+     "why": "It comes from a strong acid and a strong base, so neither ion reacts with water. Every other salt here has at least one weak parent.",
+     "like": "che-u08-x02"
+    },
+    {
+     "no": 10,
+     "page": 5,
+     "printed": 5,
+     "box": [
+      0.08,
+      0.44,
+      0.66,
+      0.56
+     ],
+     "ans": "b",
+     "why": "The Leclanché and mercury cells can't be recharged. The other two can.",
+     "like": "che-u09-b13"
+    },
+    {
+     "no": 11,
+     "page": 5,
+     "printed": 5,
+     "box": [
+      0.08,
+      0.742,
+      0.66,
+      0.8640000000000001
+     ],
+     "ans": "c",
+     "why": "Cyanide ion adds to the slightly positive carbonyl carbon, and nothing leaves.",
+     "like": "che-u12-b02"
+    },
+    {
+     "no": 12,
+     "page": 6,
+     "printed": 6,
+     "box": [
+      0.105,
+      0.23399999999999999,
+      0.81,
+      0.313
+     ],
+     "ans": "b",
+     "why": "Look only at the unit of k. “Per second”, with no concentration in it, belongs to first order.",
+     "like": "che-u07-b17"
+    },
+    {
+     "no": 13,
+     "page": 6,
+     "printed": 6,
+     "box": [
+      0.105,
+      0.46,
+      0.86,
+      0.546
+     ],
+     "ans": "d",
+     "why": "The impure metal is the anode. It dissolves, and pure copper deposits on the cathode.",
+     "like": "che-u01-b20"
+    },
+    {
+     "no": 14,
+     "page": 6,
+     "printed": 6,
+     "box": [
+      0.105,
+      0.63,
+      0.945,
+      0.698
+     ],
+     "ans": "c",
+     "why": "Alumina is a promoter for iron. Arsenic oxide and hydrogen sulphide are poisons.",
+     "like": "che-u10-x03"
+    },
+    {
+     "no": 15,
+     "page": 6,
+     "printed": 6,
+     "box": [
+      0.105,
+      0.809,
+      0.945,
+      0.872
+     ],
+     "ans": "d",
+     "why": "This mild reagent stops at the aldehyde. The others carry on to the acid.",
+     "like": "che-u11-x02"
+    }
+   ]
+  }
+ }
+}
