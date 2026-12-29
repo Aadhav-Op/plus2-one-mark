@@ -176,6 +176,7 @@
    "topic": "Magnetic moment",
    "bookBack": 7,
    "exams": [
+    "Jul 2020",
     "Mar 2023"
    ],
    "q": "A complex shows a magnetic moment of 1.73 BM. Which one of these can it be?",
@@ -783,6 +784,35 @@
     }
    ],
    "trick": "Absorb yellow-green, see violet."
+  },
+  {
+   "id": "che-u05-x05",
+   "kind": "exam",
+   "topic": "Geometry of complexes",
+   "bookBack": null,
+   "exams": [
+    "Jul 2020"
+   ],
+   "q": "Two nickel compounds are compared: [Ni(CO)_4] and [Ni(CN)_4]^{2−}. What are their shapes, in this order?",
+   "options": [
+    {
+     "t": "Tetrahedral and square planar",
+     "why": "In the carbonyl, Ni is 3d^{10}, so sp^3 is used. In the cyanide, Ni^{2+} is 3d^8 and strong pairing frees one d orbital for dsp^2."
+    },
+    {
+     "t": "Square planar and tetrahedral",
+     "why": "These are swapped."
+    },
+    {
+     "t": "Both tetrahedral",
+     "why": "Cyanide pairs the electrons, which allows dsp^2."
+    },
+    {
+     "t": "Both octahedral",
+     "why": "Each has only four ligands."
+    }
+   ],
+   "trick": "Ni(CO)_4: Ni zero, d full, so sp^3. Ni(CN)_4^{2−}: planar."
   }
  ]
 }

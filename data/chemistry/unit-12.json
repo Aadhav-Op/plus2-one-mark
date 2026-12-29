@@ -704,7 +704,7 @@
     }
    ],
    "trick": "CH_3OH + CO = CH_3COOH: just slip CO in.",
-   "note": "The August 2021 paper printed CH_3CHO in place of CH_3OH, but the official answer was still acetic acid."
+   "note": "The textbook and the August 2021 paper write CH_3CHO + CO for this step. The industrial process starts from methanol. In both cases the answer for the product is acetic acid."
   },
   {
    "id": "che-u12-x02",
@@ -842,6 +842,35 @@
     }
    ],
    "trick": "“CAEA”: Chloride, Anhydride, Ester, Amide."
+  },
+  {
+   "id": "che-u12-x03",
+   "kind": "exam",
+   "topic": "Uses",
+   "bookBack": null,
+   "exams": [
+    "Jul 2020"
+   ],
+   "q": "A clear plastic used in place of glass is made through a cyanohydrin. Which simple ketone is the starting material?",
+   "options": [
+    {
+     "t": "Acetone",
+     "why": "Acetone is used to make perspex, a thermosoftening plastic."
+    },
+    {
+     "t": "Benzophenone",
+     "why": "It is used in perfumes and sunscreens."
+    },
+    {
+     "t": "Acetophenone",
+     "why": "It is used in perfumery and as a hypnotic."
+    },
+    {
+     "t": "Butanone",
+     "why": "It is mainly a solvent."
+    }
+   ],
+   "trick": "Acetone → persPEX: PEX you can see through."
   }
  ]
 }

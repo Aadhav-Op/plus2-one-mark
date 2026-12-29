@@ -405,7 +405,9 @@
    "kind": "book",
    "topic": "Boron compounds",
    "bookBack": 15,
-   "exams": [],
+   "exams": [
+    "Jul 2020"
+   ],
    "q": "One of these compounds is nicknamed “inorganic benzene” because of its flat six-membered ring. Which one is it?",
    "options": [
     {

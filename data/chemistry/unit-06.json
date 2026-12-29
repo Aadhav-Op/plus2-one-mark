@@ -479,7 +479,9 @@
    "kind": "book",
    "topic": "Density",
    "bookBack": 18,
-   "exams": [],
+   "exams": [
+    "Jul 2020"
+   ],
    "q": "Which expression gives the density of a cubic crystal with n atoms per cell, molar mass M and edge a?",
    "options": [
     {

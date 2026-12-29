@@ -451,7 +451,8 @@
      "why": "This is phenol with FeCl_3."
     }
    ],
-   "trick": "Same as Victor Meyer: Red 1°, Blue 2°, Colourless 3°."
+   "trick": "Same as Victor Meyer: Red 1°, Blue 2°, Colourless 3°.",
+   "note": "The book answer is blue. The official June 2023 key printed “yellow” for this question, which looks like a mistake. Write blue, and ask your teacher to confirm."
   },
   {
    "id": "che-u13-b17",
@@ -894,6 +895,35 @@
     }
    ],
    "trick": "Base meets Lewis acid first. The ring never gets a chance."
+  },
+  {
+   "id": "che-u13-x04",
+   "kind": "exam",
+   "topic": "Diazonium salts",
+   "bookBack": null,
+   "exams": [
+    "Jul 2020"
+   ],
+   "q": "A diazonium group on benzene is replaced by bromine using copper(I) bromide in HBr. Whose name does this reaction carry?",
+   "options": [
+    {
+     "t": "Sandmeyer",
+     "why": "Copper(I) salts with HCl, HBr or KCN put Cl, Br or CN on the ring, and N_2 leaves."
+    },
+    {
+     "t": "Gattermann",
+     "why": "This gives the same products, but uses copper powder instead of a copper(I) salt."
+    },
+    {
+     "t": "Balz and Schiemann",
+     "why": "This uses fluoroboric acid and gives fluorobenzene."
+    },
+    {
+     "t": "Gomberg",
+     "why": "This joins two rings to give biphenyl."
+    }
+   ],
+   "trick": "SANDmeyer uses a Salt of copper. GaTTermann uses the meTal."
   }
  ]
 }

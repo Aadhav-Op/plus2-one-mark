@@ -434,7 +434,9 @@
    "kind": "book",
    "topic": "Fuel cells",
    "bookBack": 16,
-   "exams": [],
+   "exams": [
+    "Jul 2020"
+   ],
    "q": "In a hydrogen–oxygen fuel cell with KOH, what takes place at the cathode?",
    "options": [
     {

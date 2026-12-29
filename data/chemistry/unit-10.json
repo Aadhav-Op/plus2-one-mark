@@ -758,6 +758,35 @@
     }
    ],
    "trick": "Kicked by molecules, pushed by charge: never at rest."
+  },
+  {
+   "id": "che-u10-x04",
+   "kind": "exam",
+   "topic": "Enzymes",
+   "bookBack": null,
+   "exams": [
+    "Jul 2020"
+   ],
+   "q": "An enzyme E acts on a substrate S. Which path do the two follow to give the product P?",
+   "options": [
+    {
+     "t": "E and S join reversibly, and then the complex gives product and free enzyme",
+     "why": "The steps are E + S ⇌ ES → P + E. The enzyme comes back unchanged."
+    },
+    {
+     "t": "E changes into S, and then S gives the product",
+     "why": "The enzyme is not turned into substrate."
+    },
+    {
+     "t": "E and P join first, and then S is released",
+     "why": "Product forms at the end."
+    },
+    {
+     "t": "S breaks up by itself, and E only absorbs the heat",
+     "why": "The enzyme takes part by binding the substrate."
+    }
+   ],
+   "trick": "Meet (ES), Change (P), Part (E is free again)."
   }
  ]
 }

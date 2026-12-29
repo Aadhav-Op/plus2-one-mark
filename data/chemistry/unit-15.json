@@ -618,6 +618,35 @@
     }
    ],
    "trick": "ASPartame: “A Soft drink, Please”. Cold only."
+  },
+  {
+   "id": "che-u15-x04",
+   "kind": "exam",
+   "topic": "Anaesthetics",
+   "bookBack": null,
+   "exams": [
+    "Jul 2020"
+   ],
+   "q": "A dentist numbs one tooth while the patient stays awake. The drug used has an amide link in its molecule. Which one is it?",
+   "options": [
+    {
+     "t": "Lidocaine",
+     "why": "It is an amide-linked local anaesthetic."
+    },
+    {
+     "t": "Procaine",
+     "why": "It is a local anaesthetic too, but it has an ester link."
+    },
+    {
+     "t": "Propofol",
+     "why": "It is a general anaesthetic given into a vein."
+    },
+    {
+     "t": "Isoflurane",
+     "why": "It is a general anaesthetic that is inhaled."
+    }
+   ],
+   "trick": "LIDOcaine: amIDe is hiding in it. Procaine: ester."
   }
  ]
 }

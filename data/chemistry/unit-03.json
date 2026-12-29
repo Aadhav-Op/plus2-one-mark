@@ -731,6 +731,35 @@
     }
    ],
    "trick": "O_3 + I^- = I_2 (brown)."
+  },
+  {
+   "id": "che-u03-x05",
+   "kind": "exam",
+   "topic": "Oxides of chlorine",
+   "bookBack": null,
+   "exams": [
+    "Jul 2020"
+   ],
+   "q": "Perchloric acid loses water and leaves an oily oxide with two chlorine and seven oxygen atoms. What is the oxidation state of chlorine in it?",
+   "options": [
+    {
+     "t": "+7",
+     "why": "Seven oxygens carry −14 in all, so two chlorines share +14. The state is the same as in HClO_4."
+    },
+    {
+     "t": "+14",
+     "why": "This is the total for both chlorine atoms."
+    },
+    {
+     "t": "+5",
+     "why": "This is the state in HClO_3."
+    },
+    {
+     "t": "−1",
+     "why": "This is the state in chlorides. With oxygen, chlorine is positive."
+    }
+   ],
+   "trick": "Oxygen total ÷ number of Cl: 14 ÷ 2 = 7, the group number minus 10."
   }
  ]
 }

@@ -552,7 +552,8 @@
      "why": "Glucose forms an oxime."
     }
    ],
-   "trick": "Glucose hides its CHO in a ring: no Schiff, no NaHSO_3."
+   "trick": "Glucose hides its CHO in a ring: no Schiff, no NaHSO_3.",
+   "note": "For this book-back question the printed key is “It does not react with Grignard reagent”. The textbook lesson also lists Schiff's test and bisulphite as tests that glucose fails."
   },
   {
    "id": "che-u14-b21",
@@ -647,6 +648,7 @@
    "topic": "Epimers",
    "bookBack": 24,
    "exams": [
+    "Jul 2020",
     "Jul 2022"
    ],
    "q": "Glucose, mannose and galactose differ in small ways. At which carbons does each differ from glucose?",
