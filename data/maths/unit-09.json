@@ -1,0 +1,277 @@
+{
+ "unit": 9,
+ "title": "Applications of Integration",
+ "bookBackCount": 20,
+ "questions": [
+  {
+   "id": "mat-u09-p01",
+   "kind": "practice",
+   "topic": "Definite integral",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ∫ from 0 to 1 of 3x^2 dx?",
+   "options": [
+    {
+     "t": "1",
+     "why": "[x^3] from 0 to 1."
+    },
+    {
+     "t": "3",
+     "why": "This is the value of 3x^2 at 1."
+    },
+    {
+     "t": "6",
+     "why": "This is the derivative at 1."
+    },
+    {
+     "t": "1/3",
+     "why": "The 3 cancels."
+    }
+   ],
+   "trick": "Raise the power by 1 and divide."
+  },
+  {
+   "id": "mat-u09-p02",
+   "kind": "practice",
+   "topic": "Odd function",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ∫ from −2 to 2 of x^3 cos x dx?",
+   "options": [
+    {
+     "t": "0",
+     "why": "Odd × even is odd."
+    },
+    {
+     "t": "8",
+     "why": "The two halves cancel."
+    },
+    {
+     "t": "16 cos 2",
+     "why": "The two halves cancel."
+    },
+    {
+     "t": "Twice the integral from 0 to 2",
+     "why": "This is for an even function."
+    }
+   ],
+   "trick": "Odd over equal limits: zero."
+  },
+  {
+   "id": "mat-u09-p03",
+   "kind": "practice",
+   "topic": "Even function",
+   "bookBack": null,
+   "exams": [],
+   "q": "∫ from 0 to 3 of an even function f is 7. What is it from −3 to 3?",
+   "options": [
+    {
+     "t": "14",
+     "why": "Both halves are equal."
+    },
+    {
+     "t": "0",
+     "why": "This is for an odd function."
+    },
+    {
+     "t": "7",
+     "why": "The left half is missing."
+    },
+    {
+     "t": "49",
+     "why": "The halves are added, not multiplied."
+    }
+   ],
+   "trick": "Even: double it."
+  },
+  {
+   "id": "mat-u09-p04",
+   "kind": "practice",
+   "topic": "Reduction formula",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ∫ from 0 to π/2 of sin^5x dx?",
+   "options": [
+    {
+     "t": "8/15",
+     "why": "(4/5) × (2/3)."
+    },
+    {
+     "t": "8π/30",
+     "why": "π/2 comes only for even powers."
+    },
+    {
+     "t": "4/5",
+     "why": "The factor 2/3 is missing."
+    },
+    {
+     "t": "15/8",
+     "why": "This is upside down."
+    }
+   ],
+   "trick": "Odd power: no π."
+  },
+  {
+   "id": "mat-u09-p05",
+   "kind": "practice",
+   "topic": "Reduction formula",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ∫ from 0 to π/2 of cos^6x dx?",
+   "options": [
+    {
+     "t": "5π/32",
+     "why": "(5/6)(3/4)(1/2)(π/2)."
+    },
+    {
+     "t": "5/16",
+     "why": "The π/2 is missing."
+    },
+    {
+     "t": "16/35",
+     "why": "This is for the power 7."
+    },
+    {
+     "t": "5π/16",
+     "why": "This is from 0 to π."
+    }
+   ],
+   "trick": "Even power: end with π/2."
+  },
+  {
+   "id": "mat-u09-p06",
+   "kind": "practice",
+   "topic": "Gamma integral",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ∫ from 0 to ∞ of x^4e^{−x} dx?",
+   "options": [
+    {
+     "t": "24",
+     "why": "This is 4!."
+    },
+    {
+     "t": "120",
+     "why": "This is 5!."
+    },
+    {
+     "t": "4",
+     "why": "The factorial is missing."
+    },
+    {
+     "t": "6",
+     "why": "This is 3!."
+    }
+   ],
+   "trick": "x^n e^{−x} gives n!."
+  },
+  {
+   "id": "mat-u09-p07",
+   "kind": "practice",
+   "topic": "Area",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the area between y = x and y = x^2?",
+   "options": [
+    {
+     "t": "1/6",
+     "why": "½ − 1/3."
+    },
+    {
+     "t": "5/6",
+     "why": "Subtract, do not add."
+    },
+    {
+     "t": "1/2",
+     "why": "This is only under the line."
+    },
+    {
+     "t": "1/3",
+     "why": "This is only under the curve."
+    }
+   ],
+   "trick": "Upper − lower."
+  },
+  {
+   "id": "mat-u09-p08",
+   "kind": "practice",
+   "topic": "Area",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the area inside the ellipse x^2/9 + y^2/4 = 1?",
+   "options": [
+    {
+     "t": "6π",
+     "why": "πab = π × 3 × 2."
+    },
+    {
+     "t": "36π",
+     "why": "The roots of 9 and 4 were not taken."
+    },
+    {
+     "t": "13π",
+     "why": "This is the sum of 9 and 4."
+    },
+    {
+     "t": "5π",
+     "why": "This adds 3 and 2."
+    }
+   ],
+   "trick": "Ellipse: πab."
+  },
+  {
+   "id": "mat-u09-p09",
+   "kind": "practice",
+   "topic": "Volume",
+   "bookBack": null,
+   "exams": [],
+   "q": "The area under y = √x from x = 0 to 4 is turned about the x-axis. What is the volume?",
+   "options": [
+    {
+     "t": "8π",
+     "why": "π∫x dx = π × 16/2."
+    },
+    {
+     "t": "16π/3",
+     "why": "This is π × the area. The y was not squared."
+    },
+    {
+     "t": "16π",
+     "why": "The ½ is missing."
+    },
+    {
+     "t": "4π",
+     "why": "The integral of x from 0 to 4 is 8."
+    }
+   ],
+   "trick": "Volume: π∫y^2dx."
+  },
+  {
+   "id": "mat-u09-p10",
+   "kind": "practice",
+   "topic": "Property of integrals",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ∫ from 0 to π/2 of sin x/(sin x + cos x) dx?",
+   "options": [
+    {
+     "t": "π/4",
+     "why": "Swap x with π/2 − x and add. The sum is π/2."
+    },
+    {
+     "t": "π/2",
+     "why": "This is the sum of the two forms."
+    },
+    {
+     "t": "0",
+     "why": "The function is never negative."
+    },
+    {
+     "t": "1",
+     "why": "The answer has π in it."
+    }
+   ],
+   "trick": "f/(f + its partner): half the length."
+  }
+ ]
+}

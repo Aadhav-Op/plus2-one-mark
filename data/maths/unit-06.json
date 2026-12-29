@@ -1,0 +1,277 @@
+{
+ "unit": 6,
+ "title": "Applications of Vector Algebra",
+ "bookBackCount": 25,
+ "questions": [
+  {
+   "id": "mat-u06-p01",
+   "kind": "practice",
+   "topic": "Scalar triple product",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is [i, j, k] equal to?",
+   "options": [
+    {
+     "t": "1",
+     "why": "It is the volume of a unit cube."
+    },
+    {
+     "t": "0",
+     "why": "They are not in one plane."
+    },
+    {
+     "t": "−1",
+     "why": "This is for [j, i, k]."
+    },
+    {
+     "t": "3",
+     "why": "This adds the lengths."
+    }
+   ],
+   "trick": "i × j = k, and k · k = 1."
+  },
+  {
+   "id": "mat-u06-p02",
+   "kind": "practice",
+   "topic": "Scalar triple product",
+   "bookBack": null,
+   "exams": [],
+   "q": "[a, b, c] = 4. What is [2a, 3b, c]?",
+   "options": [
+    {
+     "t": "24",
+     "why": "Each number comes out as a factor: 2 × 3 × 4."
+    },
+    {
+     "t": "20",
+     "why": "The numbers multiply, not add."
+    },
+    {
+     "t": "4",
+     "why": "The numbers can't be ignored."
+    },
+    {
+     "t": "144",
+     "why": "The numbers are not squared."
+    }
+   ],
+   "trick": "Pull every number out."
+  },
+  {
+   "id": "mat-u06-p03",
+   "kind": "practice",
+   "topic": "Volume",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the volume of a tetrahedron with edges a, b, c from one corner and [a, b, c] = 18?",
+   "options": [
+    {
+     "t": "3",
+     "why": "Volume = (1/6) × 18."
+    },
+    {
+     "t": "18",
+     "why": "This is the parallelepiped."
+    },
+    {
+     "t": "6",
+     "why": "This divides by 3."
+    },
+    {
+     "t": "9",
+     "why": "This divides by 2."
+    }
+   ],
+   "trick": "Tetra: one SIXTH of the box."
+  },
+  {
+   "id": "mat-u06-p04",
+   "kind": "practice",
+   "topic": "Plane",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the distance between 2x + y + 2z = 5 and 2x + y + 2z = 14?",
+   "options": [
+    {
+     "t": "3",
+     "why": "9 ÷ √(4 + 1 + 4)."
+    },
+    {
+     "t": "9",
+     "why": "The length of the normal is missing."
+    },
+    {
+     "t": "1",
+     "why": "This divides by 9."
+    },
+    {
+     "t": "19/3",
+     "why": "The constants are subtracted, not added."
+    }
+   ],
+   "trick": "Difference ÷ length of the normal."
+  },
+  {
+   "id": "mat-u06-p05",
+   "kind": "practice",
+   "topic": "Angle between planes",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the angle between the planes x + y = 1 and y + z = 2?",
+   "options": [
+    {
+     "t": "60°",
+     "why": "cos θ = 1 ÷ (√2 × √2)."
+    },
+    {
+     "t": "45°",
+     "why": "cos θ is ½, not 1/√2."
+    },
+    {
+     "t": "90°",
+     "why": "The normals have dot product 1, not 0."
+    },
+    {
+     "t": "30°",
+     "why": "cos 30° is √3/2."
+    }
+   ],
+   "trick": "Use the two normals."
+  },
+  {
+   "id": "mat-u06-p06",
+   "kind": "practice",
+   "topic": "Line",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which direction is the line (x − 1)/2 = (y + 3)/−1 = z/4 along?",
+   "options": [
+    {
+     "t": "(2, −1, 4)",
+     "why": "The bottoms give the direction."
+    },
+    {
+     "t": "(1, −3, 0)",
+     "why": "This is a point on the line."
+    },
+    {
+     "t": "(−1, 3, 0)",
+     "why": "These are the numbers on top."
+    },
+    {
+     "t": "(2, 1, 4)",
+     "why": "The minus sign is lost."
+    }
+   ],
+   "trick": "Top gives the point, bottom gives the direction."
+  },
+  {
+   "id": "mat-u06-p07",
+   "kind": "practice",
+   "topic": "Perpendicular planes",
+   "bookBack": null,
+   "exams": [],
+   "q": "For which λ are the planes 2x + λy + z = 1 and x + 3y + 4z = 2 at right angles?",
+   "options": [
+    {
+     "t": "−2",
+     "why": "2 + 3λ + 4 = 0."
+    },
+    {
+     "t": "2",
+     "why": "Check: 2 + 6 + 4 is not 0."
+    },
+    {
+     "t": "6",
+     "why": "This is the sum of the other two terms."
+    },
+    {
+     "t": "−1/2",
+     "why": "Check: 2 − 1.5 + 4 is not 0."
+    }
+   ],
+   "trick": "Right angle: dot product of the normals is 0."
+  },
+  {
+   "id": "mat-u06-p08",
+   "kind": "practice",
+   "topic": "Vector triple product",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is i × (j × k) equal to?",
+   "options": [
+    {
+     "t": "The zero vector",
+     "why": "j × k = i, and i × i = 0."
+    },
+    {
+     "t": "i",
+     "why": "The second product still has to be done."
+    },
+    {
+     "t": "1",
+     "why": "The answer is a vector, not a number."
+    },
+    {
+     "t": "k",
+     "why": "This is i × j."
+    }
+   ],
+   "trick": "Work out the bracket first."
+  },
+  {
+   "id": "mat-u06-p09",
+   "kind": "practice",
+   "topic": "Coplanar lines",
+   "bookBack": null,
+   "exams": [],
+   "q": "When are two lines in space called skew?",
+   "options": [
+    {
+     "t": "When they are not parallel and do not meet",
+     "why": "They do not lie in one plane."
+    },
+    {
+     "t": "When they are parallel",
+     "why": "Parallel lines lie in one plane."
+    },
+    {
+     "t": "When they meet at right angles",
+     "why": "Lines that meet lie in one plane."
+    },
+    {
+     "t": "When they meet at one point",
+     "why": "Lines that meet lie in one plane."
+    }
+   ],
+   "trick": "Skew = like a flyover and the road below."
+  },
+  {
+   "id": "mat-u06-p10",
+   "kind": "practice",
+   "topic": "Intercepts",
+   "bookBack": null,
+   "exams": [],
+   "q": "What intercepts does the plane 2x + 3y − 6z = 12 make on the axes?",
+   "options": [
+    {
+     "t": "6, 4, −2",
+     "why": "Divide by 12."
+    },
+    {
+     "t": "2, 3, −6",
+     "why": "These are the coefficients."
+    },
+    {
+     "t": "6, 4, 2",
+     "why": "The last one is negative."
+    },
+    {
+     "t": "1/6, 1/4, −1/2",
+     "why": "These are upside down."
+    }
+   ],
+   "trick": "Put the other two as 0 each time."
+  }
+ ]
+}

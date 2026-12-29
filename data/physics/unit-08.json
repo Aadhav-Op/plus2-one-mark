@@ -1,0 +1,277 @@
+{
+ "unit": 8,
+ "title": "Dual Nature of Radiation and Matter",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u08-p01",
+   "kind": "practice",
+   "topic": "Photoelectric effect",
+   "bookBack": null,
+   "exams": [],
+   "q": "The brightness of light above the threshold frequency is doubled. What changes?",
+   "options": [
+    {
+     "t": "The number of electrons doubles",
+     "why": "There are twice as many photons."
+    },
+    {
+     "t": "The stopping potential doubles",
+     "why": "This depends on frequency."
+    },
+    {
+     "t": "The largest energy of the electrons doubles",
+     "why": "Each photon still has the same energy."
+    },
+    {
+     "t": "The work function doubles",
+     "why": "This belongs to the metal."
+    }
+   ],
+   "trick": "Brightness = how MANY. Frequency = how FAST."
+  },
+  {
+   "id": "phy-u08-p02",
+   "kind": "practice",
+   "topic": "Einstein's equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Photons of 5 eV fall on a metal with a work function of 2 eV. What is the stopping potential?",
+   "options": [
+    {
+     "t": "3 V",
+     "why": "K = 5 − 2 = 3 eV, and eV_0 = K."
+    },
+    {
+     "t": "7 V",
+     "why": "The work function is taken away, not added."
+    },
+    {
+     "t": "2 V",
+     "why": "This is only the work function."
+    },
+    {
+     "t": "5 V",
+     "why": "This forgets the energy needed to leave the metal."
+    }
+   ],
+   "trick": "In − exit fee = left over."
+  },
+  {
+   "id": "phy-u08-p03",
+   "kind": "practice",
+   "topic": "Photon momentum",
+   "bookBack": null,
+   "exams": [],
+   "q": "The wavelength of a photon is halved. What happens to its momentum?",
+   "options": [
+    {
+     "t": "It is doubled",
+     "why": "p = h/λ."
+    },
+    {
+     "t": "It is halved",
+     "why": "Shorter waves carry more momentum."
+    },
+    {
+     "t": "It stays the same",
+     "why": "It depends on wavelength."
+    },
+    {
+     "t": "It becomes 4 times",
+     "why": "The relation is not a square."
+    }
+   ],
+   "trick": "p = h over λ: short wave, strong punch."
+  },
+  {
+   "id": "phy-u08-p04",
+   "kind": "practice",
+   "topic": "De Broglie wavelength",
+   "bookBack": null,
+   "exams": [],
+   "q": "An electron is accelerated through 100 V. About what is its wavelength?",
+   "options": [
+    {
+     "t": "1.23 Å",
+     "why": "λ = 12.27/√V Å = 12.27 ÷ 10."
+    },
+    {
+     "t": "12.27 Å",
+     "why": "This is for 1 V."
+    },
+    {
+     "t": "0.12 Å",
+     "why": "This divides by 100 instead of √100."
+    },
+    {
+     "t": "122.7 Å",
+     "why": "This multiplies by 10."
+    }
+   ],
+   "trick": "12.27 over root V, in Å."
+  },
+  {
+   "id": "phy-u08-p05",
+   "kind": "practice",
+   "topic": "De Broglie wavelength",
+   "bookBack": null,
+   "exams": [],
+   "q": "A proton and an electron have the same speed. Which one has the longer de Broglie wavelength?",
+   "options": [
+    {
+     "t": "The electron",
+     "why": "λ = h/mv, and its mass is much smaller."
+    },
+    {
+     "t": "The proton",
+     "why": "A larger mass gives a shorter wavelength."
+    },
+    {
+     "t": "Both are equal",
+     "why": "They would need the same momentum."
+    },
+    {
+     "t": "Neither has a wavelength",
+     "why": "Every moving particle has one."
+    }
+   ],
+   "trick": "Light in mass, long in wave."
+  },
+  {
+   "id": "phy-u08-p06",
+   "kind": "practice",
+   "topic": "Electron emission",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the least energy needed to pull an electron out of a metal called?",
+   "options": [
+    {
+     "t": "Work function",
+     "why": "It is often given in eV."
+    },
+    {
+     "t": "Ionisation energy",
+     "why": "This is for a single atom."
+    },
+    {
+     "t": "Binding energy",
+     "why": "This is for a nucleus."
+    },
+    {
+     "t": "Threshold frequency",
+     "why": "This is a frequency, not an energy."
+    }
+   ],
+   "trick": "The WORK needed to leave."
+  },
+  {
+   "id": "phy-u08-p07",
+   "kind": "practice",
+   "topic": "X-rays",
+   "bookBack": null,
+   "exams": [],
+   "q": "The voltage of an X-ray tube is doubled. What happens to the shortest wavelength it gives?",
+   "options": [
+    {
+     "t": "It is halved",
+     "why": "λ_0 = 12400/V Å."
+    },
+    {
+     "t": "It is doubled",
+     "why": "More voltage gives more energy, so shorter waves."
+    },
+    {
+     "t": "It stays the same",
+     "why": "This is true for the characteristic lines."
+    },
+    {
+     "t": "It becomes one quarter",
+     "why": "V appears only once."
+    }
+   ],
+   "trick": "λ_0 = 12400/V."
+  },
+  {
+   "id": "phy-u08-p08",
+   "kind": "practice",
+   "topic": "Davisson and Germer",
+   "bookBack": null,
+   "exams": [],
+   "q": "What did the Davisson–Germer experiment prove?",
+   "options": [
+    {
+     "t": "Electrons behave like waves",
+     "why": "They gave a diffraction pattern from a nickel crystal."
+    },
+    {
+     "t": "Light behaves like particles",
+     "why": "This is shown by the photoelectric effect."
+    },
+    {
+     "t": "Atoms have a small nucleus",
+     "why": "This came from alpha scattering."
+    },
+    {
+     "t": "Charge comes in fixed packets",
+     "why": "This came from Millikan."
+    }
+   ],
+   "trick": "Diffraction is a WAVE thing."
+  },
+  {
+   "id": "phy-u08-p09",
+   "kind": "practice",
+   "topic": "Photo cells",
+   "bookBack": null,
+   "exams": [],
+   "q": "In which device does light set free electrons from a metal in a vacuum tube?",
+   "options": [
+    {
+     "t": "Photo emissive cell",
+     "why": "Its cathode gives out electrons when light falls on it."
+    },
+    {
+     "t": "Photo voltaic cell",
+     "why": "This gives a voltage at a junction."
+    },
+    {
+     "t": "Photo conductive cell",
+     "why": "Here light only changes the resistance."
+    },
+    {
+     "t": "Zener diode",
+     "why": "This controls voltage."
+    }
+   ],
+   "trick": "Emissive = EMITS electrons."
+  },
+  {
+   "id": "phy-u08-p10",
+   "kind": "practice",
+   "topic": "Electron volt",
+   "bookBack": null,
+   "exams": [],
+   "q": "How much is 1 eV in joules?",
+   "options": [
+    {
+     "t": "1.6 × 10^{−19} J",
+     "why": "It is the charge of an electron times 1 V."
+    },
+    {
+     "t": "1.6 × 10^{19} J",
+     "why": "The sign of the power is wrong."
+    },
+    {
+     "t": "6.6 × 10^{−34} J",
+     "why": "This is the number for Planck's constant."
+    },
+    {
+     "t": "9.1 × 10^{−31} J",
+     "why": "This is the number for the mass of an electron."
+    }
+   ],
+   "trick": "eV: e × 1 volt."
+  }
+ ]
+}

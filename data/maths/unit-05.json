@@ -1,0 +1,277 @@
+{
+ "unit": 5,
+ "title": "Two Dimensional Analytical Geometry II",
+ "bookBackCount": 25,
+ "questions": [
+  {
+   "id": "mat-u05-p01",
+   "kind": "practice",
+   "topic": "Circle",
+   "bookBack": null,
+   "exams": [],
+   "q": "What are the centre and radius of x^2 + y^2 − 6x + 4y − 12 = 0?",
+   "options": [
+    {
+     "t": "(3, −2) and 5",
+     "why": "r^2 = 9 + 4 + 12."
+    },
+    {
+     "t": "(−3, 2) and 5",
+     "why": "The signs must change."
+    },
+    {
+     "t": "(3, −2) and 1",
+     "why": "r^2 uses −c, which is +12."
+    },
+    {
+     "t": "(6, −4) and 5",
+     "why": "Take half of each coefficient."
+    }
+   ],
+   "trick": "Centre: halve and change the sign."
+  },
+  {
+   "id": "mat-u05-p02",
+   "kind": "practice",
+   "topic": "Tangent to a circle",
+   "bookBack": null,
+   "exams": [],
+   "q": "For which c is y = 2x + c a tangent to x^2 + y^2 = 5?",
+   "options": [
+    {
+     "t": "±5",
+     "why": "c^2 = r^2(1 + m^2) = 5 × 5."
+    },
+    {
+     "t": "±√5",
+     "why": "The part 1 + m^2 is missing."
+    },
+    {
+     "t": "±25",
+     "why": "This is c^2."
+    },
+    {
+     "t": "±10",
+     "why": "Check: c^2 must be 25."
+    }
+   ],
+   "trick": "Circle: c^2 = r^2(1 + m^2)."
+  },
+  {
+   "id": "mat-u05-p03",
+   "kind": "practice",
+   "topic": "Parabola",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the focus of y^2 = −8x?",
+   "options": [
+    {
+     "t": "(−2, 0)",
+     "why": "4a = 8, and it opens to the left."
+    },
+    {
+     "t": "(2, 0)",
+     "why": "This is for y^2 = 8x."
+    },
+    {
+     "t": "(0, −2)",
+     "why": "This is for x^2 = −8y."
+    },
+    {
+     "t": "(−8, 0)",
+     "why": "a is 8 ÷ 4."
+    }
+   ],
+   "trick": "y^2 goes along x. Minus means left."
+  },
+  {
+   "id": "mat-u05-p04",
+   "kind": "practice",
+   "topic": "Directrix",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the directrix of x^2 = 12y?",
+   "options": [
+    {
+     "t": "y = −3",
+     "why": "4a = 12, and the directrix is on the other side from the focus."
+    },
+    {
+     "t": "y = 3",
+     "why": "The focus is at (0, 3)."
+    },
+    {
+     "t": "x = −3",
+     "why": "This is for y^2 = 12x."
+    },
+    {
+     "t": "y = −12",
+     "why": "a is 12 ÷ 4."
+    }
+   ],
+   "trick": "Focus one side, directrix the other side."
+  },
+  {
+   "id": "mat-u05-p05",
+   "kind": "practice",
+   "topic": "Ellipse",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the eccentricity of x^2/25 + y^2/9 = 1?",
+   "options": [
+    {
+     "t": "4/5",
+     "why": "e^2 = 1 − 9/25."
+    },
+    {
+     "t": "3/5",
+     "why": "This is b/a."
+    },
+    {
+     "t": "5/4",
+     "why": "An ellipse has e less than 1."
+    },
+    {
+     "t": "16/25",
+     "why": "This is e^2."
+    }
+   ],
+   "trick": "Ellipse: 1 − b^2/a^2. Then take the root."
+  },
+  {
+   "id": "mat-u05-p06",
+   "kind": "practice",
+   "topic": "Hyperbola",
+   "bookBack": null,
+   "exams": [],
+   "q": "What are the asymptotes of x^2/9 − y^2/16 = 1?",
+   "options": [
+    {
+     "t": "y = ±(4/3)x",
+     "why": "y = ±(b/a)x."
+    },
+    {
+     "t": "y = ±(3/4)x",
+     "why": "This is a/b."
+    },
+    {
+     "t": "y = ±(16/9)x",
+     "why": "The roots were not taken."
+    },
+    {
+     "t": "y = ±(5/3)x",
+     "why": "5/3 is the eccentricity."
+    }
+   ],
+   "trick": "Put 0 in place of 1."
+  },
+  {
+   "id": "mat-u05-p07",
+   "kind": "practice",
+   "topic": "Type of conic",
+   "bookBack": null,
+   "exams": [],
+   "q": "What type of curve is 4x^2 + 9y^2 = 36?",
+   "options": [
+    {
+     "t": "Ellipse",
+     "why": "Both squares have plus signs but different numbers."
+    },
+    {
+     "t": "Circle",
+     "why": "The two numbers would have to be equal."
+    },
+    {
+     "t": "Hyperbola",
+     "why": "One sign would have to be minus."
+    },
+    {
+     "t": "Parabola",
+     "why": "Only one square would be there."
+    }
+   ],
+   "trick": "Same sign, different size: ellipse."
+  },
+  {
+   "id": "mat-u05-p08",
+   "kind": "practice",
+   "topic": "Latus rectum",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the length of the latus rectum of x^2/16 + y^2/4 = 1?",
+   "options": [
+    {
+     "t": "2",
+     "why": "2b^2/a = 2 × 4 ÷ 4."
+    },
+    {
+     "t": "16",
+     "why": "This is 2a^2/b."
+    },
+    {
+     "t": "8",
+     "why": "This is the major axis."
+    },
+    {
+     "t": "1",
+     "why": "The 2 is missing."
+    }
+   ],
+   "trick": "2b^2/a: small one squared."
+  },
+  {
+   "id": "mat-u05-p09",
+   "kind": "practice",
+   "topic": "Eccentricity",
+   "bookBack": null,
+   "exams": [],
+   "q": "The foci of a hyperbola are 10 units apart and its transverse axis is 6. What is e?",
+   "options": [
+    {
+     "t": "5/3",
+     "why": "2ae = 10 and 2a = 6."
+    },
+    {
+     "t": "3/5",
+     "why": "A hyperbola has e more than 1."
+    },
+    {
+     "t": "4/3",
+     "why": "This is b/a."
+    },
+    {
+     "t": "5/4",
+     "why": "This is for a transverse axis of 8."
+    }
+   ],
+   "trick": "e = distance of foci ÷ axis."
+  },
+  {
+   "id": "mat-u05-p10",
+   "kind": "practice",
+   "topic": "Point and circle",
+   "bookBack": null,
+   "exams": [],
+   "q": "Where is the point (1, 1) with respect to x^2 + y^2 − 4x − 5 = 0?",
+   "options": [
+    {
+     "t": "Inside",
+     "why": "1 + 1 − 4 − 5 is negative."
+    },
+    {
+     "t": "Outside",
+     "why": "The value would be positive."
+    },
+    {
+     "t": "On the circle",
+     "why": "The value would be 0."
+    },
+    {
+     "t": "At the centre",
+     "why": "The centre is (2, 0)."
+    }
+   ],
+   "trick": "Put in the point: minus = inside."
+  }
+ ]
+}

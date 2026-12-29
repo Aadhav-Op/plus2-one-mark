@@ -1,0 +1,277 @@
+{
+ "unit": 2,
+ "title": "Current Electricity",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u02-p01",
+   "kind": "practice",
+   "topic": "Ohm's law",
+   "bookBack": null,
+   "exams": [],
+   "q": "What does the slope of a graph of V (up) against I (across) give?",
+   "options": [
+    {
+     "t": "Resistance",
+     "why": "Slope = V/I = R."
+    },
+    {
+     "t": "Conductance",
+     "why": "This is I/V, the slope when the axes are swapped."
+    },
+    {
+     "t": "Power",
+     "why": "Power is V × I, an area and not a slope."
+    },
+    {
+     "t": "Resistivity",
+     "why": "This also needs the length and area of the wire."
+    }
+   ],
+   "trick": "V over I is R."
+  },
+  {
+   "id": "phy-u02-p02",
+   "kind": "practice",
+   "topic": "Resistivity",
+   "bookBack": null,
+   "exams": [],
+   "q": "A copper wire is pulled until its length is doubled. Its volume stays the same. What happens to its resistance?",
+   "options": [
+    {
+     "t": "It becomes 4 times",
+     "why": "Length is 2 times and area is ½, so R = ρl/A is 4 times."
+    },
+    {
+     "t": "It becomes 2 times",
+     "why": "This forgets that the wire also gets thinner."
+    },
+    {
+     "t": "It stays the same",
+     "why": "Resistivity stays the same, but resistance does not."
+    },
+    {
+     "t": "It becomes half",
+     "why": "A longer and thinner wire resists more."
+    }
+   ],
+   "trick": "Stretch n times: R grows n^2 times."
+  },
+  {
+   "id": "phy-u02-p03",
+   "kind": "practice",
+   "topic": "Drift velocity",
+   "bookBack": null,
+   "exams": [],
+   "q": "The current in a wire is doubled. What happens to the drift velocity of the electrons?",
+   "options": [
+    {
+     "t": "It is doubled",
+     "why": "I = nAev_d, so v_d ∝ I."
+    },
+    {
+     "t": "It is halved",
+     "why": "This would need a wire of 4 times the area."
+    },
+    {
+     "t": "It stays the same",
+     "why": "n, A and e are fixed, so v_d must change."
+    },
+    {
+     "t": "It becomes 4 times",
+     "why": "The relation is not a square."
+    }
+   ],
+   "trick": "I = n A e v_d: more current, more drift."
+  },
+  {
+   "id": "phy-u02-p04",
+   "kind": "practice",
+   "topic": "Colour code",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the value of a resistor with the bands red, violet, yellow and gold?",
+   "options": [
+    {
+     "t": "270 kΩ ± 5%",
+     "why": "Red 2, violet 7, yellow 10^4, gold 5%."
+    },
+    {
+     "t": "27 kΩ ± 5%",
+     "why": "This needs an orange third band."
+    },
+    {
+     "t": "270 kΩ ± 10%",
+     "why": "This needs a silver last band."
+    },
+    {
+     "t": "720 kΩ ± 5%",
+     "why": "The first two digits are swapped."
+    }
+   ],
+   "trick": "B B ROY of Great Britain had a Very Good Wife: 0 to 9."
+  },
+  {
+   "id": "phy-u02-p05",
+   "kind": "practice",
+   "topic": "Kirchhoff's rules",
+   "bookBack": null,
+   "exams": [],
+   "q": "Kirchhoff's current rule at a junction comes from which law?",
+   "options": [
+    {
+     "t": "Conservation of charge",
+     "why": "What flows in must flow out, because charge does not pile up."
+    },
+    {
+     "t": "Conservation of energy",
+     "why": "This gives the voltage rule for a closed loop."
+    },
+    {
+     "t": "Ohm's law",
+     "why": "This links V and I in one conductor."
+    },
+    {
+     "t": "Coulomb's law",
+     "why": "This gives the force between charges."
+    }
+   ],
+   "trick": "Current rule = Charge. Voltage rule = energy."
+  },
+  {
+   "id": "phy-u02-p06",
+   "kind": "practice",
+   "topic": "Internal resistance",
+   "bookBack": null,
+   "exams": [],
+   "q": "A cell gives 1.5 V on open circuit and 1.2 V when it drives 0.3 A. What is its internal resistance?",
+   "options": [
+    {
+     "t": "1 Ω",
+     "why": "r = (1.5 − 1.2) ÷ 0.3."
+    },
+    {
+     "t": "4 Ω",
+     "why": "This is the outside resistance, 1.2 ÷ 0.3."
+    },
+    {
+     "t": "5 Ω",
+     "why": "This is the total, 1.5 ÷ 0.3."
+    },
+    {
+     "t": "0.3 Ω",
+     "why": "This is only the number for current or lost volts."
+    }
+   ],
+   "trick": "Lost volts ÷ current = r."
+  },
+  {
+   "id": "phy-u02-p07",
+   "kind": "practice",
+   "topic": "Wheatstone's bridge",
+   "bookBack": null,
+   "exams": [],
+   "q": "A bridge has P = 10 Ω, Q = 20 Ω and R = 15 Ω, where P/Q = R/S at balance. What is S?",
+   "options": [
+    {
+     "t": "30 Ω",
+     "why": "S = RQ/P = 15 × 20 ÷ 10."
+    },
+    {
+     "t": "7.5 Ω",
+     "why": "The ratio is turned the wrong way."
+    },
+    {
+     "t": "25 Ω",
+     "why": "Balance uses ratios, not sums."
+    },
+    {
+     "t": "45 Ω",
+     "why": "This adds all three."
+    }
+   ],
+   "trick": "P × S = Q × R. Cross multiply."
+  },
+  {
+   "id": "phy-u02-p08",
+   "kind": "practice",
+   "topic": "Heating effect",
+   "bookBack": null,
+   "exams": [],
+   "q": "Two bulbs are marked 40 W and 100 W for the same voltage. Which one has the larger resistance?",
+   "options": [
+    {
+     "t": "The 40 W bulb",
+     "why": "R = V^2/P, so less power means more resistance."
+    },
+    {
+     "t": "The 100 W bulb",
+     "why": "At the same voltage, more power needs less resistance."
+    },
+    {
+     "t": "Both are equal",
+     "why": "They would then have the same power."
+    },
+    {
+     "t": "It can't be found from this",
+     "why": "The same V and the two powers are enough."
+    }
+   ],
+   "trick": "Same V: small watt, big R."
+  },
+  {
+   "id": "phy-u02-p09",
+   "kind": "practice",
+   "topic": "Thermoelectric effect",
+   "bookBack": null,
+   "exams": [],
+   "q": "A current goes through a junction of two different metals and heat is taken in or given out there. What is this called?",
+   "options": [
+    {
+     "t": "Peltier effect",
+     "why": "Reversing the current changes heating to cooling."
+    },
+    {
+     "t": "Seebeck effect",
+     "why": "This is the reverse: a temperature difference gives an emf."
+    },
+    {
+     "t": "Thomson effect",
+     "why": "This happens along one conductor with unequal temperature."
+    },
+    {
+     "t": "Joule heating",
+     "why": "This always gives heat, whichever way the current flows."
+    }
+   ],
+   "trick": "SEebeck: heat makes Electricity. PELtier: current PELts heat out or in."
+  },
+  {
+   "id": "phy-u02-p10",
+   "kind": "practice",
+   "topic": "Superconductors",
+   "bookBack": null,
+   "exams": [],
+   "q": "What happens to the resistance of a superconductor below its critical temperature?",
+   "options": [
+    {
+     "t": "It drops to zero",
+     "why": "This is why a current in it can go on without a battery."
+    },
+    {
+     "t": "It becomes very large",
+     "why": "This is true for insulators."
+    },
+    {
+     "t": "It stays constant",
+     "why": "It falls suddenly at that temperature."
+    },
+    {
+     "t": "It becomes negative",
+     "why": "This is not what happens in a metal."
+    }
+   ],
+   "trick": "SUPER conductor = zero resistance."
+  }
+ ]
+}

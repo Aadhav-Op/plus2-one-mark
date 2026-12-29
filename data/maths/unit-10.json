@@ -1,0 +1,277 @@
+{
+ "unit": 10,
+ "title": "Ordinary Differential Equations",
+ "bookBackCount": 25,
+ "questions": [
+  {
+   "id": "mat-u10-p01",
+   "kind": "practice",
+   "topic": "Order and degree",
+   "bookBack": null,
+   "exams": [],
+   "q": "What are the order and degree of (y″)^3 + (y′)^5 + y = 0?",
+   "options": [
+    {
+     "t": "2 and 3",
+     "why": "Order from y″, and degree is the power of y″."
+    },
+    {
+     "t": "2 and 5",
+     "why": "The degree is not taken from y′."
+    },
+    {
+     "t": "3 and 2",
+     "why": "These are swapped."
+    },
+    {
+     "t": "1 and 5",
+     "why": "The highest derivative is y″."
+    }
+   ],
+   "trick": "Order first. Then ITS power."
+  },
+  {
+   "id": "mat-u10-p02",
+   "kind": "practice",
+   "topic": "Degree",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the degree of y″ + sin(y′) = 0?",
+   "options": [
+    {
+     "t": "It is not defined",
+     "why": "y′ is inside a sine, so it is not a polynomial."
+    },
+    {
+     "t": "1",
+     "why": "The sine spoils it."
+    },
+    {
+     "t": "2",
+     "why": "This is the order."
+    },
+    {
+     "t": "0",
+     "why": "The degree is never 0."
+    }
+   ],
+   "trick": "Derivative inside sin, log or e: no degree."
+  },
+  {
+   "id": "mat-u10-p03",
+   "kind": "practice",
+   "topic": "Forming an equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which differential equation has y = mx as its solutions, with m free?",
+   "options": [
+    {
+     "t": "x y′ = y",
+     "why": "m = y′, so y = xy′."
+    },
+    {
+     "t": "y′ = m",
+     "why": "The constant m has to go."
+    },
+    {
+     "t": "y″ = y",
+     "why": "This gives e^x and e^{−x}."
+    },
+    {
+     "t": "y y′ = x",
+     "why": "This gives x^2 − y^2 = c."
+    }
+   ],
+   "trick": "Differentiate and remove the constant."
+  },
+  {
+   "id": "mat-u10-p04",
+   "kind": "practice",
+   "topic": "Separable equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the general solution of dy/dx = x/y?",
+   "options": [
+    {
+     "t": "y^2 − x^2 = c",
+     "why": "y dy = x dx."
+    },
+    {
+     "t": "y^2 + x^2 = c",
+     "why": "This is for −x/y."
+    },
+    {
+     "t": "y = cx",
+     "why": "This is for y/x."
+    },
+    {
+     "t": "xy = c",
+     "why": "This is for −y/x."
+    }
+   ],
+   "trick": "Same letters on the same side."
+  },
+  {
+   "id": "mat-u10-p05",
+   "kind": "practice",
+   "topic": "Integrating factor",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the integrating factor of dy/dx + (2/x)y = x^3?",
+   "options": [
+    {
+     "t": "x^2",
+     "why": "e^{2 log x}."
+    },
+    {
+     "t": "2x",
+     "why": "e^{2 log x} is a power, not a product."
+    },
+    {
+     "t": "e^{2x}",
+     "why": "P is 2/x, not 2."
+    },
+    {
+     "t": "1/x^2",
+     "why": "This is for −2/x."
+    }
+   ],
+   "trick": "e^{n log x} = x^n."
+  },
+  {
+   "id": "mat-u10-p06",
+   "kind": "practice",
+   "topic": "Growth",
+   "bookBack": null,
+   "exams": [],
+   "q": "Bacteria grow at a rate proportional to their number. They double in 3 hours. How many times larger are they after 9 hours?",
+   "options": [
+    {
+     "t": "8 times",
+     "why": "2 × 2 × 2."
+    },
+    {
+     "t": "6 times",
+     "why": "Doubling multiplies; it does not add."
+    },
+    {
+     "t": "3 times",
+     "why": "This is the number of doublings."
+    },
+    {
+     "t": "9 times",
+     "why": "This is the number of hours."
+    }
+   ],
+   "trick": "Count the doublings."
+  },
+  {
+   "id": "mat-u10-p07",
+   "kind": "practice",
+   "topic": "Solution check",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which function satisfies y″ + 4y = 0?",
+   "options": [
+    {
+     "t": "sin 2x",
+     "why": "Two derivatives give −4 sin 2x."
+    },
+    {
+     "t": "e^{2x}",
+     "why": "Two derivatives give +4e^{2x}."
+    },
+    {
+     "t": "sin 4x",
+     "why": "Two derivatives give −16 sin 4x."
+    },
+    {
+     "t": "x^2",
+     "why": "Two derivatives give 2."
+    }
+   ],
+   "trick": "Minus after two steps: sin or cos."
+  },
+  {
+   "id": "mat-u10-p08",
+   "kind": "practice",
+   "topic": "Homogeneous equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which substitution is used for dy/dx = (x + y)/x?",
+   "options": [
+    {
+     "t": "y = vx",
+     "why": "Every term has the same degree."
+    },
+    {
+     "t": "y = v + x",
+     "why": "This is for a function of x + y."
+    },
+    {
+     "t": "x = v^2",
+     "why": "This does not help here."
+    },
+    {
+     "t": "y = log v",
+     "why": "This does not help here."
+    }
+   ],
+   "trick": "Homogeneous: y = vx."
+  },
+  {
+   "id": "mat-u10-p09",
+   "kind": "practice",
+   "topic": "Newton's cooling",
+   "bookBack": null,
+   "exams": [],
+   "q": "In Newton's law of cooling, what is the rate of cooling proportional to?",
+   "options": [
+    {
+     "t": "The difference between the body and the air around it",
+     "why": "dT/dt = k(T − S)."
+    },
+    {
+     "t": "The temperature of the body alone",
+     "why": "The air also matters."
+    },
+    {
+     "t": "The time that has passed",
+     "why": "The rate falls with time, but not in this way."
+    },
+    {
+     "t": "The square of the difference",
+     "why": "The power is 1."
+    }
+   ],
+   "trick": "Bigger gap, faster cooling."
+  },
+  {
+   "id": "mat-u10-p10",
+   "kind": "practice",
+   "topic": "Particular solution",
+   "bookBack": null,
+   "exams": [],
+   "q": "dy/dx = 2x and y = 5 when x = 1. What is y when x = 3?",
+   "options": [
+    {
+     "t": "13",
+     "why": "y = x^2 + 4."
+    },
+    {
+     "t": "9",
+     "why": "The constant is missing."
+    },
+    {
+     "t": "14",
+     "why": "This adds the whole 5 to 9."
+    },
+    {
+     "t": "6",
+     "why": "This is dy/dx at x = 3."
+    }
+   ],
+   "trick": "Find c before anything else."
+  }
+ ]
+}

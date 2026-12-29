@@ -1,0 +1,277 @@
+{
+ "unit": 7,
+ "title": "Applications of Differential Calculus",
+ "bookBackCount": 20,
+ "questions": [
+  {
+   "id": "mat-u07-p01",
+   "kind": "practice",
+   "topic": "Rate of change",
+   "bookBack": null,
+   "exams": [],
+   "q": "The side of a square grows at 2 cm s^{−1}. How fast does its area grow when the side is 5 cm?",
+   "options": [
+    {
+     "t": "20 cm^2 s^{−1}",
+     "why": "dA/dt = 2x dx/dt = 2 × 5 × 2."
+    },
+    {
+     "t": "10 cm^2 s^{−1}",
+     "why": "The 2 from x^2 is missing."
+    },
+    {
+     "t": "25 cm^2 s^{−1}",
+     "why": "This is the area."
+    },
+    {
+     "t": "4 cm^2 s^{−1}",
+     "why": "This is the square of the rate."
+    }
+   ],
+   "trick": "Differentiate first, then put in the numbers."
+  },
+  {
+   "id": "mat-u07-p02",
+   "kind": "practice",
+   "topic": "Tangent",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the slope of the tangent to y = x^3 − 2x at x = 2?",
+   "options": [
+    {
+     "t": "10",
+     "why": "3 × 4 − 2."
+    },
+    {
+     "t": "4",
+     "why": "This is the value of y."
+    },
+    {
+     "t": "12",
+     "why": "The −2 is missing."
+    },
+    {
+     "t": "−1/10",
+     "why": "This is the slope of the normal."
+    }
+   ],
+   "trick": "Slope = derivative at the point."
+  },
+  {
+   "id": "mat-u07-p03",
+   "kind": "practice",
+   "topic": "Increasing function",
+   "bookBack": null,
+   "exams": [],
+   "q": "Where is f(x) = x^2 − 6x + 1 increasing?",
+   "options": [
+    {
+     "t": "For x > 3",
+     "why": "f′ = 2x − 6 is positive there."
+    },
+    {
+     "t": "For x < 3",
+     "why": "f′ is negative there."
+    },
+    {
+     "t": "For all x",
+     "why": "It falls before x = 3."
+    },
+    {
+     "t": "For x > 6 only",
+     "why": "It is increasing from x = 3 itself."
+    }
+   ],
+   "trick": "f′ > 0: going up."
+  },
+  {
+   "id": "mat-u07-p04",
+   "kind": "practice",
+   "topic": "Rolle's theorem",
+   "bookBack": null,
+   "exams": [],
+   "q": "For f(x) = x^2 − 4x on [0, 4], which c does Rolle's theorem give?",
+   "options": [
+    {
+     "t": "2",
+     "why": "f(0) = f(4), and 2c − 4 = 0."
+    },
+    {
+     "t": "4",
+     "why": "c must be inside the interval."
+    },
+    {
+     "t": "0",
+     "why": "c must be inside the interval."
+    },
+    {
+     "t": "1",
+     "why": "f′(1) is −2."
+    }
+   ],
+   "trick": "Equal ends: find a flat point between them."
+  },
+  {
+   "id": "mat-u07-p05",
+   "kind": "practice",
+   "topic": "Mean value theorem",
+   "bookBack": null,
+   "exams": [],
+   "q": "For f(x) = x^2 on [1, 5], which c does the mean value theorem give?",
+   "options": [
+    {
+     "t": "3",
+     "why": "(25 − 1)/4 = 6 = 2c."
+    },
+    {
+     "t": "√5",
+     "why": "This is for 1/x."
+    },
+    {
+     "t": "2.5",
+     "why": "The average of 1 and 5 is 3."
+    },
+    {
+     "t": "6",
+     "why": "This is the slope, not c."
+    }
+   ],
+   "trick": "For x^2, c is the middle point."
+  },
+  {
+   "id": "mat-u07-p06",
+   "kind": "practice",
+   "topic": "L'Hôpital's rule",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the limit of (e^x − 1)/x as x goes to 0?",
+   "options": [
+    {
+     "t": "1",
+     "why": "Differentiate top and bottom: e^0/1."
+    },
+    {
+     "t": "0",
+     "why": "The form is 0/0, so more work is needed."
+    },
+    {
+     "t": "e",
+     "why": "e^0 is 1."
+    },
+    {
+     "t": "It does not exist",
+     "why": "The limit is there."
+    }
+   ],
+   "trick": "0/0: differentiate the top and the bottom."
+  },
+  {
+   "id": "mat-u07-p07",
+   "kind": "practice",
+   "topic": "Maximum",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the largest value of 5 + 4x − x^2?",
+   "options": [
+    {
+     "t": "9",
+     "why": "f′ = 4 − 2x = 0 at x = 2."
+    },
+    {
+     "t": "5",
+     "why": "This is the value at x = 0."
+    },
+    {
+     "t": "2",
+     "why": "This is where the maximum is."
+    },
+    {
+     "t": "8",
+     "why": "This is the value at x = 1."
+    }
+   ],
+   "trick": "Find where. Then find how much."
+  },
+  {
+   "id": "mat-u07-p08",
+   "kind": "practice",
+   "topic": "Concavity",
+   "bookBack": null,
+   "exams": [],
+   "q": "What does f″(x) > 0 on an interval tell you about the curve?",
+   "options": [
+    {
+     "t": "It is concave up",
+     "why": "The slope keeps increasing."
+    },
+    {
+     "t": "It is concave down",
+     "why": "This is for f″ < 0."
+    },
+    {
+     "t": "It is increasing",
+     "why": "This is told by f′, not by f″."
+    },
+    {
+     "t": "It has a point of inflection",
+     "why": "f″ has to change sign for this."
+    }
+   ],
+   "trick": "Plus = smile. Minus = frown."
+  },
+  {
+   "id": "mat-u07-p09",
+   "kind": "practice",
+   "topic": "Asymptote",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the vertical asymptote of y = (x + 1)/(x − 4)?",
+   "options": [
+    {
+     "t": "x = 4",
+     "why": "The bottom is 0 there."
+    },
+    {
+     "t": "x = −1",
+     "why": "The top is 0 there, so the curve cuts the axis."
+    },
+    {
+     "t": "y = 1",
+     "why": "This is the horizontal asymptote."
+    },
+    {
+     "t": "y = 4",
+     "why": "A vertical line has the form x = a number."
+    }
+   ],
+   "trick": "Bottom zero = wall."
+  },
+  {
+   "id": "mat-u07-p10",
+   "kind": "practice",
+   "topic": "Maclaurin series",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the coefficient of x^3 in the Maclaurin series of sin x?",
+   "options": [
+    {
+     "t": "−1/6",
+     "why": "sin x = x − x^3/3! + …"
+    },
+    {
+     "t": "1/6",
+     "why": "The signs go plus, minus, plus."
+    },
+    {
+     "t": "−1/3",
+     "why": "Divide by 3!, which is 6."
+    },
+    {
+     "t": "0",
+     "why": "This is for cos x."
+    }
+   ],
+   "trick": "sin: odd powers, signs change."
+  }
+ ]
+}

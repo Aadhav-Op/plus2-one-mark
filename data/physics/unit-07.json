@@ -1,0 +1,277 @@
+{
+ "unit": 7,
+ "title": "Wave Optics",
+ "bookBackCount": 10,
+ "questions": [
+  {
+   "id": "phy-u07-p01",
+   "kind": "practice",
+   "topic": "Interference",
+   "bookBack": null,
+   "exams": [],
+   "q": "For a dark fringe in Young's experiment, what must the path difference be?",
+   "options": [
+    {
+     "t": "An odd number of half wavelengths",
+     "why": "Crest then meets trough."
+    },
+    {
+     "t": "A whole number of wavelengths",
+     "why": "This gives a bright fringe."
+    },
+    {
+     "t": "Zero",
+     "why": "This gives the central bright fringe."
+    },
+    {
+     "t": "An odd number of quarter wavelengths",
+     "why": "This gives brightness in between."
+    }
+   ],
+   "trick": "Whole = bright. Half = dark."
+  },
+  {
+   "id": "phy-u07-p02",
+   "kind": "practice",
+   "topic": "Fringe width",
+   "bookBack": null,
+   "exams": [],
+   "q": "Young's experiment is done under water instead of air. What happens to the fringe width?",
+   "options": [
+    {
+     "t": "It decreases",
+     "why": "The wavelength becomes λ/n, and fringe width ∝ wavelength."
+    },
+    {
+     "t": "It increases",
+     "why": "The wavelength does not become longer in water."
+    },
+    {
+     "t": "It stays the same",
+     "why": "The slits are the same, but the wavelength is not."
+    },
+    {
+     "t": "The fringes vanish",
+     "why": "The light is still coherent."
+    }
+   ],
+   "trick": "Water shrinks the wave, so it shrinks the fringe."
+  },
+  {
+   "id": "phy-u07-p03",
+   "kind": "practice",
+   "topic": "Fringe width",
+   "bookBack": null,
+   "exams": [],
+   "q": "λ = 600 nm, D = 1 m and d = 1 mm. What is the fringe width?",
+   "options": [
+    {
+     "t": "0.6 mm",
+     "why": "λD/d = 6 × 10^{−7} × 1 ÷ 10^{−3}."
+    },
+    {
+     "t": "6 mm",
+     "why": "The power of ten is wrong."
+    },
+    {
+     "t": "0.3 mm",
+     "why": "This is the distance from a bright to the next dark fringe."
+    },
+    {
+     "t": "1.7 mm",
+     "why": "The fraction is upside down."
+    }
+   ],
+   "trick": "β = λD/d: Lovely Dosa over dish."
+  },
+  {
+   "id": "phy-u07-p04",
+   "kind": "practice",
+   "topic": "Coherent sources",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why can't two separate bulbs give a steady interference pattern?",
+   "options": [
+    {
+     "t": "The phase between them keeps changing",
+     "why": "Coherent sources need a steady phase difference."
+    },
+    {
+     "t": "Their light is too bright",
+     "why": "Brightness is not the reason."
+    },
+    {
+     "t": "Their light has no wavelength",
+     "why": "All light has a wavelength."
+    },
+    {
+     "t": "Their light travels at different speeds",
+     "why": "The speed is the same in air."
+    }
+   ],
+   "trick": "CO-herent = keep the phase COnstant."
+  },
+  {
+   "id": "phy-u07-p05",
+   "kind": "practice",
+   "topic": "Malus' law",
+   "bookBack": null,
+   "exams": [],
+   "q": "Polarised light of intensity I falls on an analyser at 60°. What intensity comes out?",
+   "options": [
+    {
+     "t": "I/4",
+     "why": "I cos^2 60° = I × (½)^2."
+    },
+    {
+     "t": "I/2",
+     "why": "This uses cos and not cos squared."
+    },
+    {
+     "t": "3I/4",
+     "why": "This is for 30°."
+    },
+    {
+     "t": "0",
+     "why": "This is for 90°."
+    }
+   ],
+   "trick": "Malus: cos SQUARED."
+  },
+  {
+   "id": "phy-u07-p06",
+   "kind": "practice",
+   "topic": "Diffraction",
+   "bookBack": null,
+   "exams": [],
+   "q": "In single slit diffraction, the slit is made narrower. What happens to the central bright band?",
+   "options": [
+    {
+     "t": "It becomes wider",
+     "why": "Its angle depends on λ/a."
+    },
+    {
+     "t": "It becomes narrower",
+     "why": "A smaller a gives a larger angle."
+    },
+    {
+     "t": "It does not change",
+     "why": "Its width depends on the slit."
+    },
+    {
+     "t": "It splits into two",
+     "why": "There is always one central band."
+    }
+   ],
+   "trick": "Squeeze the slit, and light spreads."
+  },
+  {
+   "id": "phy-u07-p07",
+   "kind": "practice",
+   "topic": "Brewster's law",
+   "bookBack": null,
+   "exams": [],
+   "q": "The polarising angle for a medium is 60°. What is its refractive index?",
+   "options": [
+    {
+     "t": "1.73",
+     "why": "n = tan 60°."
+    },
+    {
+     "t": "0.87",
+     "why": "This is sin 60°."
+    },
+    {
+     "t": "0.5",
+     "why": "This is cos 60°."
+    },
+    {
+     "t": "1.15",
+     "why": "This is 1/sin 60°, the rule for the critical angle."
+    }
+   ],
+   "trick": "Brewster: n = TAN."
+  },
+  {
+   "id": "phy-u07-p08",
+   "kind": "practice",
+   "topic": "Huygens' principle",
+   "bookBack": null,
+   "exams": [],
+   "q": "According to Huygens, what is every point on a wavefront?",
+   "options": [
+    {
+     "t": "A source of small secondary waves",
+     "why": "Their outer edge gives the next wavefront."
+    },
+    {
+     "t": "A point where light stops",
+     "why": "The wave goes on."
+    },
+    {
+     "t": "A particle with fixed energy",
+     "why": "This is the photon idea."
+    },
+    {
+     "t": "A point of zero intensity",
+     "why": "Light is present all over the wavefront."
+    }
+   ],
+   "trick": "Every point is a new little stone in the pond."
+  },
+  {
+   "id": "phy-u07-p09",
+   "kind": "practice",
+   "topic": "Microscope",
+   "bookBack": null,
+   "exams": [],
+   "q": "A simple microscope has a focal length of 5 cm and forms the image at 25 cm. How much does it magnify?",
+   "options": [
+    {
+     "t": "6 times",
+     "why": "M = 1 + D/f = 1 + 25/5."
+    },
+    {
+     "t": "5 times",
+     "why": "This is for the image at infinity."
+    },
+    {
+     "t": "4 times",
+     "why": "The 1 is added, not taken away."
+    },
+    {
+     "t": "30 times",
+     "why": "This adds 25 and 5."
+    }
+   ],
+   "trick": "Near point: 1 + D/f. Relaxed eye: D/f."
+  },
+  {
+   "id": "phy-u07-p10",
+   "kind": "practice",
+   "topic": "Telescope",
+   "bookBack": null,
+   "exams": [],
+   "q": "An astronomical telescope has f_o = 100 cm and f_e = 5 cm. What is its magnification for distant objects?",
+   "options": [
+    {
+     "t": "20",
+     "why": "M = f_o/f_e."
+    },
+    {
+     "t": "105",
+     "why": "This is the length of the tube in cm."
+    },
+    {
+     "t": "0.05",
+     "why": "The fraction is upside down."
+    },
+    {
+     "t": "500",
+     "why": "This multiplies the two."
+    }
+   ],
+   "trick": "Object ÷ eye: long over short."
+  }
+ ]
+}

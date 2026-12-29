@@ -1,0 +1,277 @@
+{
+ "unit": 6,
+ "title": "Ray Optics",
+ "bookBackCount": 10,
+ "questions": [
+  {
+   "id": "phy-u06-p01",
+   "kind": "practice",
+   "topic": "Mirrors",
+   "bookBack": null,
+   "exams": [],
+   "q": "An object is 30 cm from a concave mirror of focal length 15 cm. Where is the image?",
+   "options": [
+    {
+     "t": "30 cm in front of the mirror",
+     "why": "The object is at 2f, so the image is also at 2f."
+    },
+    {
+     "t": "15 cm in front of the mirror",
+     "why": "This is for an object very far away."
+    },
+    {
+     "t": "30 cm behind the mirror",
+     "why": "This would be for a plane mirror."
+    },
+    {
+     "t": "At infinity",
+     "why": "This is for an object at the focus."
+    }
+   ],
+   "trick": "Object at C, image at C."
+  },
+  {
+   "id": "phy-u06-p02",
+   "kind": "practice",
+   "topic": "Refraction",
+   "bookBack": null,
+   "exams": [],
+   "q": "Light goes from glass (n = 1.5) into water (n = 1.33). Which way does it bend?",
+   "options": [
+    {
+     "t": "Away from the normal",
+     "why": "It goes into a medium with a smaller index."
+    },
+    {
+     "t": "Towards the normal",
+     "why": "This is for going into a larger index."
+    },
+    {
+     "t": "It does not bend at any angle",
+     "why": "It goes straight only along the normal."
+    },
+    {
+     "t": "It always reflects",
+     "why": "This happens only beyond the critical angle."
+    }
+   ],
+   "trick": "FAST: Fast Away, Slow Towards."
+  },
+  {
+   "id": "phy-u06-p03",
+   "kind": "practice",
+   "topic": "Total internal reflection",
+   "bookBack": null,
+   "exams": [],
+   "q": "The critical angle of a glass in air is 30°. What is its refractive index?",
+   "options": [
+    {
+     "t": "2",
+     "why": "n = 1/sin 30°."
+    },
+    {
+     "t": "0.5",
+     "why": "This is sin 30° itself."
+    },
+    {
+     "t": "1.15",
+     "why": "This is 1/sin 60°."
+    },
+    {
+     "t": "1.41",
+     "why": "This is for 45°."
+    }
+   ],
+   "trick": "n = 1/sin(critical angle)."
+  },
+  {
+   "id": "phy-u06-p04",
+   "kind": "practice",
+   "topic": "Lenses in contact",
+   "bookBack": null,
+   "exams": [],
+   "q": "Two thin lenses of +5 D and −3 D are put together. What is the focal length of the pair?",
+   "options": [
+    {
+     "t": "+50 cm",
+     "why": "P = +2 D, and f = 1/P = 0.5 m."
+    },
+    {
+     "t": "+12.5 cm",
+     "why": "This adds 8 D and ignores the sign."
+    },
+    {
+     "t": "−50 cm",
+     "why": "The total power is positive."
+    },
+    {
+     "t": "+200 cm",
+     "why": "f is 1/P in metres, not 100 × P."
+    }
+   ],
+   "trick": "Add the powers with their signs. Then f = 100/P in cm."
+  },
+  {
+   "id": "phy-u06-p05",
+   "kind": "practice",
+   "topic": "Lens maker's formula",
+   "bookBack": null,
+   "exams": [],
+   "q": "A glass lens is put in water. What happens to its focal length?",
+   "options": [
+    {
+     "t": "It increases",
+     "why": "The index of glass compared with water is closer to 1, so it bends light less."
+    },
+    {
+     "t": "It decreases",
+     "why": "This needs a larger difference of index."
+    },
+    {
+     "t": "It stays the same",
+     "why": "It depends on the medium around the lens."
+    },
+    {
+     "t": "It becomes zero",
+     "why": "The lens still works, only more weakly."
+    }
+   ],
+   "trick": "In water a lens gets WEAK, so f gets long."
+  },
+  {
+   "id": "phy-u06-p06",
+   "kind": "practice",
+   "topic": "Prism",
+   "bookBack": null,
+   "exams": [],
+   "q": "At minimum deviation in a prism, what is true about the angles?",
+   "options": [
+    {
+     "t": "Angle of incidence equals angle of emergence",
+     "why": "The ray inside goes evenly through the prism."
+    },
+    {
+     "t": "Angle of incidence is 90°",
+     "why": "This is grazing incidence."
+    },
+    {
+     "t": "Angle of emergence is zero",
+     "why": "The ray does not leave along the normal."
+    },
+    {
+     "t": "The two refraction angles add up to 90°",
+     "why": "They add up to the angle of the prism."
+    }
+   ],
+   "trick": "Minimum = balanced: i = e and r_1 = r_2."
+  },
+  {
+   "id": "phy-u06-p07",
+   "kind": "practice",
+   "topic": "Dispersion",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which colour is bent the most by a prism?",
+   "options": [
+    {
+     "t": "Violet",
+     "why": "Glass has its largest index for violet."
+    },
+    {
+     "t": "Red",
+     "why": "Red is bent the least."
+    },
+    {
+     "t": "Yellow",
+     "why": "Yellow is taken as the middle colour."
+    },
+    {
+     "t": "Green",
+     "why": "It lies between the two ends."
+    }
+   ],
+   "trick": "VIolet = VIolently bent."
+  },
+  {
+   "id": "phy-u06-p08",
+   "kind": "practice",
+   "topic": "Scattering",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why is the sky blue?",
+   "options": [
+    {
+     "t": "Air molecules scatter short wavelengths much more",
+     "why": "Scattering goes as 1/λ^4."
+    },
+    {
+     "t": "Air absorbs all colours except blue",
+     "why": "The light is scattered, not absorbed."
+    },
+    {
+     "t": "Sea water reflects blue light upward",
+     "why": "The sky is blue far from the sea too."
+    },
+    {
+     "t": "Red light does not reach the earth",
+     "why": "We see it at sunrise and sunset."
+    }
+   ],
+   "trick": "Small λ, big scatter: power FOUR."
+  },
+  {
+   "id": "phy-u06-p09",
+   "kind": "practice",
+   "topic": "Magnification",
+   "bookBack": null,
+   "exams": [],
+   "q": "A lens gives a magnification of −2. What does this tell you about the image?",
+   "options": [
+    {
+     "t": "Real, inverted and twice as large",
+     "why": "The minus sign means upside down, and 2 is the size."
+    },
+    {
+     "t": "Virtual, upright and twice as large",
+     "why": "This is +2."
+    },
+    {
+     "t": "Real, inverted and half as large",
+     "why": "This is −½."
+    },
+    {
+     "t": "Virtual, inverted and twice as large",
+     "why": "A virtual image from one lens is upright."
+    }
+   ],
+   "trick": "Minus = upside down = real."
+  },
+  {
+   "id": "phy-u06-p10",
+   "kind": "practice",
+   "topic": "Apparent depth",
+   "bookBack": null,
+   "exams": [],
+   "q": "A pond is 4 m deep. Water has an index of 4/3. How deep does it look from straight above?",
+   "options": [
+    {
+     "t": "3 m",
+     "why": "Seen depth = real depth ÷ n."
+    },
+    {
+     "t": "5.33 m",
+     "why": "This multiplies by n."
+    },
+    {
+     "t": "4 m",
+     "why": "Bending of light makes it look less deep."
+    },
+    {
+     "t": "1.33 m",
+     "why": "This is only the index."
+    }
+   ],
+   "trick": "Looks less deep: DIVIDE by n."
+  }
+ ]
+}

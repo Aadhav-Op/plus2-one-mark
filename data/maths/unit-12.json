@@ -1,0 +1,277 @@
+{
+ "unit": 12,
+ "title": "Discrete Mathematics",
+ "bookBackCount": 20,
+ "questions": [
+  {
+   "id": "mat-u12-p01",
+   "kind": "practice",
+   "topic": "Binary operation",
+   "bookBack": null,
+   "exams": [],
+   "q": "On the set of integers, a * b = a + b − 3. What is the identity element?",
+   "options": [
+    {
+     "t": "3",
+     "why": "a + e − 3 = a."
+    },
+    {
+     "t": "0",
+     "why": "a * 0 gives a − 3."
+    },
+    {
+     "t": "−3",
+     "why": "a * (−3) gives a − 6."
+    },
+    {
+     "t": "1",
+     "why": "a * 1 gives a − 2."
+    }
+   ],
+   "trick": "Solve a * e = a."
+  },
+  {
+   "id": "mat-u12-p02",
+   "kind": "practice",
+   "topic": "Inverse element",
+   "bookBack": null,
+   "exams": [],
+   "q": "On the set of integers, a * b = a + b − 3 has the identity 3. What is the inverse of 5?",
+   "options": [
+    {
+     "t": "1",
+     "why": "5 + b − 3 = 3."
+    },
+    {
+     "t": "−5",
+     "why": "This is for ordinary addition."
+    },
+    {
+     "t": "−2",
+     "why": "Check: 5 − 2 − 3 = 0, which is not the identity."
+    },
+    {
+     "t": "3",
+     "why": "5 * 3 = 5."
+    }
+   ],
+   "trick": "a * inverse = identity, not 0."
+  },
+  {
+   "id": "mat-u12-p03",
+   "kind": "practice",
+   "topic": "Commutative property",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which operation on real numbers is not commutative?",
+   "options": [
+    {
+     "t": "a * b = a − 2b",
+     "why": "1 * 2 = −3 but 2 * 1 = 0."
+    },
+    {
+     "t": "a * b = a + b + ab",
+     "why": "Swapping gives the same."
+    },
+    {
+     "t": "a * b = |a − b|",
+     "why": "Swapping gives the same."
+    },
+    {
+     "t": "a * b = ab/2",
+     "why": "Swapping gives the same."
+    }
+   ],
+   "trick": "Swap and compare."
+  },
+  {
+   "id": "mat-u12-p04",
+   "kind": "practice",
+   "topic": "Modular arithmetic",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is 5 ×_7 6?",
+   "options": [
+    {
+     "t": "2",
+     "why": "30 leaves remainder 2 on dividing by 7."
+    },
+    {
+     "t": "30",
+     "why": "The remainder must be taken."
+    },
+    {
+     "t": "4",
+     "why": "This is the remainder of 5 + 6."
+    },
+    {
+     "t": "1",
+     "why": "5 ×_7 3 gives 1."
+    }
+   ],
+   "trick": "Multiply, then keep the remainder."
+  },
+  {
+   "id": "mat-u12-p05",
+   "kind": "practice",
+   "topic": "Boolean matrices",
+   "bookBack": null,
+   "exams": [],
+   "q": "For Boolean values, what is 1 ∨ 1?",
+   "options": [
+    {
+     "t": "1",
+     "why": "“Or” is 1 when any one is 1."
+    },
+    {
+     "t": "2",
+     "why": "Only 0 and 1 are used."
+    },
+    {
+     "t": "0",
+     "why": "This would need both to be 0."
+    },
+    {
+     "t": "10",
+     "why": "This is binary addition."
+    }
+   ],
+   "trick": "∨ takes the larger one. ∧ takes the smaller one."
+  },
+  {
+   "id": "mat-u12-p06",
+   "kind": "practice",
+   "topic": "Implication",
+   "bookBack": null,
+   "exams": [],
+   "q": "When is p → q false?",
+   "options": [
+    {
+     "t": "Only when p is true and q is false",
+     "why": "The promise was not kept."
+    },
+    {
+     "t": "Only when p is false and q is true",
+     "why": "Then it is true."
+    },
+    {
+     "t": "When both are false",
+     "why": "Then it is true."
+    },
+    {
+     "t": "When both are true",
+     "why": "Then it is true."
+    }
+   ],
+   "trick": "T to F is the only broken promise."
+  },
+  {
+   "id": "mat-u12-p07",
+   "kind": "practice",
+   "topic": "Tautology",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which statement is a tautology?",
+   "options": [
+    {
+     "t": "p ∨ ¬p",
+     "why": "One of them is always true."
+    },
+    {
+     "t": "p ∧ ¬p",
+     "why": "This is always false."
+    },
+    {
+     "t": "p → ¬p",
+     "why": "This is false when p is true."
+    },
+    {
+     "t": "p ∧ q",
+     "why": "This depends on p and q."
+    }
+   ],
+   "trick": "It is raining or it is not: always true."
+  },
+  {
+   "id": "mat-u12-p08",
+   "kind": "practice",
+   "topic": "Contrapositive",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the contrapositive of “If it rains, then the ground is wet”?",
+   "options": [
+    {
+     "t": "If the ground is not wet, then it does not rain",
+     "why": "Turn round and put “not” on both."
+    },
+    {
+     "t": "If the ground is wet, then it rains",
+     "why": "This is the converse."
+    },
+    {
+     "t": "If it does not rain, then the ground is not wet",
+     "why": "This is the inverse."
+    },
+    {
+     "t": "It rains and the ground is not wet",
+     "why": "This is the negation."
+    }
+   ],
+   "trick": "CONTRA = turn round + not. It means the same as the first."
+  },
+  {
+   "id": "mat-u12-p09",
+   "kind": "practice",
+   "topic": "De Morgan's law",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is ¬(p ∧ ¬q) equal to?",
+   "options": [
+    {
+     "t": "¬p ∨ q",
+     "why": "Change ∧ to ∨ and negate each part."
+    },
+    {
+     "t": "¬p ∧ q",
+     "why": "The ∧ must change to ∨."
+    },
+    {
+     "t": "p ∨ ¬q",
+     "why": "The parts were not negated."
+    },
+    {
+     "t": "¬p ∨ ¬q",
+     "why": "¬q becomes q."
+    }
+   ],
+   "trick": "Break the bracket, change the sign. It is the same as p → q."
+  },
+  {
+   "id": "mat-u12-p10",
+   "kind": "practice",
+   "topic": "Exclusive or",
+   "bookBack": null,
+   "exams": [],
+   "q": "When is “p exclusive or q” true?",
+   "options": [
+    {
+     "t": "When exactly one of them is true",
+     "why": "Not both and not none."
+    },
+    {
+     "t": "When both are true",
+     "why": "This is where it differs from the usual “or”."
+    },
+    {
+     "t": "When both are false",
+     "why": "At least one must be true."
+    },
+    {
+     "t": "When at least one is true",
+     "why": "This is the usual “or”."
+    }
+   ],
+   "trick": "eXclusive = one, not both."
+  }
+ ]
+}

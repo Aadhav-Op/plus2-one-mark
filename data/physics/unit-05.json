@@ -1,0 +1,277 @@
+{
+ "unit": 5,
+ "title": "Electromagnetic Waves",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u05-p01",
+   "kind": "practice",
+   "topic": "Displacement current",
+   "bookBack": null,
+   "exams": [],
+   "q": "Who brought in the idea of displacement current?",
+   "options": [
+    {
+     "t": "Maxwell",
+     "why": "He added it so that Ampere's law also works between the plates of a capacitor."
+    },
+    {
+     "t": "Hertz",
+     "why": "He produced electromagnetic waves in the laboratory."
+    },
+    {
+     "t": "Faraday",
+     "why": "He found electromagnetic induction."
+    },
+    {
+     "t": "Ampere",
+     "why": "His law needed this extra part."
+    }
+   ],
+   "trick": "MAXwell added the MAXimum: one more current."
+  },
+  {
+   "id": "phy-u05-p02",
+   "kind": "practice",
+   "topic": "Speed of waves",
+   "bookBack": null,
+   "exams": [],
+   "q": "The electric field in a wave in vacuum has a peak of 60 V m^{−1}. What is the peak of the magnetic field?",
+   "options": [
+    {
+     "t": "2 × 10^{−7} T",
+     "why": "B = E/c = 60 ÷ (3 × 10^8)."
+    },
+    {
+     "t": "1.8 × 10^{10} T",
+     "why": "This multiplies by c."
+    },
+    {
+     "t": "60 T",
+     "why": "E and B are not equal in these units."
+    },
+    {
+     "t": "5 × 10^6 T",
+     "why": "This is c/E, upside down."
+    }
+   ],
+   "trick": "E is big, B is small: B = E/c."
+  },
+  {
+   "id": "phy-u05-p03",
+   "kind": "practice",
+   "topic": "Spectrum order",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which list goes from longer to shorter wavelength?",
+   "options": [
+    {
+     "t": "Radio, microwave, infrared, ultraviolet",
+     "why": "Energy rises in the same order."
+    },
+    {
+     "t": "Ultraviolet, infrared, microwave, radio",
+     "why": "This is the reverse order."
+    },
+    {
+     "t": "Microwave, radio, infrared, ultraviolet",
+     "why": "Radio waves are longer than microwaves."
+    },
+    {
+     "t": "Radio, infrared, microwave, ultraviolet",
+     "why": "Microwaves are longer than infrared."
+    }
+   ],
+   "trick": "Raju's Mother Is Very Unusual, X-tra Good: Radio, Micro, Infra, Visible, UV, X, Gamma."
+  },
+  {
+   "id": "phy-u05-p04",
+   "kind": "practice",
+   "topic": "Uses of waves",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which waves are used in RADAR?",
+   "options": [
+    {
+     "t": "Microwaves",
+     "why": "Their short wavelength lets them travel as a narrow beam."
+    },
+    {
+     "t": "Gamma rays",
+     "why": "These are used to treat cancer."
+    },
+    {
+     "t": "Ultraviolet rays",
+     "why": "These are used to kill germs in water."
+    },
+    {
+     "t": "Infrared rays",
+     "why": "These are used in remote controls."
+    }
+   ],
+   "trick": "RADAR and oven: both MICROwave."
+  },
+  {
+   "id": "phy-u05-p05",
+   "kind": "practice",
+   "topic": "Uses of waves",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which radiation is used to find a crack in a bone?",
+   "options": [
+    {
+     "t": "X-rays",
+     "why": "They pass through flesh but not through bone."
+    },
+    {
+     "t": "Radio waves",
+     "why": "They pass through without making a shadow."
+    },
+    {
+     "t": "Visible light",
+     "why": "It can't pass through flesh."
+    },
+    {
+     "t": "Microwaves",
+     "why": "They heat water in the body."
+    }
+   ],
+   "trick": "X marks the broken spot."
+  },
+  {
+   "id": "phy-u05-p06",
+   "kind": "practice",
+   "topic": "Emission spectrum",
+   "bookBack": null,
+   "exams": [],
+   "q": "What spectrum does light from a hot solid filament give?",
+   "options": [
+    {
+     "t": "Continuous emission spectrum",
+     "why": "All colours are present with no gaps."
+    },
+    {
+     "t": "Line emission spectrum",
+     "why": "This comes from single atoms of a hot gas."
+    },
+    {
+     "t": "Band emission spectrum",
+     "why": "This comes from molecules."
+    },
+    {
+     "t": "Line absorption spectrum",
+     "why": "This needs a cooler gas in the way."
+    }
+   ],
+   "trick": "Solid = continuous. Atom = line. Molecule = band."
+  },
+  {
+   "id": "phy-u05-p07",
+   "kind": "practice",
+   "topic": "Medium",
+   "bookBack": null,
+   "exams": [],
+   "q": "A wave goes from air into glass. Which quantity does not change?",
+   "options": [
+    {
+     "t": "Frequency",
+     "why": "It is fixed by the source."
+    },
+    {
+     "t": "Wavelength",
+     "why": "It becomes shorter in glass."
+    },
+    {
+     "t": "Speed",
+     "why": "It becomes less in glass."
+    },
+    {
+     "t": "Both speed and wavelength",
+     "why": "Both of them change."
+    }
+   ],
+   "trick": "Frequency is FIXED by the source."
+  },
+  {
+   "id": "phy-u05-p08",
+   "kind": "practice",
+   "topic": "Radiation pressure",
+   "bookBack": null,
+   "exams": [],
+   "q": "Light falls straight on a perfect mirror. Compared with a black surface, how large is the push on the mirror?",
+   "options": [
+    {
+     "t": "Twice as large",
+     "why": "The light turns back, so its momentum changes by 2p."
+    },
+    {
+     "t": "The same",
+     "why": "The black surface takes in p, but the mirror also sends p back."
+    },
+    {
+     "t": "Half as large",
+     "why": "The push is more, not less."
+    },
+    {
+     "t": "Zero",
+     "why": "Light has momentum, so it pushes."
+    }
+   ],
+   "trick": "Bounce back = double push."
+  },
+  {
+   "id": "phy-u05-p09",
+   "kind": "practice",
+   "topic": "Hertz experiment",
+   "bookBack": null,
+   "exams": [],
+   "q": "What did Hertz's experiment show?",
+   "options": [
+    {
+     "t": "Electromagnetic waves really exist",
+     "why": "He made and detected them with a spark gap."
+    },
+    {
+     "t": "Light is made of particles",
+     "why": "This came from the photoelectric effect."
+    },
+    {
+     "t": "Electrons have a wave nature",
+     "why": "This came from Davisson and Germer."
+    },
+    {
+     "t": "The earth has a magnetic field",
+     "why": "This was known much before."
+    }
+   ],
+   "trick": "Hertz: waves heard, so the unit of frequency has his name."
+  },
+  {
+   "id": "phy-u05-p10",
+   "kind": "practice",
+   "topic": "Maxwell's equations",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which equation tells us that a changing magnetic field makes an electric field?",
+   "options": [
+    {
+     "t": "Faraday's law",
+     "why": "The induced emf round a loop equals the rate of change of flux."
+    },
+    {
+     "t": "Gauss's law for electricity",
+     "why": "This links flux with charge."
+    },
+    {
+     "t": "Gauss's law for magnetism",
+     "why": "This says single poles do not exist."
+    },
+    {
+     "t": "Ampere–Maxwell law",
+     "why": "This is the other way: a changing electric field makes a magnetic field."
+    }
+   ],
+   "trick": "FARaday: changing B makes E."
+  }
+ ]
+}

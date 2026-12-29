@@ -1,0 +1,277 @@
+{
+ "unit": 8,
+ "title": "Differentials and Partial Derivatives",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "mat-u08-p01",
+   "kind": "practice",
+   "topic": "Differential",
+   "bookBack": null,
+   "exams": [],
+   "q": "y = x^4. What is dy when x = 1 and dx = 0.01?",
+   "options": [
+    {
+     "t": "0.04",
+     "why": "dy = 4x^3 dx."
+    },
+    {
+     "t": "0.01",
+     "why": "The 4x^3 is missing."
+    },
+    {
+     "t": "0.0406",
+     "why": "This is the actual change, not dy."
+    },
+    {
+     "t": "4",
+     "why": "The dx is missing."
+    }
+   ],
+   "trick": "dy = f′(x) dx."
+  },
+  {
+   "id": "mat-u08-p02",
+   "kind": "practice",
+   "topic": "Approximation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Using linear approximation from 25, about what is √26?",
+   "options": [
+    {
+     "t": "5.1",
+     "why": "5 + 1/(2 × 5)."
+    },
+    {
+     "t": "5.2",
+     "why": "The 2 in 2√x is missing."
+    },
+    {
+     "t": "5.01",
+     "why": "The derivative at 25 is 0.1."
+    },
+    {
+     "t": "5.5",
+     "why": "The step was taken too large."
+    }
+   ],
+   "trick": "Known root + small change ÷ (2 × root)."
+  },
+  {
+   "id": "mat-u08-p03",
+   "kind": "practice",
+   "topic": "Percentage error",
+   "bookBack": null,
+   "exams": [],
+   "q": "The radius of a sphere is measured with a 2% error. About what is the error in its volume?",
+   "options": [
+    {
+     "t": "6%",
+     "why": "Volume ∝ r^3, so 3 × 2%."
+    },
+    {
+     "t": "4%",
+     "why": "This is for the surface area."
+    },
+    {
+     "t": "2%",
+     "why": "The power 3 is missing."
+    },
+    {
+     "t": "8%",
+     "why": "The errors multiply by the power, not 2^3."
+    }
+   ],
+   "trick": "Power comes down as a multiplier."
+  },
+  {
+   "id": "mat-u08-p04",
+   "kind": "practice",
+   "topic": "Partial derivative",
+   "bookBack": null,
+   "exams": [],
+   "q": "f(x, y) = x^2y + y^3. What is f_y?",
+   "options": [
+    {
+     "t": "x^2 + 3y^2",
+     "why": "Keep x fixed."
+    },
+    {
+     "t": "2xy",
+     "why": "This is f_x."
+    },
+    {
+     "t": "2xy + 3y^2",
+     "why": "x must be kept fixed."
+    },
+    {
+     "t": "x^2 + y^2",
+     "why": "The 3 is missing."
+    }
+   ],
+   "trick": "The other letter is frozen."
+  },
+  {
+   "id": "mat-u08-p05",
+   "kind": "practice",
+   "topic": "Mixed derivative",
+   "bookBack": null,
+   "exams": [],
+   "q": "u = x^3y^2. What is u_{xy}?",
+   "options": [
+    {
+     "t": "6x^2y",
+     "why": "First 3x^2y^2, then differentiate with y."
+    },
+    {
+     "t": "6xy^2",
+     "why": "This is u_{xx}."
+    },
+    {
+     "t": "2x^3",
+     "why": "This is u_{yy}."
+    },
+    {
+     "t": "3x^2y^2",
+     "why": "This is only u_x."
+    }
+   ],
+   "trick": "One x step, one y step. Any order."
+  },
+  {
+   "id": "mat-u08-p06",
+   "kind": "practice",
+   "topic": "Homogeneous function",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the degree of the homogeneous function (x^3 + y^3)/(x + y)?",
+   "options": [
+    {
+     "t": "2",
+     "why": "Top has degree 3 and bottom has degree 1."
+    },
+    {
+     "t": "3",
+     "why": "The bottom also counts."
+    },
+    {
+     "t": "4",
+     "why": "Subtract the degrees, do not add."
+    },
+    {
+     "t": "1",
+     "why": "This is only the bottom."
+    }
+   ],
+   "trick": "Top degree − bottom degree."
+  },
+  {
+   "id": "mat-u08-p07",
+   "kind": "practice",
+   "topic": "Euler's theorem",
+   "bookBack": null,
+   "exams": [],
+   "q": "u is homogeneous of degree 5 in x and y. What is x u_x + y u_y?",
+   "options": [
+    {
+     "t": "5u",
+     "why": "This is Euler's theorem."
+    },
+    {
+     "t": "u",
+     "why": "This is for degree 1."
+    },
+    {
+     "t": "5",
+     "why": "The function u is missing."
+    },
+    {
+     "t": "20u",
+     "why": "This is n(n − 1)u, for the second derivatives."
+    }
+   ],
+   "trick": "Euler: degree × u."
+  },
+  {
+   "id": "mat-u08-p08",
+   "kind": "practice",
+   "topic": "Chain rule",
+   "bookBack": null,
+   "exams": [],
+   "q": "z = x^2 + y^2, with x = cos t and y = sin t. What is dz/dt?",
+   "options": [
+    {
+     "t": "0",
+     "why": "z is always 1."
+    },
+    {
+     "t": "1",
+     "why": "This is the value of z."
+    },
+    {
+     "t": "2",
+     "why": "The two terms cancel."
+    },
+    {
+     "t": "2 sin 2t",
+     "why": "The two terms have opposite signs."
+    }
+   ],
+   "trick": "Put in first. It may become very simple."
+  },
+  {
+   "id": "mat-u08-p09",
+   "kind": "practice",
+   "topic": "Harmonic function",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which function is harmonic?",
+   "options": [
+    {
+     "t": "x^2 − y^2",
+     "why": "u_{xx} + u_{yy} = 2 − 2."
+    },
+    {
+     "t": "x^2 + y^2",
+     "why": "The sum is 4."
+    },
+    {
+     "t": "x^2y^2",
+     "why": "The sum is 2y^2 + 2x^2."
+    },
+    {
+     "t": "x^3 + y^3",
+     "why": "The sum is 6x + 6y."
+    }
+   ],
+   "trick": "Harmonic: the two second derivatives cancel."
+  },
+  {
+   "id": "mat-u08-p10",
+   "kind": "practice",
+   "topic": "Types of error",
+   "bookBack": null,
+   "exams": [],
+   "q": "A 50 cm rod is measured as 49 cm. What is the relative error?",
+   "options": [
+    {
+     "t": "0.02",
+     "why": "1 ÷ 50."
+    },
+    {
+     "t": "1",
+     "why": "This is the absolute error in cm."
+    },
+    {
+     "t": "2",
+     "why": "This is the percentage."
+    },
+    {
+     "t": "0.0204",
+     "why": "This divides by the measured value."
+    }
+   ],
+   "trick": "Relative: divide by the TRUE value."
+  }
+ ]
+}

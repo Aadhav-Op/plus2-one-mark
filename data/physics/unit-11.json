@@ -1,0 +1,277 @@
+{
+ "unit": 11,
+ "title": "Recent Developments in Physics",
+ "bookBackCount": 10,
+ "questions": [
+  {
+   "id": "phy-u11-p01",
+   "kind": "practice",
+   "topic": "Nanoscience",
+   "bookBack": null,
+   "exams": [],
+   "q": "How many nanometres are there in one micrometre?",
+   "options": [
+    {
+     "t": "1000",
+     "why": "10^{−6} m ÷ 10^{−9} m."
+    },
+    {
+     "t": "100",
+     "why": "One nano is a thousandth of a micro."
+    },
+    {
+     "t": "10^6",
+     "why": "This is the number in one millimetre."
+    },
+    {
+     "t": "10^9",
+     "why": "This is the number in one metre."
+    }
+   ],
+   "trick": "milli, micro, nano: each step is 1000."
+  },
+  {
+   "id": "phy-u11-p02",
+   "kind": "practice",
+   "topic": "Nanoscience",
+   "bookBack": null,
+   "exams": [],
+   "q": "Cutting a large piece of material down to nano size is called what?",
+   "options": [
+    {
+     "t": "Top down approach",
+     "why": "It starts big and ends small."
+    },
+    {
+     "t": "Bottom up approach",
+     "why": "This builds from atoms."
+    },
+    {
+     "t": "Doping",
+     "why": "This adds impurity to a semiconductor."
+    },
+    {
+     "t": "Annealing",
+     "why": "This is slow cooling after heating."
+    }
+   ],
+   "trick": "Start at the top, cut DOWN."
+  },
+  {
+   "id": "phy-u11-p03",
+   "kind": "practice",
+   "topic": "Nature's nano",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why do water drops roll off a lotus leaf and keep it clean?",
+   "options": [
+    {
+     "t": "It has tiny wax-covered bumps on its surface",
+     "why": "Water can't spread, so it rolls off with the dust."
+    },
+    {
+     "t": "It is very hot",
+     "why": "The leaf is not hotter than the air."
+    },
+    {
+     "t": "It has a strong electric charge",
+     "why": "Charge is not the reason."
+    },
+    {
+     "t": "It is perfectly smooth",
+     "why": "The tiny roughness is what does it."
+    }
+   ],
+   "trick": "Lotus: rough at nano size, clean to the eye."
+  },
+  {
+   "id": "phy-u11-p04",
+   "kind": "practice",
+   "topic": "Robotics",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which part of a robot gives it movement?",
+   "options": [
+    {
+     "t": "Actuators",
+     "why": "They change energy into motion, like muscles."
+    },
+    {
+     "t": "Sensors",
+     "why": "These give information about the surroundings."
+    },
+    {
+     "t": "The controller",
+     "why": "This is the brain that gives orders."
+    },
+    {
+     "t": "The power source",
+     "why": "This only supplies the energy."
+    }
+   ],
+   "trick": "ACTuators ACT."
+  },
+  {
+   "id": "phy-u11-p05",
+   "kind": "practice",
+   "topic": "Robotics",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which part of a robot works like our eyes and ears?",
+   "options": [
+    {
+     "t": "Sensors",
+     "why": "They measure light, sound, touch and distance."
+    },
+    {
+     "t": "Actuators",
+     "why": "These work like muscles."
+    },
+    {
+     "t": "End effectors",
+     "why": "These work like hands."
+    },
+    {
+     "t": "Manipulators",
+     "why": "These work like arms."
+    }
+   ],
+   "trick": "SENSors are the SENSes."
+  },
+  {
+   "id": "phy-u11-p06",
+   "kind": "practice",
+   "topic": "Medical imaging",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which method uses a strong magnetic field and radio waves to see inside the body?",
+   "options": [
+    {
+     "t": "MRI",
+     "why": "It picks up signals from hydrogen nuclei in water."
+    },
+    {
+     "t": "CT scan",
+     "why": "This uses X-rays."
+    },
+    {
+     "t": "Ultrasound",
+     "why": "This uses sound waves."
+    },
+    {
+     "t": "PET scan",
+     "why": "This uses positrons."
+    }
+   ],
+   "trick": "M in MRI is for Magnetic."
+  },
+  {
+   "id": "phy-u11-p07",
+   "kind": "practice",
+   "topic": "Particle physics",
+   "bookBack": null,
+   "exams": [],
+   "q": "Protons and neutrons are made of which particles?",
+   "options": [
+    {
+     "t": "Quarks",
+     "why": "A proton has two up and one down quark."
+    },
+    {
+     "t": "Electrons",
+     "why": "These are not found inside protons."
+    },
+    {
+     "t": "Photons",
+     "why": "These are particles of light."
+    },
+    {
+     "t": "Neutrinos",
+     "why": "These come out in beta decay."
+    }
+   ],
+   "trick": "Quarks come in threes."
+  },
+  {
+   "id": "phy-u11-p08",
+   "kind": "practice",
+   "topic": "Cosmology",
+   "bookBack": null,
+   "exams": [],
+   "q": "What are gravitational waves?",
+   "options": [
+    {
+     "t": "Ripples in space-time",
+     "why": "They come from huge moving masses, like two black holes joining."
+    },
+    {
+     "t": "Light waves bent by gravity",
+     "why": "This is gravitational lensing."
+    },
+    {
+     "t": "Sound waves from stars",
+     "why": "Sound can't cross empty space."
+    },
+    {
+     "t": "Tides in the sea",
+     "why": "These are caused by the moon's pull."
+    }
+   ],
+   "trick": "Heavy things shake space itself."
+  },
+  {
+   "id": "phy-u11-p09",
+   "kind": "practice",
+   "topic": "Black holes",
+   "bookBack": null,
+   "exams": [],
+   "q": "Why is a black hole called black?",
+   "options": [
+    {
+     "t": "Not even light can escape from it",
+     "why": "Its gravity is too strong inside the event horizon."
+    },
+    {
+     "t": "It is made of black dust",
+     "why": "It is matter squeezed into a tiny space."
+    },
+    {
+     "t": "It is very cold and so gives no colour",
+     "why": "Cold is not the reason."
+    },
+    {
+     "t": "It is an empty hole in space",
+     "why": "It has a very large mass."
+    }
+   ],
+   "trick": "No light comes out, so we see nothing."
+  },
+  {
+   "id": "phy-u11-p10",
+   "kind": "practice",
+   "topic": "Medical technology",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is precision medicine?",
+   "options": [
+    {
+     "t": "Treatment chosen to fit each patient's genes and life",
+     "why": "People with the same illness may need different care."
+    },
+    {
+     "t": "One medicine that cures every illness",
+     "why": "No such medicine exists."
+    },
+    {
+     "t": "Surgery done only by robots",
+     "why": "This is robotic surgery."
+    },
+    {
+     "t": "Medicine sold in exact weights",
+     "why": "All medicines have exact doses."
+    }
+   ],
+   "trick": "Precision = made for YOU."
+  }
+ ]
+}

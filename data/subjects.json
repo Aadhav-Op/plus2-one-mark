@@ -86,7 +86,9 @@
      "file": "data/chemistry/unit-15.json"
     }
    ],
-   "originals": "data/chemistry/originals.json"
+   "originals": "data/chemistry/originals.json",
+   "exact": 326,
+   "marks": 15
   },
   {
    "id": "computer-science",
@@ -178,11 +180,156 @@
      "title": "Data Visualization Using Pyplot",
      "file": "data/computer-science/unit-16.json"
     }
-   ]
+   ],
+   "originals": "data/computer-science/originals.json",
+   "exact": 156,
+   "marks": 15
+  },
+  {
+   "id": "physics",
+   "title": "Physics",
+   "code": "phy",
+   "unitWord": "Unit",
+   "examDate": "2027-03-23",
+   "format": "science",
+   "count": 110,
+   "exams": "data/physics/exams.json",
+   "units": [
+    {
+     "n": 1,
+     "title": "Electrostatics",
+     "file": "data/physics/unit-01.json"
+    },
+    {
+     "n": 2,
+     "title": "Current Electricity",
+     "file": "data/physics/unit-02.json"
+    },
+    {
+     "n": 3,
+     "title": "Magnetism and Magnetic Effects of Electric Current",
+     "file": "data/physics/unit-03.json"
+    },
+    {
+     "n": 4,
+     "title": "Electromagnetic Induction and Alternating Current",
+     "file": "data/physics/unit-04.json"
+    },
+    {
+     "n": 5,
+     "title": "Electromagnetic Waves",
+     "file": "data/physics/unit-05.json"
+    },
+    {
+     "n": 6,
+     "title": "Ray Optics",
+     "file": "data/physics/unit-06.json"
+    },
+    {
+     "n": 7,
+     "title": "Wave Optics",
+     "file": "data/physics/unit-07.json"
+    },
+    {
+     "n": 8,
+     "title": "Dual Nature of Radiation and Matter",
+     "file": "data/physics/unit-08.json"
+    },
+    {
+     "n": 9,
+     "title": "Atomic and Nuclear Physics",
+     "file": "data/physics/unit-09.json"
+    },
+    {
+     "n": 10,
+     "title": "Electronics and Communication",
+     "file": "data/physics/unit-10.json"
+    },
+    {
+     "n": 11,
+     "title": "Recent Developments in Physics",
+     "file": "data/physics/unit-11.json"
+    }
+   ],
+   "originals": "data/physics/originals.json",
+   "exact": 150,
+   "marks": 15
+  },
+  {
+   "id": "maths",
+   "title": "Maths",
+   "code": "mat",
+   "unitWord": "Chapter",
+   "examDate": "2027-03-29",
+   "format": "science",
+   "count": 120,
+   "exams": "data/maths/exams.json",
+   "units": [
+    {
+     "n": 1,
+     "title": "Applications of Matrices and Determinants",
+     "file": "data/maths/unit-01.json"
+    },
+    {
+     "n": 2,
+     "title": "Complex Numbers",
+     "file": "data/maths/unit-02.json"
+    },
+    {
+     "n": 3,
+     "title": "Theory of Equations",
+     "file": "data/maths/unit-03.json"
+    },
+    {
+     "n": 4,
+     "title": "Inverse Trigonometric Functions",
+     "file": "data/maths/unit-04.json"
+    },
+    {
+     "n": 5,
+     "title": "Two Dimensional Analytical Geometry II",
+     "file": "data/maths/unit-05.json"
+    },
+    {
+     "n": 6,
+     "title": "Applications of Vector Algebra",
+     "file": "data/maths/unit-06.json"
+    },
+    {
+     "n": 7,
+     "title": "Applications of Differential Calculus",
+     "file": "data/maths/unit-07.json"
+    },
+    {
+     "n": 8,
+     "title": "Differentials and Partial Derivatives",
+     "file": "data/maths/unit-08.json"
+    },
+    {
+     "n": 9,
+     "title": "Applications of Integration",
+     "file": "data/maths/unit-09.json"
+    },
+    {
+     "n": 10,
+     "title": "Ordinary Differential Equations",
+     "file": "data/maths/unit-10.json"
+    },
+    {
+     "n": 11,
+     "title": "Probability Distributions",
+     "file": "data/maths/unit-11.json"
+    },
+    {
+     "n": 12,
+     "title": "Discrete Mathematics",
+     "file": "data/maths/unit-12.json"
+    }
+   ],
+   "originals": "data/maths/originals.json",
+   "exact": 250,
+   "marks": 20
   }
  ],
- "coming": [
-  "Physics",
-  "Maths"
- ]
+ "coming": []
 }

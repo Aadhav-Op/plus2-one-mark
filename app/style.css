@@ -81,3 +81,6 @@ a.paper{display:inline-flex;align-items:center;text-decoration:none}
 .steps{padding-left:22px;max-width:62ch}.steps li{margin-bottom:10px}.file{display:inline-flex;align-items:center;position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer}.file:focus-within{outline:3px solid var(--link);outline-offset:2px}
 .turn{margin-top:12px}@media(min-width:700px){.turn{display:none}}
 @media(max-width:600px){.exact .paperbox{margin-inline:-16px;border-radius:0;border-inline:0}}
+.abcd small{font-size:14px;font-weight:400}.pad{padding:14px;margin:0}
+details>summary{cursor:pointer;padding:12px 0;font-weight:600;min-height:44px}details .units{margin-top:4px}
+.unit .btn{min-height:44px;padding:8px 14px}.unit a{white-space:nowrap}

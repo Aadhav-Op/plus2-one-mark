@@ -1,0 +1,277 @@
+{
+ "unit": 3,
+ "title": "Theory of Equations",
+ "bookBackCount": 10,
+ "questions": [
+  {
+   "id": "mat-u03-p01",
+   "kind": "practice",
+   "topic": "Sum of roots",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the sum of the roots of 2x^3 − 8x^2 + 3x − 5 = 0?",
+   "options": [
+    {
+     "t": "4",
+     "why": "−b/a = 8/2."
+    },
+    {
+     "t": "−4",
+     "why": "The sign must change."
+    },
+    {
+     "t": "8",
+     "why": "Divide by the first coefficient."
+    },
+    {
+     "t": "5/2",
+     "why": "This is the product of the roots."
+    }
+   ],
+   "trick": "Sum = −b/a."
+  },
+  {
+   "id": "mat-u03-p02",
+   "kind": "practice",
+   "topic": "Product of roots",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the product of the roots of x^3 + 2x^2 − 5x − 6 = 0?",
+   "options": [
+    {
+     "t": "6",
+     "why": "For a cubic, the product is −d/a."
+    },
+    {
+     "t": "−6",
+     "why": "The sign changes for an odd degree."
+    },
+    {
+     "t": "2",
+     "why": "This is only the second coefficient."
+    },
+    {
+     "t": "−5",
+     "why": "This is the sum of products in pairs."
+    }
+   ],
+   "trick": "Cubic: product = −d/a."
+  },
+  {
+   "id": "mat-u03-p03",
+   "kind": "practice",
+   "topic": "Conjugate roots",
+   "bookBack": null,
+   "exams": [],
+   "q": "A cubic with real coefficients has 2 + 3i as a root. Which number must also be a root?",
+   "options": [
+    {
+     "t": "2 − 3i",
+     "why": "Complex roots come in conjugate pairs."
+    },
+    {
+     "t": "−2 + 3i",
+     "why": "Only the sign of i changes."
+    },
+    {
+     "t": "3 + 2i",
+     "why": "This just swaps the numbers."
+    },
+    {
+     "t": "−2 − 3i",
+     "why": "The real part keeps its sign."
+    }
+   ],
+   "trick": "Complex roots come as twins: ±i."
+  },
+  {
+   "id": "mat-u03-p04",
+   "kind": "practice",
+   "topic": "Surd roots",
+   "bookBack": null,
+   "exams": [],
+   "q": "An equation with rational coefficients has 1 + √5 as a root. Which one must also be a root?",
+   "options": [
+    {
+     "t": "1 − √5",
+     "why": "Surd roots also come in pairs."
+    },
+    {
+     "t": "−1 + √5",
+     "why": "Only the surd part changes sign."
+    },
+    {
+     "t": "√5",
+     "why": "This is not its partner."
+    },
+    {
+     "t": "5",
+     "why": "This is only the number in the root."
+    }
+   ],
+   "trick": "Surds also have twins: ±√."
+  },
+  {
+   "id": "mat-u03-p05",
+   "kind": "practice",
+   "topic": "Descartes' rule",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the largest possible number of positive roots of x^5 − 3x^2 + 4x − 1 = 0?",
+   "options": [
+    {
+     "t": "3",
+     "why": "The signs + − + − change three times."
+    },
+    {
+     "t": "5",
+     "why": "This is the degree."
+    },
+    {
+     "t": "2",
+     "why": "The number of changes is odd here."
+    },
+    {
+     "t": "1",
+     "why": "One is possible, but it is not the largest."
+    }
+   ],
+   "trick": "Count the sign changes. Then it drops by 2."
+  },
+  {
+   "id": "mat-u03-p06",
+   "kind": "practice",
+   "topic": "Descartes' rule",
+   "bookBack": null,
+   "exams": [],
+   "q": "How many negative roots can x^4 + 3x^2 + 5 = 0 have?",
+   "options": [
+    {
+     "t": "None",
+     "why": "With −x every sign is still plus."
+    },
+    {
+     "t": "Two",
+     "why": "There is no change of sign."
+    },
+    {
+     "t": "Four",
+     "why": "All four roots are not real."
+    },
+    {
+     "t": "One",
+     "why": "There is no change of sign."
+    }
+   ],
+   "trick": "Even powers with plus signs are never 0."
+  },
+  {
+   "id": "mat-u03-p07",
+   "kind": "practice",
+   "topic": "Reciprocal equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "If 3 is a root of a reciprocal equation, which one must also be a root?",
+   "options": [
+    {
+     "t": "1/3",
+     "why": "The roots come as x and 1/x."
+    },
+    {
+     "t": "−3",
+     "why": "The sign does not change."
+    },
+    {
+     "t": "9",
+     "why": "Squares are not needed."
+    },
+    {
+     "t": "−1/3",
+     "why": "Only the reciprocal is needed."
+    }
+   ],
+   "trick": "Reciprocal: turn the root upside down."
+  },
+  {
+   "id": "mat-u03-p08",
+   "kind": "practice",
+   "topic": "Forming an equation",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which equation has roots 1, 2 and 3?",
+   "options": [
+    {
+     "t": "x^3 − 6x^2 + 11x − 6 = 0",
+     "why": "Sum 6, pairs 11, product 6, with signs − + −."
+    },
+    {
+     "t": "x^3 + 6x^2 + 11x + 6 = 0",
+     "why": "This has −1, −2 and −3."
+    },
+    {
+     "t": "x^3 − 6x^2 + 6x − 11 = 0",
+     "why": "The last two are swapped."
+    },
+    {
+     "t": "x^3 − 11x^2 + 6x − 6 = 0",
+     "why": "The sum is 6, not 11."
+    }
+   ],
+   "trick": "Signs go: + − + −."
+  },
+  {
+   "id": "mat-u03-p09",
+   "kind": "practice",
+   "topic": "Discriminant",
+   "bookBack": null,
+   "exams": [],
+   "q": "For which k does x^2 + kx + 16 = 0 have equal roots?",
+   "options": [
+    {
+     "t": "k = ±8",
+     "why": "k^2 − 64 = 0."
+    },
+    {
+     "t": "k = ±4",
+     "why": "Then k^2 is only 16."
+    },
+    {
+     "t": "k = 8 only",
+     "why": "−8 also works."
+    },
+    {
+     "t": "k = ±16",
+     "why": "Then k^2 is 256."
+    }
+   ],
+   "trick": "Equal roots: b^2 = 4ac."
+  },
+  {
+   "id": "mat-u03-p10",
+   "kind": "practice",
+   "topic": "Sum of squares of roots",
+   "bookBack": null,
+   "exams": [],
+   "q": "α and β are the roots of x^2 − 5x + 3 = 0. What is α^2 + β^2?",
+   "options": [
+    {
+     "t": "19",
+     "why": "5^2 − 2 × 3."
+    },
+    {
+     "t": "25",
+     "why": "The 2αβ was not taken away."
+    },
+    {
+     "t": "31",
+     "why": "The sign of 2αβ is wrong."
+    },
+    {
+     "t": "22",
+     "why": "Only one αβ was taken away."
+    }
+   ],
+   "trick": "(sum)^2 − 2(product)."
+  }
+ ]
+}

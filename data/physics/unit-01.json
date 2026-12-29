@@ -1,0 +1,277 @@
+{
+ "unit": 1,
+ "title": "Electrostatics",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u01-p01",
+   "kind": "practice",
+   "topic": "Coulomb's law",
+   "bookBack": null,
+   "exams": [],
+   "q": "The distance between two point charges is made three times larger. What happens to the force?",
+   "options": [
+    {
+     "t": "It becomes 1/9 of the first value",
+     "why": "F ∝ 1/r^2, and 3^2 = 9."
+    },
+    {
+     "t": "It becomes 1/3 of the first value",
+     "why": "This would be true for 1/r, which is the rule for potential."
+    },
+    {
+     "t": "It becomes 9 times larger",
+     "why": "Force gets smaller with distance, not larger."
+    },
+    {
+     "t": "It does not change",
+     "why": "The force depends on distance."
+    }
+   ],
+   "trick": "Force: divide by the SQUARE of the change."
+  },
+  {
+   "id": "phy-u01-p02",
+   "kind": "practice",
+   "topic": "Electric flux",
+   "bookBack": null,
+   "exams": [],
+   "q": "A closed surface holds charges of +5 µC, −3 µC and −2 µC. What is the total flux through it?",
+   "options": [
+    {
+     "t": "Zero",
+     "why": "The net charge is 5 − 3 − 2 = 0, and flux = net charge/ε_0."
+    },
+    {
+     "t": "10 µC/ε_0",
+     "why": "This adds the sizes and ignores the signs."
+    },
+    {
+     "t": "5 µC/ε_0",
+     "why": "This counts only the positive charge."
+    },
+    {
+     "t": "It depends on the shape of the surface",
+     "why": "Only the net charge inside matters."
+    }
+   ],
+   "trick": "Gauss counts only what is INSIDE, with signs."
+  },
+  {
+   "id": "phy-u01-p03",
+   "kind": "practice",
+   "topic": "Electric dipole",
+   "bookBack": null,
+   "exams": [],
+   "q": "A dipole is placed along a uniform field, with its moment pointing the same way as the field. What acts on it?",
+   "options": [
+    {
+     "t": "No force and no torque",
+     "why": "The two forces cancel, and sin 0° = 0."
+    },
+    {
+     "t": "A force but no torque",
+     "why": "The forces on +q and −q are equal and opposite."
+    },
+    {
+     "t": "A torque but no force",
+     "why": "Torque = pE sin θ, and θ is 0 here."
+    },
+    {
+     "t": "The largest torque",
+     "why": "That needs θ = 90°."
+    }
+   ],
+   "trick": "Along the field = calm. Across the field = most twist."
+  },
+  {
+   "id": "phy-u01-p04",
+   "kind": "practice",
+   "topic": "Potential energy",
+   "bookBack": null,
+   "exams": [],
+   "q": "A charge of 2 µC is moved between two points on the same equipotential surface, 10 cm apart. How much work is done?",
+   "options": [
+    {
+     "t": "Zero",
+     "why": "W = q × (difference in potential), and the difference is 0."
+    },
+    {
+     "t": "0.2 µJ",
+     "why": "Distance is not used here."
+    },
+    {
+     "t": "20 µJ",
+     "why": "This multiplies charge by distance."
+    },
+    {
+     "t": "It depends on the path",
+     "why": "The electric force is conservative, so the path does not matter."
+    }
+   ],
+   "trick": "EQUI-potential: equal V, so no work."
+  },
+  {
+   "id": "phy-u01-p05",
+   "kind": "practice",
+   "topic": "Capacitors",
+   "bookBack": null,
+   "exams": [],
+   "q": "Three 6 µF capacitors are joined in series. What is the total capacitance?",
+   "options": [
+    {
+     "t": "2 µF",
+     "why": "1/C = 3/6, so C = 2 µF."
+    },
+    {
+     "t": "18 µF",
+     "why": "This is the parallel value."
+    },
+    {
+     "t": "6 µF",
+     "why": "This is one of them alone."
+    },
+    {
+     "t": "0.5 µF",
+     "why": "This is 1/C. Turn it over."
+    }
+   ],
+   "trick": "Equal ones in series: C ÷ n. In parallel: C × n."
+  },
+  {
+   "id": "phy-u01-p06",
+   "kind": "practice",
+   "topic": "Energy in a capacitor",
+   "bookBack": null,
+   "exams": [],
+   "q": "A 10 µF capacitor is charged to 200 V. How much energy does it store?",
+   "options": [
+    {
+     "t": "0.2 J",
+     "why": "½CV^2 = ½ × 10^{−5} × 40000."
+    },
+    {
+     "t": "0.4 J",
+     "why": "The ½ is missing."
+    },
+    {
+     "t": "2 × 10^{−3} J",
+     "why": "This is the charge CV in coulomb."
+    },
+    {
+     "t": "20 J",
+     "why": "The power of ten is wrong."
+    }
+   ],
+   "trick": "Energy = half C V squared."
+  },
+  {
+   "id": "phy-u01-p07",
+   "kind": "practice",
+   "topic": "Dielectrics",
+   "bookBack": null,
+   "exams": [],
+   "q": "A capacitor stays connected to a battery while a dielectric of ε_r = 4 fills the gap. What happens to the charge on it?",
+   "options": [
+    {
+     "t": "It becomes 4 times",
+     "why": "V is fixed by the battery, C is 4 times, and Q = CV."
+    },
+    {
+     "t": "It stays the same",
+     "why": "This happens when the battery is taken away first."
+    },
+    {
+     "t": "It becomes one quarter",
+     "why": "C goes up, not down."
+    },
+    {
+     "t": "It becomes 16 times",
+     "why": "C appears only once in Q = CV."
+    }
+   ],
+   "trick": "Battery ON: V is fixed. Battery OFF: Q is fixed."
+  },
+  {
+   "id": "phy-u01-p08",
+   "kind": "practice",
+   "topic": "Van de Graaff generator",
+   "bookBack": null,
+   "exams": [],
+   "q": "On which idea does a Van de Graaff generator mainly depend?",
+   "options": [
+    {
+     "t": "Action of points and electrostatic induction",
+     "why": "Charge is sprayed from sharp points and moves to the outside of the sphere."
+    },
+    {
+     "t": "Electromagnetic induction",
+     "why": "This is used in dynamos and transformers."
+    },
+    {
+     "t": "The photoelectric effect",
+     "why": "This needs light."
+    },
+    {
+     "t": "Heating by a current",
+     "why": "This is Joule heating."
+    }
+   ],
+   "trick": "VAN carries charge from POINTS to the outside."
+  },
+  {
+   "id": "phy-u01-p09",
+   "kind": "practice",
+   "topic": "Conductors",
+   "bookBack": null,
+   "exams": [],
+   "q": "Where does extra charge stay on a hollow metal sphere?",
+   "options": [
+    {
+     "t": "Only on the outer surface",
+     "why": "Like charges move as far apart as they can, and the field inside is zero."
+    },
+    {
+     "t": "Only on the inner surface",
+     "why": "The field inside the metal would then not be zero."
+    },
+    {
+     "t": "Spread through the metal",
+     "why": "Free charges move until none is left inside."
+    },
+    {
+     "t": "At the centre",
+     "why": "There is no metal there."
+    }
+   ],
+   "trick": "Charges run OUT."
+  },
+  {
+   "id": "phy-u01-p10",
+   "kind": "practice",
+   "topic": "Electric field and potential",
+   "bookBack": null,
+   "exams": [],
+   "q": "In a region, the potential is the same at every point. What is the electric field there?",
+   "options": [
+    {
+     "t": "Zero",
+     "why": "E = −dV/dx, and V does not change."
+    },
+    {
+     "t": "Constant but not zero",
+     "why": "A steady field needs V to change evenly."
+    },
+    {
+     "t": "Very large",
+     "why": "This needs a sharp change in V."
+    },
+    {
+     "t": "Equal to V",
+     "why": "E and V have different units."
+    }
+   ],
+   "trick": "E is the SLOPE of V. Flat V, no E."
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "unit": 3,
+ "title": "Magnetism and Magnetic Effects of Electric Current",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u03-p01",
+   "kind": "practice",
+   "topic": "Lorentz force",
+   "bookBack": null,
+   "exams": [],
+   "q": "A proton moves parallel to a magnetic field. What force does it feel from the field?",
+   "options": [
+    {
+     "t": "Zero",
+     "why": "F = qvB sin θ, and θ = 0°."
+    },
+    {
+     "t": "qvB",
+     "why": "This is for a proton moving at right angles."
+    },
+    {
+     "t": "qvB/2",
+     "why": "This is for 30°."
+    },
+    {
+     "t": "It depends on its mass",
+     "why": "Mass is not in the formula for force."
+    }
+   ],
+   "trick": "Along B: no force. Across B: full force."
+  },
+  {
+   "id": "phy-u03-p02",
+   "kind": "practice",
+   "topic": "Circular motion in a field",
+   "bookBack": null,
+   "exams": [],
+   "q": "A charged particle moves in a circle in a uniform magnetic field. Its speed is doubled. What happens to the time for one turn?",
+   "options": [
+    {
+     "t": "It does not change",
+     "why": "T = 2πm/qB, with no speed in it."
+    },
+    {
+     "t": "It is doubled",
+     "why": "The radius doubles, but so does the speed."
+    },
+    {
+     "t": "It is halved",
+     "why": "This forgets that the circle is larger."
+    },
+    {
+     "t": "It becomes 4 times",
+     "why": "Nothing here goes as a square."
+    }
+   ],
+   "trick": "Faster means a bigger circle in the SAME time."
+  },
+  {
+   "id": "phy-u03-p03",
+   "kind": "practice",
+   "topic": "Straight conductor",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the magnetic field 2 cm from a long wire carrying 5 A? (µ_0 = 4π × 10^{−7})",
+   "options": [
+    {
+     "t": "5 × 10^{−5} T",
+     "why": "B = µ_0I/2πr = 2 × 10^{−7} × 5 ÷ 0.02."
+    },
+    {
+     "t": "5 × 10^{−7} T",
+     "why": "The distance was not changed to metres."
+    },
+    {
+     "t": "1.57 × 10^{−4} T",
+     "why": "This uses the formula for the centre of a loop."
+    },
+    {
+     "t": "2.5 × 10^{−5} T",
+     "why": "This is the field at 4 cm."
+    }
+   ],
+   "trick": "B = 2 × 10^{−7} × I/r."
+  },
+  {
+   "id": "phy-u03-p04",
+   "kind": "practice",
+   "topic": "Force between wires",
+   "bookBack": null,
+   "exams": [],
+   "q": "Two parallel wires carry currents in the same direction. What do they do?",
+   "options": [
+    {
+     "t": "They attract each other",
+     "why": "Each wire lies in the field of the other, and the force is inward."
+    },
+    {
+     "t": "They repel each other",
+     "why": "This happens when the currents are opposite."
+    },
+    {
+     "t": "They feel no force",
+     "why": "Any current in a field across it feels a force."
+    },
+    {
+     "t": "They turn to be at right angles",
+     "why": "Parallel wires feel a push or a pull, not a twist."
+    }
+   ],
+   "trick": "Same direction: friends. Opposite direction: enemies."
+  },
+  {
+   "id": "phy-u03-p05",
+   "kind": "practice",
+   "topic": "Solenoid",
+   "bookBack": null,
+   "exams": [],
+   "q": "A solenoid has 500 turns in 0.5 m and carries 2 A. What is the field inside?",
+   "options": [
+    {
+     "t": "2.5 × 10^{−3} T",
+     "why": "B = µ_0nI, with n = 1000 turns per metre."
+    },
+    {
+     "t": "1.26 × 10^{−3} T",
+     "why": "This uses 500 as the turns per metre."
+    },
+    {
+     "t": "6.3 × 10^{−4} T",
+     "why": "This has both the turns and the current too small."
+    },
+    {
+     "t": "5.0 × 10^{−3} T",
+     "why": "This doubles the right answer."
+    }
+   ],
+   "trick": "First find turns per METRE."
+  },
+  {
+   "id": "phy-u03-p06",
+   "kind": "practice",
+   "topic": "Galvanometer",
+   "bookBack": null,
+   "exams": [],
+   "q": "How is a galvanometer changed into an ammeter?",
+   "options": [
+    {
+     "t": "By a low resistance in parallel",
+     "why": "Most of the current goes through the shunt."
+    },
+    {
+     "t": "By a high resistance in series",
+     "why": "This makes a voltmeter."
+    },
+    {
+     "t": "By a low resistance in series",
+     "why": "The whole current would still pass through the coil."
+    },
+    {
+     "t": "By a high resistance in parallel",
+     "why": "Very little current would leave the coil."
+    }
+   ],
+   "trick": "Ammeter: A shunt, Across. Voltmeter: Very high, in series."
+  },
+  {
+   "id": "phy-u03-p07",
+   "kind": "practice",
+   "topic": "Magnetic materials",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which kind of material has a small negative susceptibility?",
+   "options": [
+    {
+     "t": "Diamagnetic",
+     "why": "It is weakly pushed away from a magnet."
+    },
+    {
+     "t": "Paramagnetic",
+     "why": "Its value is small but positive."
+    },
+    {
+     "t": "Ferromagnetic",
+     "why": "Its value is positive and very large."
+    },
+    {
+     "t": "Permanent magnets",
+     "why": "These are ferromagnetic."
+    }
+   ],
+   "trick": "DIA = Dislikes the magnet, so it is minus."
+  },
+  {
+   "id": "phy-u03-p08",
+   "kind": "practice",
+   "topic": "Curie temperature",
+   "bookBack": null,
+   "exams": [],
+   "q": "What happens to iron above its Curie temperature?",
+   "options": [
+    {
+     "t": "It becomes paramagnetic",
+     "why": "Heat breaks up the order of the domains."
+    },
+    {
+     "t": "It becomes diamagnetic",
+     "why": "Its atoms still have magnetic moments."
+    },
+    {
+     "t": "It becomes a stronger magnet",
+     "why": "Heat reduces the order."
+    },
+    {
+     "t": "Nothing changes",
+     "why": "Its magnetic behaviour changes clearly."
+    }
+   ],
+   "trick": "Too hot, FERRO turns PARA."
+  },
+  {
+   "id": "phy-u03-p09",
+   "kind": "practice",
+   "topic": "Hysteresis",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which material is best for the core of a transformer?",
+   "options": [
+    {
+     "t": "One with a thin hysteresis loop, like soft iron",
+     "why": "Less area means less energy lost in each cycle."
+    },
+    {
+     "t": "One with a wide hysteresis loop, like steel",
+     "why": "This suits permanent magnets."
+    },
+    {
+     "t": "One with no magnetism, like copper",
+     "why": "The flux would not be guided."
+    },
+    {
+     "t": "One with high retentivity and high coercivity",
+     "why": "These are for permanent magnets."
+    }
+   ],
+   "trick": "Area of the loop = energy lost."
+  },
+  {
+   "id": "phy-u03-p10",
+   "kind": "practice",
+   "topic": "Magnetic flux",
+   "bookBack": null,
+   "exams": [],
+   "q": "A 0.02 m^2 coil sits in a 0.5 T field. The normal to the coil makes 60° with the field. What is the flux?",
+   "options": [
+    {
+     "t": "5 × 10^{−3} Wb",
+     "why": "BA cos θ = 0.5 × 0.02 × ½."
+    },
+    {
+     "t": "1 × 10^{−2} Wb",
+     "why": "This is for 0°."
+    },
+    {
+     "t": "8.7 × 10^{−3} Wb",
+     "why": "This uses sin 60°."
+    },
+    {
+     "t": "0.25 Wb",
+     "why": "The area is missing."
+    }
+   ],
+   "trick": "Angle with the NORMAL: use cos."
+  }
+ ]
+}

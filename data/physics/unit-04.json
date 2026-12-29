@@ -1,0 +1,277 @@
+{
+ "unit": 4,
+ "title": "Electromagnetic Induction and Alternating Current",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u04-p01",
+   "kind": "practice",
+   "topic": "Lenz's law",
+   "bookBack": null,
+   "exams": [],
+   "q": "Lenz's law follows from which conservation law?",
+   "options": [
+    {
+     "t": "Conservation of energy",
+     "why": "The induced current opposes the change, so work must be done to make it."
+    },
+    {
+     "t": "Conservation of charge",
+     "why": "This is behind the current rule at a junction."
+    },
+    {
+     "t": "Conservation of momentum",
+     "why": "This is for collisions."
+    },
+    {
+     "t": "Conservation of mass",
+     "why": "This is for chemical changes."
+    }
+   ],
+   "trick": "Lenz fights the change. You pay with ENERGY."
+  },
+  {
+   "id": "phy-u04-p02",
+   "kind": "practice",
+   "topic": "Motional emf",
+   "bookBack": null,
+   "exams": [],
+   "q": "A 0.5 m rod moves at 4 m s^{−1} across a 0.2 T field. All three are at right angles. What emf appears?",
+   "options": [
+    {
+     "t": "0.4 V",
+     "why": "Blv = 0.2 × 0.5 × 4."
+    },
+    {
+     "t": "1.6 V",
+     "why": "Here the length was divided instead of multiplied."
+    },
+    {
+     "t": "0.1 V",
+     "why": "The speed is left out."
+    },
+    {
+     "t": "40 V",
+     "why": "The decimal point is wrong."
+    }
+   ],
+   "trick": "B l v: just multiply."
+  },
+  {
+   "id": "phy-u04-p03",
+   "kind": "practice",
+   "topic": "Self-inductance",
+   "bookBack": null,
+   "exams": [],
+   "q": "The number of turns of a long solenoid is doubled. Its length and area stay the same. What happens to its self-inductance?",
+   "options": [
+    {
+     "t": "It becomes 4 times",
+     "why": "L = µ_0n^2Al, and n is doubled."
+    },
+    {
+     "t": "It is doubled",
+     "why": "The turns count twice: once for the field and once for the flux linkage."
+    },
+    {
+     "t": "It is halved",
+     "why": "More turns give more inductance."
+    },
+    {
+     "t": "It does not change",
+     "why": "L depends on the turns."
+    }
+   ],
+   "trick": "L goes as TURNS squared."
+  },
+  {
+   "id": "phy-u04-p04",
+   "kind": "practice",
+   "topic": "Energy in an inductor",
+   "bookBack": null,
+   "exams": [],
+   "q": "How much energy is stored in a 2 H inductor carrying 3 A?",
+   "options": [
+    {
+     "t": "9 J",
+     "why": "½LI^2 = ½ × 2 × 9."
+    },
+    {
+     "t": "18 J",
+     "why": "The ½ is missing."
+    },
+    {
+     "t": "6 J",
+     "why": "This is LI, the flux linkage."
+    },
+    {
+     "t": "3 J",
+     "why": "The current was not squared."
+    }
+   ],
+   "trick": "½LI^2 looks like ½mv^2."
+  },
+  {
+   "id": "phy-u04-p05",
+   "kind": "practice",
+   "topic": "AC values",
+   "bookBack": null,
+   "exams": [],
+   "q": "The peak value of an alternating voltage is 325 V. What is its rms value?",
+   "options": [
+    {
+     "t": "About 230 V",
+     "why": "325 ÷ √2."
+    },
+    {
+     "t": "About 460 V",
+     "why": "This multiplies by √2."
+    },
+    {
+     "t": "About 163 V",
+     "why": "This divides by 2."
+    },
+    {
+     "t": "About 207 V",
+     "why": "This is the average over half a cycle, 0.637 × 325."
+    }
+   ],
+   "trick": "rms = peak × 0.707."
+  },
+  {
+   "id": "phy-u04-p06",
+   "kind": "practice",
+   "topic": "Reactance",
+   "bookBack": null,
+   "exams": [],
+   "q": "The frequency of the supply is doubled. What happens to the reactance of a capacitor?",
+   "options": [
+    {
+     "t": "It is halved",
+     "why": "X_C = 1/(2πfC)."
+    },
+    {
+     "t": "It is doubled",
+     "why": "This is true for an inductor."
+    },
+    {
+     "t": "It becomes 4 times",
+     "why": "f appears only once."
+    },
+    {
+     "t": "It stays the same",
+     "why": "This is true for a resistor."
+    }
+   ],
+   "trick": "Capacitors like high frequency. Inductors do not."
+  },
+  {
+   "id": "phy-u04-p07",
+   "kind": "practice",
+   "topic": "Phase",
+   "bookBack": null,
+   "exams": [],
+   "q": "In a circuit with only an inductor, how are current and voltage related?",
+   "options": [
+    {
+     "t": "Current is behind voltage by 90°",
+     "why": "The inductor opposes the change in current."
+    },
+    {
+     "t": "Current is ahead of voltage by 90°",
+     "why": "This is for a capacitor."
+    },
+    {
+     "t": "They are in step",
+     "why": "This is for a resistor."
+    },
+    {
+     "t": "They are opposite, 180° apart",
+     "why": "This does not happen for a single element."
+    }
+   ],
+   "trick": "CIVIL: in C, I before V. V before I in L."
+  },
+  {
+   "id": "phy-u04-p08",
+   "kind": "practice",
+   "topic": "Resonance",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is true at resonance in a series RLC circuit?",
+   "options": [
+    {
+     "t": "Impedance is smallest and current is largest",
+     "why": "X_L = X_C, so Z = R."
+    },
+    {
+     "t": "Impedance is largest and current is smallest",
+     "why": "This is for a parallel circuit."
+    },
+    {
+     "t": "The current is zero",
+     "why": "The current is V/R."
+    },
+    {
+     "t": "The voltage across L is zero",
+     "why": "V_L and V_C are equal and opposite, but not zero."
+    }
+   ],
+   "trick": "At resonance only R is left."
+  },
+  {
+   "id": "phy-u04-p09",
+   "kind": "practice",
+   "topic": "Transformer",
+   "bookBack": null,
+   "exams": [],
+   "q": "What does a step-up transformer do?",
+   "options": [
+    {
+     "t": "It raises the voltage and lowers the current",
+     "why": "Power in is nearly equal to power out."
+    },
+    {
+     "t": "It raises both voltage and current",
+     "why": "This would make energy from nothing."
+    },
+    {
+     "t": "It raises the current and lowers the voltage",
+     "why": "This is a step-down transformer."
+    },
+    {
+     "t": "It raises a steady DC voltage",
+     "why": "A steady current gives no change of flux."
+    }
+   ],
+   "trick": "V up, I down."
+  },
+  {
+   "id": "phy-u04-p10",
+   "kind": "practice",
+   "topic": "Wattless current",
+   "bookBack": null,
+   "exams": [],
+   "q": "In which circuit is the average power zero?",
+   "options": [
+    {
+     "t": "One with only a capacitor",
+     "why": "Phase is 90°, and cos 90° = 0."
+    },
+    {
+     "t": "One with only a resistor",
+     "why": "Phase is 0, so power is the largest."
+    },
+    {
+     "t": "A series RLC circuit at resonance",
+     "why": "Here cos φ = 1."
+    },
+    {
+     "t": "One with a resistor and an inductor",
+     "why": "The resistor uses power."
+    }
+   ],
+   "trick": "Only R eats power."
+  }
+ ]
+}

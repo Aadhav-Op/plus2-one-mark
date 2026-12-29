@@ -1,0 +1,277 @@
+{
+ "unit": 9,
+ "title": "Atomic and Nuclear Physics",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u09-p01",
+   "kind": "practice",
+   "topic": "Bohr atom",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the energy of the electron in the second orbit of hydrogen?",
+   "options": [
+    {
+     "t": "−3.4 eV",
+     "why": "E = −13.6/n^2 = −13.6 ÷ 4."
+    },
+    {
+     "t": "−13.6 eV",
+     "why": "This is the first orbit."
+    },
+    {
+     "t": "−6.8 eV",
+     "why": "This divides by 2 instead of 4."
+    },
+    {
+     "t": "−1.51 eV",
+     "why": "This is the third orbit."
+    }
+   ],
+   "trick": "13.6, 3.4, 1.51: divide by n^2."
+  },
+  {
+   "id": "phy-u09-p02",
+   "kind": "practice",
+   "topic": "Spectral series",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which series of hydrogen lies in the visible region?",
+   "options": [
+    {
+     "t": "Balmer",
+     "why": "The electron falls to n = 2."
+    },
+    {
+     "t": "Lyman",
+     "why": "It falls to n = 1, in the ultraviolet."
+    },
+    {
+     "t": "Paschen",
+     "why": "It falls to n = 3, in the infrared."
+    },
+    {
+     "t": "Pfund",
+     "why": "It falls to n = 5, in the infrared."
+    }
+   ],
+   "trick": "Little Boys Play Better Football: Lyman, Balmer, Paschen, Brackett, Pfund."
+  },
+  {
+   "id": "phy-u09-p03",
+   "kind": "practice",
+   "topic": "Spectral lines",
+   "bookBack": null,
+   "exams": [],
+   "q": "Electrons in many hydrogen atoms fall from n = 4. How many different lines can appear?",
+   "options": [
+    {
+     "t": "6",
+     "why": "n(n − 1)/2 = 4 × 3 ÷ 2."
+    },
+    {
+     "t": "4",
+     "why": "This is just the level number."
+    },
+    {
+     "t": "3",
+     "why": "This counts only the lines that start from n = 4."
+    },
+    {
+     "t": "12",
+     "why": "The division by 2 is missing."
+    }
+   ],
+   "trick": "Like handshakes: n(n − 1)/2."
+  },
+  {
+   "id": "phy-u09-p04",
+   "kind": "practice",
+   "topic": "Radioactive decay",
+   "bookBack": null,
+   "exams": [],
+   "q": "A sample has a half life of 5 days. What part is left after 20 days?",
+   "options": [
+    {
+     "t": "1/16",
+     "why": "20 ÷ 5 = 4 half lives, and (½)^4 = 1/16."
+    },
+    {
+     "t": "1/4",
+     "why": "This is after 10 days."
+    },
+    {
+     "t": "1/8",
+     "why": "This is after 15 days."
+    },
+    {
+     "t": "15/16",
+     "why": "This is the part that has decayed."
+    }
+   ],
+   "trick": "Count the half lives, then halve that many times."
+  },
+  {
+   "id": "phy-u09-p05",
+   "kind": "practice",
+   "topic": "Half life",
+   "bookBack": null,
+   "exams": [],
+   "q": "How is half life linked to the decay constant λ?",
+   "options": [
+    {
+     "t": "T_{1/2} = 0.693/λ",
+     "why": "It comes from e^{−λT} = ½."
+    },
+    {
+     "t": "T_{1/2} = 1/λ",
+     "why": "This is the mean life."
+    },
+    {
+     "t": "T_{1/2} = λ/0.693",
+     "why": "The fraction is upside down."
+    },
+    {
+     "t": "T_{1/2} = 0.693λ",
+     "why": "A larger λ means a shorter half life."
+    }
+   ],
+   "trick": "Half life is 0.693 of the mean life."
+  },
+  {
+   "id": "phy-u09-p06",
+   "kind": "practice",
+   "topic": "Decay rules",
+   "bookBack": null,
+   "exams": [],
+   "q": "A nucleus sends out one beta particle (electron). What happens to its atomic number Z and mass number A?",
+   "options": [
+    {
+     "t": "Z rises by 1 and A stays the same",
+     "why": "A neutron changes into a proton."
+    },
+    {
+     "t": "Z falls by 1 and A stays the same",
+     "why": "This is for a positron."
+    },
+    {
+     "t": "Z falls by 2 and A falls by 4",
+     "why": "This is for an alpha particle."
+    },
+    {
+     "t": "Z and A stay the same",
+     "why": "This is for a gamma ray."
+    }
+   ],
+   "trick": "Alpha: −2, −4. Beta minus: +1, 0. Gamma: 0, 0."
+  },
+  {
+   "id": "phy-u09-p07",
+   "kind": "practice",
+   "topic": "Isotopes",
+   "bookBack": null,
+   "exams": [],
+   "q": "What do isotopes of an element have in common?",
+   "options": [
+    {
+     "t": "The same number of protons",
+     "why": "So they have the same chemistry."
+    },
+    {
+     "t": "The same number of neutrons",
+     "why": "These are isotones."
+    },
+    {
+     "t": "The same mass number",
+     "why": "These are isobars."
+    },
+    {
+     "t": "The same mass",
+     "why": "They differ in mass."
+    }
+   ],
+   "trick": "isotoPes: same P. isotoNes: same N. isobArs: same A."
+  },
+  {
+   "id": "phy-u09-p08",
+   "kind": "practice",
+   "topic": "Nuclear reactions",
+   "bookBack": null,
+   "exams": [],
+   "q": "What does a moderator do in a nuclear reactor?",
+   "options": [
+    {
+     "t": "It slows down fast neutrons",
+     "why": "Slow neutrons split uranium-235 more easily."
+    },
+    {
+     "t": "It absorbs extra neutrons",
+     "why": "This is done by control rods."
+    },
+    {
+     "t": "It carries heat away",
+     "why": "This is done by the coolant."
+    },
+    {
+     "t": "It stops radiation getting out",
+     "why": "This is done by shielding."
+    }
+   ],
+   "trick": "Moderate = slow down. Control rods = eat neutrons."
+  },
+  {
+   "id": "phy-u09-p09",
+   "kind": "practice",
+   "topic": "Nuclear density",
+   "bookBack": null,
+   "exams": [],
+   "q": "Two nuclei have mass numbers 27 and 216. How do their densities compare?",
+   "options": [
+    {
+     "t": "They are nearly the same",
+     "why": "Volume ∝ A, so mass ÷ volume does not depend on A."
+    },
+    {
+     "t": "The bigger one is 8 times denser",
+     "why": "Its mass is 8 times, but so is its volume."
+    },
+    {
+     "t": "The bigger one is 2 times denser",
+     "why": "2 is the ratio of the radii."
+    },
+    {
+     "t": "The smaller one is 8 times denser",
+     "why": "Density does not depend on size."
+    }
+   ],
+   "trick": "All nuclei are equally packed."
+  },
+  {
+   "id": "phy-u09-p10",
+   "kind": "practice",
+   "topic": "Binding energy",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which nucleus is near the top of the graph of binding energy per nucleon?",
+   "options": [
+    {
+     "t": "Iron-56",
+     "why": "About 8.8 MeV per nucleon, so it is very stable."
+    },
+    {
+     "t": "Hydrogen-2",
+     "why": "It has only about 1.1 MeV."
+    },
+    {
+     "t": "Uranium-238",
+     "why": "It has about 7.6 MeV, so it can split."
+    },
+    {
+     "t": "Helium-3",
+     "why": "It has much less than iron."
+    }
+   ],
+   "trick": "IRON is the strong one."
+  }
+ ]
+}

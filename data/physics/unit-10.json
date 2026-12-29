@@ -1,0 +1,277 @@
+{
+ "unit": 10,
+ "title": "Electronics and Communication",
+ "bookBackCount": 15,
+ "questions": [
+  {
+   "id": "phy-u10-p01",
+   "kind": "practice",
+   "topic": "Semiconductors",
+   "bookBack": null,
+   "exams": [],
+   "q": "A silicon crystal is doped with boron. What does it become?",
+   "options": [
+    {
+     "t": "A p-type semiconductor",
+     "why": "Boron has 3 outer electrons, so each atom leaves a hole."
+    },
+    {
+     "t": "An n-type semiconductor",
+     "why": "This needs 5 outer electrons, like phosphorus."
+    },
+    {
+     "t": "A pure semiconductor",
+     "why": "Doping makes it impure."
+    },
+    {
+     "t": "An insulator",
+     "why": "Doping makes it conduct better."
+    }
+   ],
+   "trick": "3 = P-type (Poor in electrons). 5 = N-type."
+  },
+  {
+   "id": "phy-u10-p02",
+   "kind": "practice",
+   "topic": "Energy gap",
+   "bookBack": null,
+   "exams": [],
+   "q": "How is an insulator different from a semiconductor?",
+   "options": [
+    {
+     "t": "Its energy gap is much larger",
+     "why": "More than about 3 eV, so electrons can't cross."
+    },
+    {
+     "t": "Its energy gap is zero",
+     "why": "This is for a metal."
+    },
+    {
+     "t": "It has no valence band",
+     "why": "All solids have one."
+    },
+    {
+     "t": "Its bands overlap",
+     "why": "This is for a metal."
+    }
+   ],
+   "trick": "Metal: no gap. Semi: small gap. Insulator: big gap."
+  },
+  {
+   "id": "phy-u10-p03",
+   "kind": "practice",
+   "topic": "Rectifier",
+   "bookBack": null,
+   "exams": [],
+   "q": "The input of a full wave rectifier is 50 Hz. What is the ripple frequency of the output?",
+   "options": [
+    {
+     "t": "100 Hz",
+     "why": "Both halves of each cycle give a pulse."
+    },
+    {
+     "t": "50 Hz",
+     "why": "This is for a half wave rectifier."
+    },
+    {
+     "t": "25 Hz",
+     "why": "The number of pulses does not go down."
+    },
+    {
+     "t": "0 Hz",
+     "why": "The output still rises and falls."
+    }
+   ],
+   "trick": "FULL wave: double the frequency."
+  },
+  {
+   "id": "phy-u10-p04",
+   "kind": "practice",
+   "topic": "Transistor",
+   "bookBack": null,
+   "exams": [],
+   "q": "In a common emitter amplifier, how are input and output voltages related in phase?",
+   "options": [
+    {
+     "t": "They are 180° apart",
+     "why": "More base current makes the collector voltage fall."
+    },
+    {
+     "t": "They are in phase",
+     "why": "This is for the common base type."
+    },
+    {
+     "t": "They are 90° apart",
+     "why": "This is for an L or C alone."
+    },
+    {
+     "t": "They are 45° apart",
+     "why": "No simple amplifier gives this."
+    }
+   ],
+   "trick": "Common Emitter turns it upside down."
+  },
+  {
+   "id": "phy-u10-p05",
+   "kind": "practice",
+   "topic": "Transistor gain",
+   "bookBack": null,
+   "exams": [],
+   "q": "In a transistor, I_C = 4.9 mA and I_B = 0.1 mA. What is β?",
+   "options": [
+    {
+     "t": "49",
+     "why": "β = I_C/I_B."
+    },
+    {
+     "t": "0.98",
+     "why": "This is α = I_C/I_E."
+    },
+    {
+     "t": "50",
+     "why": "This uses the emitter current, 5 mA."
+    },
+    {
+     "t": "5",
+     "why": "This adds the two currents."
+    }
+   ],
+   "trick": "β = C over B. It is big."
+  },
+  {
+   "id": "phy-u10-p06",
+   "kind": "practice",
+   "topic": "Logic gates",
+   "bookBack": null,
+   "exams": [],
+   "q": "Both inputs of a gate are 1 and the output is 0. With any other inputs the output is 1. Which gate is it?",
+   "options": [
+    {
+     "t": "NAND",
+     "why": "It is the opposite of AND."
+    },
+    {
+     "t": "NOR",
+     "why": "It gives 1 only when both inputs are 0."
+    },
+    {
+     "t": "AND",
+     "why": "It gives 1 when both inputs are 1."
+    },
+    {
+     "t": "OR",
+     "why": "It gives 0 only when both inputs are 0."
+    }
+   ],
+   "trick": "NAND = Not AND."
+  },
+  {
+   "id": "phy-u10-p07",
+   "kind": "practice",
+   "topic": "Universal gates",
+   "bookBack": null,
+   "exams": [],
+   "q": "Which pair are called universal gates?",
+   "options": [
+    {
+     "t": "NAND and NOR",
+     "why": "Any other gate can be made from either one."
+    },
+    {
+     "t": "AND and OR",
+     "why": "These can't make a NOT gate."
+    },
+    {
+     "t": "NOT and AND",
+     "why": "Each one alone is not enough."
+    },
+    {
+     "t": "OR and NOT",
+     "why": "Each one alone is not enough."
+    }
+   ],
+   "trick": "The two that begin with N and turn the output round."
+  },
+  {
+   "id": "phy-u10-p08",
+   "kind": "practice",
+   "topic": "De Morgan's theorem",
+   "bookBack": null,
+   "exams": [],
+   "q": "What is the complement of A + B equal to?",
+   "options": [
+    {
+     "t": "Complement of A times complement of B",
+     "why": "Break the bar and change + to ·."
+    },
+    {
+     "t": "Complement of A plus complement of B",
+     "why": "This is the complement of A·B."
+    },
+    {
+     "t": "A times B",
+     "why": "The bars are missing."
+    },
+    {
+     "t": "A plus B",
+     "why": "This has not been complemented."
+    }
+   ],
+   "trick": "Break the line, change the sign."
+  },
+  {
+   "id": "phy-u10-p09",
+   "kind": "practice",
+   "topic": "Communication",
+   "bookBack": null,
+   "exams": [],
+   "q": "In amplitude modulation, which property of the carrier wave is changed?",
+   "options": [
+    {
+     "t": "Its amplitude, to follow the message",
+     "why": "Frequency and phase stay the same."
+    },
+    {
+     "t": "Its frequency, to follow the message",
+     "why": "This is FM."
+    },
+    {
+     "t": "Its phase, to follow the message",
+     "why": "This is PM."
+    },
+    {
+     "t": "Its speed",
+     "why": "The speed of the wave does not change."
+    }
+   ],
+   "trick": "The first letter tells you: AM, FM, PM."
+  },
+  {
+   "id": "phy-u10-p10",
+   "kind": "practice",
+   "topic": "Oscillator",
+   "bookBack": null,
+   "exams": [],
+   "q": "What does an oscillator do?",
+   "options": [
+    {
+     "t": "It changes DC power into AC of a chosen frequency",
+     "why": "Feedback keeps it going without any input signal."
+    },
+    {
+     "t": "It changes AC into DC",
+     "why": "This is a rectifier."
+    },
+    {
+     "t": "It keeps a voltage fixed",
+     "why": "This is a voltage regulator."
+    },
+    {
+     "t": "It joins a message to a carrier",
+     "why": "This is a modulator."
+    }
+   ],
+   "trick": "Oscillator: DC in, waves out."
+  }
+ ]
+}
